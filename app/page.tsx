@@ -141,6 +141,24 @@ export default function Home() {
           </div>
         </section>
       ))}
+
+      {/* Dec 8 test practice: Light + Sound + Plants & photosynthesis */}
+      <section className="mt-12">
+        <a
+          href="/dec8-science-test.html"
+          className="flex flex-col gap-4 rounded-3xl border border-indigo-200 bg-gradient-to-br from-indigo-600 to-violet-600 p-6 text-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-md sm:flex-row sm:items-center sm:justify-between"
+        >
+          <div>
+            <p className="text-xs font-bold uppercase tracking-wide text-indigo-100">📝 Test on 8 December</p>
+            <h2 className="mt-1 text-2xl font-extrabold">Dec 8 Test Practice</h2>
+            <p className="mt-1 text-indigo-100">
+              Light · Sound · Plants &amp; photosynthesis: 6 MCQ papers + 3 written papers, 18 questions each.
+              Do this once you&apos;ve revised all three topics.
+            </p>
+          </div>
+          <span className="shrink-0 rounded-xl bg-white px-5 py-2.5 text-center font-bold text-indigo-700">Start practice →</span>
+        </a>
+      </section>
     </div>
   );
 }
