@@ -110,6 +110,9 @@ interface StoreContextValue extends StoreData {
   hasAward: (key: string) => boolean;
   saveAttempt: (key: string, state: AttemptState) => void;
   getAttempt: (key: string) => AttemptState | undefined;
+  recordPaperBest: (key: string, pct: number) => void;
+  clearAttempt: (key: string, bestPct?: number) => void;
+  clearAttempts: (items: { key: string; bestPct?: number }[]) => void;
   markGuideRead: (topicId: string) => void;
   setLast: (a: Omit<LastActivity, "at">) => void;
   recordResult: (qid: string, correct: boolean) => void;
@@ -433,6 +436,58 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
 
   const getAttempt = useCallback((key: string) => dataRef.current.attempts[key] as AttemptState | undefined, []);
 
+  const recordPaperBest = useCallback((key: string, pct: number) => {
+    if (!Number.isFinite(pct)) return;
+    const score = Math.max(0, Math.min(100, Math.round(pct)));
+    updateProgress((d) => {
+      const prev = d.paperBest[key];
+      if (prev !== undefined && prev >= score) return d;
+      return { ...d, paperBest: { ...d.paperBest, [key]: score } };
+    });
+  }, [updateProgress]);
+
+  const clearAttempt = useCallback((key: string, bestPct?: number) => {
+    updateProgress((d) => {
+      const hasAttempt = key in d.attempts;
+      const paperBest = { ...d.paperBest };
+      let bestChanged = false;
+      if (bestPct !== undefined && Number.isFinite(bestPct)) {
+        const score = Math.max(0, Math.min(100, Math.round(bestPct)));
+        if (paperBest[key] === undefined || score > paperBest[key]) {
+          paperBest[key] = score;
+          bestChanged = true;
+        }
+      }
+      if (!hasAttempt && !bestChanged) return d;
+      const attempts = { ...d.attempts };
+      delete attempts[key];
+      return { ...d, attempts, paperBest };
+    });
+  }, [updateProgress]);
+
+  const clearAttempts = useCallback((items: { key: string; bestPct?: number }[]) => {
+    updateProgress((d) => {
+      const attempts = { ...d.attempts };
+      const paperBest = { ...d.paperBest };
+      let changed = false;
+      for (const { key, bestPct } of items) {
+        if (bestPct !== undefined && Number.isFinite(bestPct)) {
+          const score = Math.max(0, Math.min(100, Math.round(bestPct)));
+          if (paperBest[key] === undefined || score > paperBest[key]) {
+            paperBest[key] = score;
+            changed = true;
+          }
+        }
+        if (key in attempts) {
+          delete attempts[key];
+          changed = true;
+        }
+      }
+      if (!changed) return d;
+      return { ...d, attempts, paperBest };
+    });
+  }, [updateProgress]);
+
   const markGuideRead = useCallback((topicId: string) => {
     updateProgress((d) => {
       const topics = { ...d.analytics.topics };
@@ -544,6 +599,9 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       hasAward,
       saveAttempt,
       getAttempt,
+      recordPaperBest,
+      clearAttempt,
+      clearAttempts,
       markGuideRead,
       setLast,
       recordResult,
@@ -552,7 +610,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       touchStreak,
       resetAll,
     }),
-    [data, status, account, activeProfile, signup, login, logout, guest, startGuest, createProfile, updateProfile, deleteProfile, selectProfile, switchProfile, award, hasAward, saveAttempt, getAttempt, markGuideRead, setLast, recordResult, setChallengeBest, setGoalMinutes, touchStreak, resetAll],
+    [data, status, account, activeProfile, signup, login, logout, guest, startGuest, createProfile, updateProfile, deleteProfile, selectProfile, switchProfile, award, hasAward, saveAttempt, getAttempt, recordPaperBest, clearAttempt, clearAttempts, markGuideRead, setLast, recordResult, setChallengeBest, setGoalMinutes, touchStreak, resetAll],
   );
 
   return <StoreContext.Provider value={value}>{children}</StoreContext.Provider>;

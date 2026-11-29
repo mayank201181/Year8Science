@@ -67,6 +67,8 @@ export interface ProgressDoc {
   guidesRead: Record<string, true>;
   missed: Record<string, true>;
   challengeBest: Record<string, number>;
+  /** Best percentage score (0-100) recorded per practice paper/quiz key. */
+  paperBest: Record<string, number>;
   streak: { count: number; last: string; best: number };
   /** Spaced-repetition schedule for missed questions, keyed by question id. */
   srs: Record<string, SrsItem>;
@@ -89,6 +91,7 @@ export function emptyProgress(): ProgressDoc {
     guidesRead: {},
     missed: {},
     challengeBest: {},
+    paperBest: {},
     streak: { count: 0, last: "", best: 0 },
     srs: {},
     goalMinutes: 10,
@@ -156,6 +159,7 @@ export function normalizeProgress(raw: unknown): ProgressDoc {
     guidesRead: mapOf(raw.guidesRead, flag),
     missed: mapOf(raw.missed, flag),
     challengeBest: mapOf(raw.challengeBest, (v) => (typeof v === "number" && Number.isFinite(v) ? v : undefined)),
+    paperBest: mapOf(raw.paperBest, (v) => (typeof v === "number" && Number.isFinite(v) ? Math.max(0, Math.min(100, Math.round(v))) : undefined)),
     streak: { count: num(streak.count), last: str(streak.last), best: num(streak.best) },
     srs: mapOf(raw.srs, srsOf),
     goalMinutes: Math.max(5, Math.min(60, num(raw.goalMinutes, base.goalMinutes))),

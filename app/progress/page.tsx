@@ -14,14 +14,28 @@ interface Achievement {
 }
 
 export default function ProgressPage() {
-  const { stars, guidesRead, attempts, resetAll } = useStore();
+  const { stars, guidesRead, attempts, awarded, paperBest, resetAll } = useStore();
   const rank = rankFor(stars);
   const nextRank = RANKS.find((r) => r.min > stars);
 
   const guidesDone = Object.keys(guidesRead).length;
-  const completedAttempts = useMemo(
-    () => Object.values(attempts).filter((a) => a.completed).length,
-    [attempts],
+  const completedAttempts = useMemo(() => {
+    const doneKeys = new Set<string>();
+    for (const [key, a] of Object.entries(attempts)) {
+      if (a.completed) doneKeys.add(key);
+    }
+    for (const key of Object.keys(awarded)) {
+      if (key.startsWith("done:")) doneKeys.add(key.slice(5));
+    }
+    return doneKeys.size;
+  }, [attempts, awarded]);
+
+  const bestEntries = useMemo(
+    () =>
+      Object.entries(paperBest)
+        .filter(([, pct]) => typeof pct === "number" && Number.isFinite(pct))
+        .sort(([a], [b]) => a.localeCompare(b)),
+    [paperBest],
   );
 
   const achievements: Achievement[] = [
@@ -87,6 +101,26 @@ export default function ProgressPage() {
           </div>
         ))}
       </div>
+
+      {/* best paper scores */}
+      {bestEntries.length > 0 && (
+        <>
+          <h2 className="mb-3 mt-8 text-xl font-bold text-slate-900">🏆 Best paper scores</h2>
+          <div className="grid gap-2 sm:grid-cols-2">
+            {bestEntries.map(([key, pct]) => (
+              <div
+                key={key}
+                className="flex items-center justify-between gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm shadow-sm"
+              >
+                <span className="truncate font-medium text-slate-700">{formatPaperKey(key)}</span>
+                <span className="shrink-0 rounded-full border border-amber-200 bg-amber-50 px-2.5 py-0.5 text-xs font-bold text-amber-700">
+                  {pct}%
+                </span>
+              </div>
+            ))}
+          </div>
+        </>
+      )}
 
       <div className="mt-10 text-center">
         <ResetProgress onReset={resetAll} />
@@ -154,6 +188,14 @@ function ResetProgress({ onReset }: { onReset: () => void }) {
       </div>
     </form>
   );
+}
+
+function formatPaperKey(key: string): string {
+  const parts = key.split(":").filter(Boolean);
+  const clean = parts[0] === "bank" ? parts.slice(1) : parts;
+  return clean
+    .map((p) => p.replace(/[-_]+/g, " ").replace(/\b\w/g, (c) => c.toUpperCase()))
+    .join(" · ");
 }
 
 function Stat({ label, value, emoji }: { label: string; value: string; emoji: string }) {

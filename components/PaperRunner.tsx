@@ -23,13 +23,37 @@ type Props = {
 );
 
 export function PaperRunner(props: Props) {
-  // A different paper starts a distinct attempt and transient question state.
-  return <PaperAttempt key={`${props.storageKey}:${props.kind}`} {...props} />;
+  const { activeProfile } = useStore();
+  // A different profile or paper starts a distinct attempt and transient question state.
+  return <PaperAttempt key={`${activeProfile?.id ?? "guest"}:${props.storageKey}:${props.kind}`} {...props} />;
+}
+
+function computeAttemptPct(
+  kind: "mcq" | "qa",
+  questions: (MCQ | QA)[],
+  ans: Record<string, number | string>,
+  scs: Record<string, number>,
+): number {
+  if (!questions.length) return 0;
+  let pts = 0;
+  for (const item of questions) {
+    if (kind === "mcq") {
+      const a = ans[item.id];
+      if (typeof a === "number" && a === (item as MCQ).answerIndex) pts += 1;
+    } else {
+      const s = scs[item.id];
+      if (s !== undefined) {
+        if (s >= 0.75) pts += 1;
+        else if (s >= 0.34) pts += 0.5;
+      }
+    }
+  }
+  return Math.round((pts / questions.length) * 100);
 }
 
 function PaperAttempt(props: Props) {
   const { storageKey, title, guideHref, kind, questions } = props;
-  const { attempts, saveAttempt, award, recordResult } = useStore();
+  const { attempts, paperBest, saveAttempt, clearAttempt, recordPaperBest, award, recordResult } = useStore();
   const [initialAttempt] = useState(() => attempts[storageKey]);
 
   const [index, setIndex] = useState(() => Math.max(0, Math.min(initialAttempt?.index ?? 0, questions.length - 1)));
@@ -43,6 +67,7 @@ function PaperAttempt(props: Props) {
   const [showHint, setShowHint] = useState(false);
   const [checked, setChecked] = useState(false); // current question has been checked
   const [showSummary, setShowSummary] = useState(false);
+  const [confirmReset, setConfirmReset] = useState(false);
   const [selfMarks, setSelfMarks] = useState<boolean[]>([]);
   const claimedResults = useRef(new Set<string>());
 
@@ -122,6 +147,7 @@ function PaperAttempt(props: Props) {
     if (isRight) {
       award(`ans:${storageKey}:${mcq.id}`, 1);
     }
+    recordPaperBest?.(storageKey, computeAttemptPct(kind, questions, nextAnswers, scores));
     saveAttempt(storageKey, { index, answers: nextAnswers, scores, completed, updatedAt: Date.now() });
     props.onProgress?.();
   }
@@ -146,6 +172,7 @@ function PaperAttempt(props: Props) {
     recordResult(qa.id, result.verdict === "correct");
     if (result.verdict === "correct") award(`ans:${storageKey}:${qa.id}`, 2);
     else if (result.verdict === "partial") award(`ans:${storageKey}:${qa.id}`, 1);
+    recordPaperBest?.(storageKey, computeAttemptPct(kind, questions, answers, nextScores));
     saveAttempt(storageKey, { index, answers, scores: nextScores, completed, updatedAt: Date.now() });
     props.onProgress?.();
   }
@@ -154,8 +181,33 @@ function PaperAttempt(props: Props) {
     const fullyAnswered = questions.length > 0 && answeredCount === questions.length;
     setCompleted(fullyAnswered);
     setShowSummary(true);
+    if (answeredCount > 0) {
+      recordPaperBest?.(storageKey, computeAttemptPct(kind, questions, answers, scores));
+    }
     if (fullyAnswered) award(`done:${storageKey}`, 10);
     saveAttempt(storageKey, { index, answers, scores, completed: fullyAnswered, updatedAt: Date.now() });
+  }
+
+  const hasAnyProgress =
+    Object.keys(answers).length > 0 || Object.keys(scores).length > 0 || completed;
+
+  function handleConfirmReset() {
+    const bestPct = answeredCount > 0 ? computeAttemptPct(kind, questions, answers, scores) : undefined;
+    clearAttempt?.(storageKey, bestPct);
+    claimedResults.current.clear();
+    setIndex(0);
+    setAnswers({});
+    setScores({});
+    setCompleted(false);
+    setSelected(null);
+    setDraft("");
+    setShowHint(false);
+    setChecked(false);
+    setShowSummary(false);
+    setConfirmReset(false);
+    setSelfMarks(kind === "qa" && questions[0] ? (questions[0] as QA).markScheme.map(() => false) : []);
+    setVisible({});
+    props.onProgress?.();
   }
 
   if (!questions.length) {
@@ -181,10 +233,54 @@ function PaperAttempt(props: Props) {
       {/* header + progress */}
       <div className="flex flex-wrap items-center justify-between gap-2">
         <h2 className="text-lg font-bold text-slate-900">{title}</h2>
-        <div className="text-sm text-slate-500">
-          Answered <span className="font-semibold text-slate-700">{answeredCount}</span> / {questions.length}
+        <div className="flex flex-wrap items-center gap-2 text-sm text-slate-500">
+          {paperBest?.[storageKey] !== undefined && (
+            <span className="rounded-full border border-amber-200 bg-amber-50 px-2.5 py-0.5 text-xs font-semibold text-amber-700">
+              Best: {paperBest[storageKey]}%
+            </span>
+          )}
+          <span>
+            Answered <span className="font-semibold text-slate-700">{answeredCount}</span> / {questions.length}
+          </span>
+          {hasAnyProgress && !confirmReset && (
+            <button
+              type="button"
+              onClick={() => setConfirmReset(true)}
+              className="rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-xs font-semibold text-slate-600 transition hover:border-rose-300 hover:bg-rose-50 hover:text-rose-700"
+            >
+              ↺ Reset &amp; redo
+            </button>
+          )}
         </div>
       </div>
+
+      {confirmReset && (
+        <div
+          role="alertdialog"
+          aria-label="Confirm paper reset"
+          className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-amber-300 bg-amber-50 p-3.5 text-sm text-amber-950"
+        >
+          <p className="min-w-0 flex-1">
+            Clear your answers for <strong>{title}</strong>? Your best score stays in My Progress.
+          </p>
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              onClick={handleConfirmReset}
+              className="rounded-lg bg-rose-600 px-3 py-1.5 text-xs font-semibold text-white hover:bg-rose-700"
+            >
+              Confirm reset
+            </button>
+            <button
+              type="button"
+              onClick={() => setConfirmReset(false)}
+              className="rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50"
+            >
+              Cancel
+            </button>
+          </div>
+        </div>
+      )}
 
       {/* question navigator */}
       <div className="nav-scroll flex gap-1.5 overflow-x-auto rounded-xl border border-slate-200 bg-white p-2">
@@ -350,10 +446,12 @@ function PaperAttempt(props: Props) {
 
       {showSummary && (
         <SummaryCard
+          title={title}
           questions={questions}
           selfAssessed={kind === "qa"}
           statusOf={statusOf}
           onClose={() => setShowSummary(false)}
+          onReset={handleConfirmReset}
           onReview={(i) => {
             setShowSummary(false);
             go(i);
@@ -481,18 +579,23 @@ function QaBody({
 }
 
 function SummaryCard({
+  title,
   questions,
   selfAssessed,
   statusOf,
   onClose,
+  onReset,
   onReview,
 }: {
+  title: string;
   questions: (MCQ | QA)[];
   selfAssessed: boolean;
   statusOf: (i: number) => "unanswered" | "correct" | "partial" | "incorrect";
   onClose: () => void;
+  onReset: () => void;
   onReview: (i: number) => void;
 }) {
+  const [confirming, setConfirming] = useState(false);
   const correct = questions.filter((_, i) => statusOf(i) === "correct").length;
   const partial = questions.filter((_, i) => statusOf(i) === "partial").length;
   const pct = Math.round(((correct + partial * 0.5) / questions.length) * 100);
@@ -524,12 +627,46 @@ function SummaryCard({
             );
           })}
         </div>
-        <button
-          onClick={onClose}
-          className="mt-5 rounded-xl bg-indigo-600 px-5 py-2.5 font-semibold text-white hover:bg-indigo-700"
-        >
-          Keep going
-        </button>
+        {confirming ? (
+          <div className="mt-4 rounded-xl border border-amber-300 bg-amber-50 p-3 text-left text-sm text-amber-950">
+            <p>
+              Clear your answers for <strong>{title}</strong>? Your best score stays in My Progress.
+            </p>
+            <div className="mt-2.5 flex flex-wrap justify-end gap-2">
+              <button
+                type="button"
+                onClick={() => setConfirming(false)}
+                className="rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50"
+              >
+                Cancel
+              </button>
+              <button
+                type="button"
+                onClick={onReset}
+                className="rounded-lg bg-rose-600 px-3 py-1.5 text-xs font-semibold text-white hover:bg-rose-700"
+              >
+                Confirm reset
+              </button>
+            </div>
+          </div>
+        ) : (
+          <div className="mt-5 flex flex-wrap items-center justify-center gap-2">
+            <button
+              type="button"
+              onClick={onClose}
+              className="rounded-xl bg-indigo-600 px-5 py-2.5 font-semibold text-white hover:bg-indigo-700"
+            >
+              Keep going
+            </button>
+            <button
+              type="button"
+              onClick={() => setConfirming(true)}
+              className="rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-600 hover:border-rose-300 hover:bg-rose-50 hover:text-rose-700"
+            >
+              ↺ Reset &amp; redo
+            </button>
+          </div>
+        )}
       </div>
     </div>
   );
