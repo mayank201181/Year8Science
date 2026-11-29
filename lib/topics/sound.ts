@@ -1,4 +1,5 @@
 import type { Topic } from "../types";
+import { soundExtraMcqPapers } from "./extra/sound-mcq56";
 
 export const sound: Topic = {
   id: "sound",
@@ -568,6 +569,7 @@ export const sound: Topic = {
           { id: "sound-mcq-p4-q25", question: "Which pair of properties are independent of each other?", options: ["Frequency and pitch", "Amplitude and loudness", "Pitch and loudness", "Vibration and sound"], answerIndex: 2, hint: "One can change without the other.", explanation: "Pitch and loudness are independent: a sound can be high or low at any volume. The other pairs are directly linked.", guideRef: "pitch-and-loudness" },
         ],
       },
+      ...soundExtraMcqPapers,
     ],
     qaPapers: [
       {

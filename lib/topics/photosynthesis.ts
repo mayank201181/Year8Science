@@ -1,4 +1,5 @@
 import type { Topic } from "../types";
+import { photosynthesisExtraMcqPapers } from "./extra/photosynthesis-mcq56";
 
 export const photosynthesis: Topic = {
   id: "photosynthesis",
@@ -1316,6 +1317,7 @@ export const photosynthesis: Topic = {
           },
         ],
       },
+      ...photosynthesisExtraMcqPapers,
     ],
     qaPapers: [
       {

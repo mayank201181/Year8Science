@@ -1,4 +1,5 @@
 import type { Topic } from "../types";
+import { lightExtraMcqPapers } from "./extra/light-mcq56";
 
 export const light: Topic = {
   id: "light",
@@ -549,6 +550,7 @@ export const light: Topic = {
           { id: "light-mcq-p4-q25", question: "The job of the iris is to…", options: ["sense light", "control how much light enters", "produce the image", "bend light most"], answerIndex: 1, hint: "It changes the pupil size.", explanation: "The iris adjusts pupil size to control the amount of light entering the eye.", guideRef: "the-eye" },
         ],
       },
+      ...lightExtraMcqPapers,
     ],
     qaPapers: [
       {
