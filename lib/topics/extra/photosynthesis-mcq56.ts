@@ -578,13 +578,13 @@ export const photosynthesisExtraMcqPapers: Paper<MCQ>[] = [
         options: [
           "Locked permanently inside the waterproof waxy cuticle on the top of the leaf.",
           "Combined with soil nitrate ions in the roots to construct protein molecules.",
-          "Released into the air as oxygen gas (O2), because most of the oxygen released comes from water rather than CO2.",
+          "Released into the air as oxygen gas (O2), because the oxygen released comes from water, not CO2.",
           "Stored entirely inside the glucose molecule (C6H12O6), with none released into the air as oxygen gas.",
         ],
         answerIndex: 2,
         hint: "Recall which of the two raw materials supplies most of the oxygen gas released by photosynthesis.",
         explanation:
-          "Most of the 6 oxygen molecules (O2) released in photosynthesis come from splitting water molecules, not from the carbon dioxide. A very widespread misconception is assuming the released O2 comes directly from CO2 simply because both formulas contain O2.",
+          "All 6 oxygen molecules (O2) released in photosynthesis come from splitting water molecules, not from the carbon dioxide. A very widespread misconception is assuming the released O2 comes directly from CO2 simply because both formulas contain O2.",
         guideRef: "equations",
       },
       {

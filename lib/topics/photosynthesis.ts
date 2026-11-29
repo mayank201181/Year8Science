@@ -543,11 +543,11 @@ export const photosynthesis: Topic = {
           },
           {
             id: "photosynthesis-mcq-p1-q17",
-            question: "Most of the oxygen released in photosynthesis comes from:",
+            question: "The oxygen released in photosynthesis comes from:",
             options: ["water", "carbon dioxide", "glucose", "chlorophyll"],
             answerIndex: 0,
             hint: "Tracer experiments split this molecule.",
-            explanation: "Most released oxygen comes from splitting water molecules, not from carbon dioxide.",
+            explanation: "The oxygen released comes from splitting water molecules, not from carbon dioxide.",
             guideRef: "equations",
           },
           {
@@ -978,11 +978,11 @@ export const photosynthesis: Topic = {
           },
           {
             id: "photosynthesis-mcq-p3-q14",
-            question: "Which graph shape shows light as the limiting factor throughout?",
-            options: ["A flat horizontal line", "A line that only falls", "A line that does not change with light", "A straight line rising steadily then flat"],
+            question: "On a graph of photosynthesis rate against light intensity, which part shows that light is the limiting factor?",
+            options: ["The flat part at high light", "A part where the rate falls", "Only the single point where light intensity is zero", "The rising part, where more light still increases the rate"],
             answerIndex: 3,
             hint: "Rising means the factor still helps.",
-            explanation: "A rising line means more light still increases the rate, so light is limiting along that part.",
+            explanation: "Light is limiting wherever adding more light still raises the rate, so on the rising part of the curve. On the flat plateau another factor (CO2 or temperature) is limiting instead.",
             guideRef: "limiting-factors",
           },
           {
@@ -1291,7 +1291,7 @@ export const photosynthesis: Topic = {
           {
             id: "photosynthesis-mcq-p4-q23",
             question: "The point where photosynthesis exactly balances respiration (no net gas exchange) is the:",
-            options: ["plateau", "compensation point", "plateau point", "saturation"],
+            options: ["plateau", "compensation point", "critical point", "saturation"],
             answerIndex: 1,
             hint: "The two rates cancel out.",
             explanation: "At the compensation point, photosynthesis and respiration cancel, so there is no net gas exchange.",
