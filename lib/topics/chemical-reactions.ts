@@ -1,4 +1,5 @@
 import type { Topic } from "../types";
+import { chemicalReactionsExtraMcqPapers } from "./extra/chemical-reactions-mcq56";
 
 export const chemicalReactions: Topic = {
   id: "chemical-reactions",
@@ -596,6 +597,7 @@ export const chemicalReactions: Topic = {
           { id: "chemical-reactions-mcq-p4-q25", question: "The arrow in a chemical equation tells you the reaction's…", options: ["mass", "direction (reactants turn into products)", "temperature", "colour"], answerIndex: 1, hint: "It points one way.", explanation: "The arrow shows reactants turning into products.", guideRef: "reactants-products-equations" },
         ],
       },
+      ...chemicalReactionsExtraMcqPapers,
     ],
     qaPapers: [
       {

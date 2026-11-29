@@ -1,4 +1,5 @@
 import type { Topic } from "../types";
+import { magnetismElectricityExtraMcqPapers } from "./extra/magnetism-electricity-mcq56";
 
 export const magnetismElectricity: Topic = {
   id: "magnetism-electricity",
@@ -578,6 +579,7 @@ export const magnetismElectricity: Topic = {
           { id: "magnetism-electricity-mcq-p4-q25", question: "Two balloons rubbed on hair are brought close. They…", options: ["Attract", "Repel", "Stick instantly", "Become magnets"], answerIndex: 1, hint: "They carry the same charge.", explanation: "Both gain the same (negative) charge, and like charges repel, so the balloons push apart.", guideRef: "ammeters-voltmeters-static" },
         ],
       },
+      ...magnetismElectricityExtraMcqPapers,
     ],
     qaPapers: [
       {

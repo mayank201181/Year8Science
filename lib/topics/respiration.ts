@@ -1,4 +1,5 @@
 import type { Topic } from "../types";
+import { respirationExtraMcqPapers } from "./extra/respiration-mcq56";
 
 export const respiration: Topic = {
   id: "respiration",
@@ -590,6 +591,7 @@ export const respiration: Topic = {
           { id: "respiration-mcq-p4-q25", question: "Respiration is best summarised as:", options: ["breathing in oxygen", "a controlled, step-by-step release of energy from glucose using enzymes", "burning glucose in one fiery burst", "making glucose from CO2"], answerIndex: 1, hint: "Many small steps, not one burst.", explanation: "Respiration releases energy in many small, enzyme-controlled steps so cells can capture it usefully.", guideRef: "what-is-respiration" },
         ],
       },
+      ...respirationExtraMcqPapers,
     ],
     qaPapers: [
       {

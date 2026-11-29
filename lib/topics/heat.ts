@@ -1,4 +1,5 @@
 import type { Topic } from "../types";
+import { heatExtraMcqPapers } from "./extra/heat-mcq56";
 
 export const heat: Topic = {
   id: "heat",
@@ -533,6 +534,7 @@ export const heat: Topic = {
           { id: "heat-mcq-p4-q25", question: "Which is the best reason to use an infrared thermometer on a furnace?", options: ["It is cheaper than glass", "It can measure very high temperatures without contact", "It uses expansion of mercury", "It must touch the metal"], answerIndex: 1, hint: "Too hot to touch.", explanation: "An infrared thermometer reads the radiation emitted, so it safely measures very hot objects without touching them.", guideRef: "thermometers" },
         ],
       },
+      ...heatExtraMcqPapers,
     ],
     qaPapers: [
       {

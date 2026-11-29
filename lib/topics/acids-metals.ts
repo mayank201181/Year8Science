@@ -1,4 +1,5 @@
 import type { Topic } from "../types";
+import { acidsMetalsExtraMcqPapers } from "./extra/acids-metals-mcq56";
 
 export const acidsMetals: Topic = {
   id: "acids-metals",
@@ -610,6 +611,7 @@ export const acidsMetals: Topic = {
           { id: "acids-metals-mcq-p4-q25", question: "Which best explains why aluminium seems less reactive than its position suggests?", options: ["It is below copper", "A protective oxide layer covers it", "It is a non-metal", "It is unreactive like gold"], answerIndex: 1, hint: "Surface layer.", explanation: "A tough oxide layer protects aluminium, masking its true reactivity. It is actually high in the series.", guideRef: "reactivity-series" },
         ],
       },
+      ...acidsMetalsExtraMcqPapers,
     ],
     qaPapers: [
       {

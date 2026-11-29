@@ -1,4 +1,5 @@
 import type { Topic } from "../types";
+import { digestionExtraMcqPapers } from "./extra/digestion-mcq56";
 
 export const digestion: Topic = {
   id: "digestion",
@@ -577,6 +578,7 @@ export const digestion: Topic = {
           { id: "digestion-mcq-p4-q25", question: "Peristalsis is possible because the gut wall contains:", options: ["Bone", "Muscle", "Enamel", "Bile"], answerIndex: 1, hint: "Something that can contract.", explanation: "Muscles in the gut wall contract in waves (peristalsis). Bone, enamel and bile cannot contract.", guideRef: "absorption-villi" },
         ],
       },
+      ...digestionExtraMcqPapers,
     ],
     qaPapers: [
       {

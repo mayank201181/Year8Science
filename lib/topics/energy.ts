@@ -1,4 +1,5 @@
 import type { Topic } from "../types";
+import { energyExtraMcqPapers } from "./extra/energy-mcq56";
 
 export const energy: Topic = {
   id: "energy",
@@ -513,6 +514,7 @@ export const energy: Topic = {
           { id: "energy-mcq-p4-q25", question: "Saving energy is worthwhile because it...", options: ["destroys carbon dioxide", "saves money, conserves resources and cuts carbon emissions", "creates extra energy", "makes devices 100% efficient"], answerIndex: 1, hint: "Several benefits.", explanation: "Using less energy saves money, conserves resources and reduces the carbon dioxide released by power stations.", guideRef: "generating-saving" },
         ],
       },
+      ...energyExtraMcqPapers,
     ],
     qaPapers: [
       {

@@ -1,4 +1,5 @@
 import type { Topic } from "../types";
+import { breathingExtraMcqPapers } from "./extra/breathing-mcq56";
 
 export const breathing: Topic = {
   id: "breathing",
@@ -509,6 +510,7 @@ export const breathing: Topic = {
           { id: "breathing-mcq-p4-q25", question: "Which combination of three factors increases the rate of diffusion at the alveoli?", options: ["Small area, long distance, weak gradient", "Large area, short distance, steep gradient", "Large area, long distance, weak gradient", "Small area, short distance, weak gradient"], answerIndex: 1, hint: "All three should favour fast diffusion.", explanation: "Large surface area, short diffusion distance and a steep gradient all speed up diffusion together.", guideRef: "alveoli-adaptations" },
         ],
       },
+      ...breathingExtraMcqPapers,
     ],
     qaPapers: [
       {

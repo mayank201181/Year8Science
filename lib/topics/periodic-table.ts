@@ -1,4 +1,5 @@
 import type { Topic } from "../types";
+import { periodicTableExtraMcqPapers } from "./extra/periodic-table-mcq56";
 
 export const periodicTable: Topic = {
   id: "periodic-table",
@@ -488,6 +489,7 @@ export const periodicTable: Topic = {
           { id: "periodic-table-mcq-p4-q25", question: "Using trends, what would you predict about an unknown element directly below chlorine in Group 7?", options: ["It is a very reactive metal", "It is a less reactive halogen than chlorine", "It is a noble gas", "It has 1 outer electron"], answerIndex: 1, hint: "Reactivity decreases down Group 7.", explanation: "Below chlorine (that is bromine) the halogen is less reactive, following the down-group trend.", guideRef: "trends-and-prediction" },
         ],
       },
+      ...periodicTableExtraMcqPapers,
     ],
     qaPapers: [
       {

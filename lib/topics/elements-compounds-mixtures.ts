@@ -1,4 +1,5 @@
 import type { Topic } from "../types";
+import { elementsCompoundsMixturesExtraMcqPapers } from "./extra/elements-compounds-mixtures-mcq56";
 
 export const elementsCompoundsMixtures: Topic = {
   id: "elements-compounds-mixtures",
@@ -550,6 +551,7 @@ export const elementsCompoundsMixtures: Topic = {
           { id: "elements-compounds-mixtures-mcq-p4-q25", question: "Which statement is TRUE?", options: ["Compounds separate by physical methods easily", "Mixtures are always bonded", "Elements contain one type of atom", "Pure substances melt over a wide range"], answerIndex: 2, hint: "One core definition is right.", explanation: "Elements contain one type of atom. The other three statements are false.", guideRef: "atoms-elements" },
         ],
       },
+      ...elementsCompoundsMixturesExtraMcqPapers,
     ],
     qaPapers: [
       {

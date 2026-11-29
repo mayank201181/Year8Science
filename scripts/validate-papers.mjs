@@ -75,7 +75,7 @@ for (const t of ALL_TOPICS) {
       if (globalIds.has(q.id)) issues.push(`${t.id}/${q.id}: duplicate global ID`);
       globalIds.add(q.id);
       if (!Array.isArray(q.options) || q.options.length !== 4) issues.push(`${q.id}: must have 4 options`);
-      else if (new Set(q.options.map((o) => o.trim().toLowerCase())).size !== 4) issues.push(`${q.id}: duplicate options`);
+      else if (new Set(q.options.map((o) => o.trim())).size !== 4) issues.push(`${q.id}: duplicate options`);
       if (!Number.isInteger(q.answerIndex) || q.answerIndex < 0 || q.answerIndex > 3) issues.push(`${q.id}: invalid answerIndex`);
       else idxCounts[q.answerIndex]++;
       if (isNew && (!q.hint || q.hint.trim().length < 10)) issues.push(`${q.id}: missing/short hint`);

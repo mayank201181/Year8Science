@@ -1,4 +1,5 @@
 import type { Topic } from "../types";
+import { forcesExtraMcqPapers } from "./extra/forces-mcq56";
 
 export const forces: Topic = {
   id: "forces",
@@ -517,6 +518,7 @@ export const forces: Topic = {
           { id: "forces-mcq-p4-q25", question: "A force of 100 N acts on an area of 2 m^2. The pressure is...", options: ["50 Pa", "200 Pa", "102 Pa", "98 Pa"], answerIndex: 0, hint: "Pressure = force / area.", explanation: "Pressure = 100 / 2 = 50 Pa (N/m^2).", guideRef: "moments-pressure" },
         ],
       },
+      ...forcesExtraMcqPapers,
     ],
     qaPapers: [
       {
