@@ -355,12 +355,12 @@ export const breathingExtraMcqPapers: Paper<MCQ>[] = [
           "The lungs converted 5% of the inhaled oxygen into nitrogen gas during ventilation.",
           "The body absorbed nearly all the inhaled oxygen, leaving far too little to help someone during rescue breaths.",
           "The sensor must be faulty, because healthy exhaled air contains 0% oxygen and pure carbon dioxide.",
-          "The body absorbed only about a fifth of the 21% inhaled oxygen, leaving enough oxygen for mouth-to-mouth rescue breaths to save a life.",
+          "The body absorbed only about a quarter of the 21% inhaled oxygen, leaving enough oxygen for mouth-to-mouth rescue breaths to save a life.",
         ],
         answerIndex: 3,
         hint: "Compare 21% inhaled oxygen with 16% exhaled oxygen — what fraction was absorbed, and how much remains?",
         explanation:
-          "Inhaled air contains about 21% oxygen and exhaled air still holds about 16%, meaning only roughly one-fifth of the inhaled oxygen is absorbed; that leftover 16% oxygen is precisely why mouth-to-mouth rescue breaths work. A widespread misconception is thinking we breathe in pure oxygen and breathe out only carbon dioxide with zero oxygen left.",
+          "Inhaled air contains about 21% oxygen and exhaled air still holds about 16%, meaning only roughly a quarter of the inhaled oxygen is absorbed; that leftover 16% oxygen is precisely why mouth-to-mouth rescue breaths work. A widespread misconception is thinking we breathe in pure oxygen and breathe out only carbon dioxide with zero oxygen left.",
         guideRef: "inhaled-vs-exhaled",
       },
       {
