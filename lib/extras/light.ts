@@ -68,14 +68,14 @@ export const lightExtras: TopicExtras = {
   <text x="10" y="70" font-size="11" fill="#444">white light</text>
   <polygon points="120,40 120,140 175,90" fill="#dfe9f5" stroke="#7f9cc0" stroke-width="2" />
   <text x="125" y="100" font-size="11" fill="#555">prism</text>
-  <line x1="165" y1="88" x2="290" y2="55" stroke="#e21b1b" stroke-width="2" />
-  <line x1="165" y1="89" x2="290" y2="72" stroke="#ff8a00" stroke-width="2" />
-  <line x1="165" y1="90" x2="290" y2="89" stroke="#e8c800" stroke-width="2" />
-  <line x1="165" y1="91" x2="290" y2="106" stroke="#2faa2f" stroke-width="2" />
-  <line x1="165" y1="92" x2="290" y2="123" stroke="#1b6be2" stroke-width="2" />
-  <line x1="165" y1="93" x2="290" y2="140" stroke="#7a1be2" stroke-width="2" />
-  <text x="225" y="45" font-size="10" fill="#444">red</text>
-  <text x="225" y="155" font-size="10" fill="#444">violet</text>
+  <line x1="165" y1="88" x2="290" y2="105" stroke="#e21b1b" stroke-width="2" />
+  <line x1="165" y1="89" x2="290" y2="115" stroke="#ff8a00" stroke-width="2" />
+  <line x1="165" y1="90" x2="290" y2="125" stroke="#e8c800" stroke-width="2" />
+  <line x1="165" y1="91" x2="290" y2="135" stroke="#2faa2f" stroke-width="2" />
+  <line x1="165" y1="92" x2="290" y2="145" stroke="#1b6be2" stroke-width="2" />
+  <line x1="165" y1="93" x2="290" y2="155" stroke="#7a1be2" stroke-width="2" />
+  <text x="262" y="94" font-size="10" fill="#444">red</text>
+  <text x="245" y="154" font-size="10" fill="#444">violet</text>
 </svg>`,
       caption:
         "A prism bends each colour by a different amount, fanning white light out into the visible spectrum.",

@@ -248,17 +248,17 @@ export const acidsMetalsExtraMcqPapers: Paper<MCQ>[] = [
       {
         id: "acids-metals-mcq-p5-q16",
         question:
-          "A strip of zinc is placed in dilute nitric acid and gives off a steady stream of gas bubbles. Which word equation correctly shows this reaction?",
+          "A strip of zinc is placed in dilute sulfuric acid and gives off a steady stream of gas bubbles. Which word equation correctly shows this reaction?",
         options: [
-          "zinc + nitric acid → zinc nitrate + water",
-          "zinc + nitric acid → zinc nitrate + hydrogen",
-          "zinc + nitric acid → zinc chloride + hydrogen",
-          "zinc + nitric acid → zinc nitrate + carbon dioxide",
+          "zinc + sulfuric acid → zinc sulfate + water",
+          "zinc + sulfuric acid → zinc sulfate + hydrogen",
+          "zinc + sulfuric acid → zinc chloride + hydrogen",
+          "zinc + sulfuric acid → zinc sulfate + carbon dioxide",
         ],
         answerIndex: 1,
-        hint: "Apply the general pattern acid + metal → salt + hydrogen, and match nitric acid to its salt ending.",
+        hint: "Apply the general pattern acid + metal → salt + hydrogen, and match sulfuric acid to its salt ending.",
         explanation:
-          "A reactive metal plus an acid produces a salt and hydrogen gas, and nitric acid always forms nitrate salts, giving zinc + nitric acid → zinc nitrate + hydrogen. Classic exam traps are writing water (which forms with bases/oxides) or carbon dioxide (which forms with carbonates) instead of hydrogen.",
+          "A reactive metal plus an acid produces a salt and hydrogen gas, and sulfuric acid always forms sulfate salts, giving zinc + sulfuric acid → zinc sulfate + hydrogen. Classic exam traps are writing water (which forms with bases/oxides) or carbon dioxide (which forms with carbonates) instead of hydrogen.",
         guideRef: "acid-metal",
       },
       {

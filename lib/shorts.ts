@@ -1996,7 +1996,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 682.35,
         "who": "",
-        "text": "Harder effort doesn't mean a more efficient fuel recipe Our plant"
+        "text": "Our plant"
       },
       {
         "t": 685.89,
@@ -3464,11 +3464,6 @@ export const SHORTS: ShortClip[] = [
         "text": "I am ready, but please hide the answers"
       },
       {
-        "t": 840.08,
-        "who": "",
-        "text": "I am ready, but please hide the answers"
-      },
-      {
         "t": 842.54,
         "who": "",
         "text": "first."
@@ -4864,11 +4859,6 @@ export const SHORTS: ShortClip[] = [
         "text": "Which direction is a group, a column going down or a row going across?"
       },
       {
-        "t": 280.08,
-        "who": "",
-        "text": "Which direction is a group, a column going down or a row going across?"
-      },
-      {
         "t": 285.18,
         "who": "",
         "text": "A group goes down."
@@ -5858,11 +5848,6 @@ export const SHORTS: ShortClip[] = [
         "text": "Physical methods can separate mixture components because they exploit"
       },
       {
-        "t": 280.08,
-        "who": "",
-        "text": "Physical methods can separate mixture components because they exploit"
-      },
-      {
         "t": 282.8,
         "who": "",
         "text": "differences such as solubility, boiling behavior, or magnetism."
@@ -6190,11 +6175,6 @@ export const SHORTS: ShortClip[] = [
       },
       {
         "t": 560.01,
-        "who": "",
-        "text": "Sand gets trapped, but dissolved salt passes through with the water."
-      },
-      {
-        "t": 560.08,
         "who": "",
         "text": "Sand gets trapped, but dissolved salt passes through with the water."
       },
@@ -7213,11 +7193,6 @@ export const SHORTS: ShortClip[] = [
         "text": "Temperature change alone still does not prove a new substance."
       },
       {
-        "t": 560.08,
-        "who": "",
-        "text": "Temperature change alone still does not prove a new substance."
-      },
-      {
         "t": 562.73,
         "who": "",
         "text": "Exactly."
@@ -8183,11 +8158,6 @@ export const SHORTS: ShortClip[] = [
       },
       {
         "t": 559.22,
-        "who": "",
-        "text": "rather than acid?"
-      },
-      {
-        "t": 560.08,
         "who": "",
         "text": "rather than acid?"
       },
@@ -9797,11 +9767,6 @@ export const SHORTS: ShortClip[] = [
       },
       {
         "t": 279.55,
-        "who": "",
-        "text": "Correct."
-      },
-      {
-        "t": 280.08,
         "who": "",
         "text": "Correct."
       },
@@ -12897,11 +12862,6 @@ export const SHORTS: ShortClip[] = [
         "text": "Friction always slows the whole object down."
       },
       {
-        "t": 280.08,
-        "who": "",
-        "text": "Friction always slows the whole object down."
-      },
-      {
         "t": 280.54,
         "who": "",
         "text": "True or false?"
@@ -13354,11 +13314,6 @@ export const SHORTS: ShortClip[] = [
       },
       {
         "t": 556.44,
-        "who": "",
-        "text": "A 20 newton force half a meter to one side can balance 10 newtons"
-      },
-      {
-        "t": 560.08,
         "who": "",
         "text": "A 20 newton force half a meter to one side can balance 10 newtons"
       },
@@ -13852,11 +13807,6 @@ export const SHORTS: ShortClip[] = [
     "captions": [
       {
         "t": 280.06,
-        "who": "",
-        "text": "A ball falls through a modest height with negligible drag."
-      },
-      {
-        "t": 280.08,
         "who": "",
         "text": "A ball falls through a modest height with negligible drag."
       },
