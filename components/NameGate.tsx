@@ -74,7 +74,7 @@ function NameCard({ current, onDone, onCancel }: { current: string | null; onDon
         What&apos;s your first name?
       </label>
       <p id={hintId} className="mt-1 text-sm text-ink-2">
-        Just a first name, so the app can say hello. No password or email, and it stays on this device.
+        Just a first name, so the app can say hello. No password or email. Your first name and the pages you open are shared with the site owner.
       </p>
       <input
         ref={inputRef}

@@ -11,7 +11,7 @@ export const VISITOR_KEY = "studyhub.name";
 export const NAME_MAX = 24;
 
 /** Where visits are reported. Empty string = visit logging is off. */
-export const VISIT_LOG_URL: string = "";
+export const VISIT_LOG_URL: string = "https://year12chemistry.vercel.app/api/visit";
 const VISIT_FLAG = "studyhub.visit";
 
 // Letters and combining marks of any script, then letters, spaces, hyphens and apostrophes.
