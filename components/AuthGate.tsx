@@ -38,7 +38,7 @@ export function AuthGate() {
             <input
               value={username}
               onChange={(e) => setUsername(e.target.value)}
-              placeholder="e.g. Mayank"
+              placeholder="e.g. Sam"
               autoCapitalize="off"
               className="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2.5 outline-none focus:border-indigo-400 focus:ring-2 focus:ring-indigo-100"
             />

@@ -21,6 +21,7 @@ import type { Analytics, AttemptState, Profile, ProgressDoc, TopicStat } from ".
 import { emptyProgress, normalizeProgress } from "./profileTypes";
 import { lookup } from "./questionIndex";
 import { createProgressSaveQueue, withProgressTimeout } from "./progressSaveQueue";
+import { readVisitorName, subscribeVisitorName } from "./visitor";
 
 export type { AttemptState } from "./profileTypes";
 
@@ -188,6 +189,15 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     };
   }, []);
 
+  // Guest mode shows the visitor's first name (asked once per device); follow "Change name".
+  useEffect(
+    () =>
+      subscribeVisitorName(() => {
+        setActiveProfile((p) => (p && p.id === GUEST_ID ? { ...p, name: readVisitorName() ?? p.name } : p));
+      }),
+    [],
+  );
+
   // ---- bootstrap: who is signed in? ----
   useEffect(() => {
     (async () => {
@@ -223,8 +233,9 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     } catch {}
     doc = { ...doc, analytics: pushLog({ ...doc.analytics, sessionCount: doc.analytics.sessionCount + 1 }, "start") };
     setGuest(true);
-    setAccount({ id: GUEST_ID, displayName: "Guest", profiles: [GUEST_PROFILE] });
-    setActiveProfile(GUEST_PROFILE);
+    const guestProfile: Profile = { ...GUEST_PROFILE, name: readVisitorName() ?? GUEST_PROFILE.name };
+    setAccount({ id: GUEST_ID, displayName: "Guest", profiles: [guestProfile] });
+    setActiveProfile(guestProfile);
     setData(doc);
     canSaveRef.current = true;
     setStatus("ready");

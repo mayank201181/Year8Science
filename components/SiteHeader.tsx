@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { rankFor, useStore } from "@/lib/store";
+import { ChangeNameLink, VisitorGreeting } from "./NameGate";
 
 export function SiteHeader() {
   const { stars, streak, srs, activeProfile, switchProfile, logout, guest } = useStore();
@@ -24,14 +25,17 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/90 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
-        <Link href="/" className="flex items-center gap-2 font-bold text-slate-900">
-          <span className="text-2xl" aria-hidden>
-            🔬
-          </span>
-          <span className="leading-tight">
-            Year 8 <span className="text-indigo-600">Science Lab</span>
-          </span>
-        </Link>
+        <div className="flex min-w-0 flex-col items-start">
+          <VisitorGreeting name={guest ? undefined : activeProfile?.name} changeable={guest} className="max-w-[11rem] text-xs text-slate-500" />
+          <Link href="/" className="flex items-center gap-2 font-bold text-slate-900">
+            <span className="text-2xl" aria-hidden>
+              🔬
+            </span>
+            <span className="leading-tight">
+              Year 8 <span className="text-indigo-600">Science Lab</span>
+            </span>
+          </Link>
+        </div>
 
         <nav className="hidden items-center gap-1 text-sm font-medium text-slate-600 sm:flex">
           <Link href="/" className="rounded-lg px-3 py-1.5 hover:bg-slate-100">
@@ -112,6 +116,7 @@ export function SiteHeader() {
                   <Link href="/shorts" onClick={() => setMenu(false)} className="block px-4 py-2 text-sm font-bold text-indigo-600 hover:bg-indigo-50 sm:hidden">📱 Concept Shorts</Link>
                   <Link href="/cram" onClick={() => setMenu(false)} className="block px-4 py-2 text-sm font-bold text-rose-600 hover:bg-rose-50 sm:hidden">🚨 Exam Cram Sheet</Link>
                   <Link href="/progress" onClick={() => setMenu(false)} className="block px-4 py-2 text-sm text-slate-700 hover:bg-slate-50 sm:hidden">My Progress</Link>
+                  {guest && <ChangeNameLink className="block w-full px-4 py-2 text-left text-sm text-slate-700 hover:bg-slate-50">✏️ Change name</ChangeNameLink>}
                   {!guest && (
                     <>
                       <button onClick={() => { setMenu(false); switchProfile(); }} className="block w-full px-4 py-2 text-left text-sm text-slate-700 hover:bg-slate-50">🔄 Switch learner</button>

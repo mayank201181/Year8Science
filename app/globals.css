@@ -10,6 +10,15 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  /* Colours used by the shared first-name card (components/NameGate.tsx). */
+  --color-surface: #ffffff;
+  --color-surface-2: #f8fafc;
+  --color-line: #e2e8f0;
+  --color-ink: #0f172a;
+  --color-ink-2: #64748b;
+  --color-brand: #4f46e5;
+  --color-brand-ink: #ffffff;
+  --color-bad: #e11d48;
 }
 
 html {

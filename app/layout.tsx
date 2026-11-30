@@ -5,6 +5,7 @@ import { ProgressProvider } from "@/lib/store";
 import { SiteHeader, BottomNav } from "@/components/SiteHeader";
 import { Mascot } from "@/components/Mascot";
 import { AppGate } from "@/components/AppGate";
+import { NameGate } from "@/components/NameGate";
 import { ErrorBoundary } from "@/components/ErrorBoundary";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
@@ -27,6 +28,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <body className="min-h-full flex flex-col bg-[var(--background)]">
         {/* Errors in this layout bypass app/error.tsx, so the provider gets its own boundary. */}
         <ErrorBoundary>
+        <NameGate app="Year8Science">
         <ProgressProvider>
           <AppGate>
             <ErrorBoundary silent><SiteHeader /></ErrorBoundary>
@@ -38,6 +40,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             <ErrorBoundary silent><BottomNav /></ErrorBoundary>
           </AppGate>
         </ProgressProvider>
+        </NameGate>
         </ErrorBoundary>
       </body>
     </html>
