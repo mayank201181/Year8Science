@@ -64,14 +64,14 @@ export const respirationExtras: TopicExtras = {
   <text x="118" y="80" font-size="22" text-anchor="middle" fill="#444">+</text>
   <rect x="135" y="50" width="90" height="50" rx="8" fill="#bfe3ff" stroke="#1f6aa8" stroke-width="2"/>
   <text x="180" y="80" font-size="12" text-anchor="middle" fill="#0d3f6b">Oxygen</text>
-  <text x="245" y="80" font-size="22" text-anchor="middle" fill="#444">=</text>
+  <text x="245" y="80" font-size="22" text-anchor="middle" fill="#444">→</text>
   <rect x="270" y="20" width="135" height="36" rx="8" fill="#d6d6d6" stroke="#666" stroke-width="2"/>
   <text x="337" y="43" font-size="11" text-anchor="middle" fill="#333">Carbon dioxide</text>
   <rect x="270" y="62" width="63" height="36" rx="8" fill="#bfe3ff" stroke="#1f6aa8" stroke-width="2"/>
   <text x="301" y="85" font-size="11" text-anchor="middle" fill="#0d3f6b">Water</text>
   <rect x="338" y="62" width="67" height="36" rx="8" fill="#ffe98a" stroke="#c2a000" stroke-width="2"/>
   <text x="371" y="85" font-size="11" text-anchor="middle" fill="#6b5600">Energy</text>
-  <text x="210" y="135" font-size="11" text-anchor="middle" fill="#a05a00">Released in every living cell, using oxygen</text>
+  <text x="210" y="135" font-size="11" text-anchor="middle" fill="#a05a00">Energy is released in living cells, using oxygen</text>
 </svg>`,
       caption:
         "Aerobic respiration breaks down glucose using oxygen, releasing energy plus carbon dioxide and water as waste.",

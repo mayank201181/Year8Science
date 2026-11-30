@@ -55,7 +55,7 @@ export const periodicTableExtras: TopicExtras = {
       svg: `<svg viewBox="0 0 360 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Simplified periodic table showing periods as rows and groups as columns with metals on the left and non-metals on the right">
   <rect x="0" y="0" width="360" height="220" fill="#fffdf7"/>
   <g stroke="#555" stroke-width="1">
-    <rect x="30" y="40" width="22" height="22" fill="#bcd9f0"/>
+    <rect x="30" y="40" width="22" height="22" fill="#c8e6c8"/>
     <rect x="30" y="64" width="22" height="22" fill="#bcd9f0"/>
     <rect x="54" y="64" width="22" height="22" fill="#bcd9f0"/>
     <rect x="30" y="88" width="22" height="22" fill="#bcd9f0"/>
@@ -83,13 +83,13 @@ export const periodicTableExtras: TopicExtras = {
       svg: `<svg viewBox="0 0 320 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram of an atom showing a central nucleus of protons and neutrons with electrons orbiting around it">
   <rect x="0" y="0" width="320" height="220" fill="#fffdf7"/>
   <ellipse cx="160" cy="110" rx="120" ry="70" fill="none" stroke="#88a" stroke-width="1.5" stroke-dasharray="4 4"/>
-  <ellipse cx="160" cy="110" rx="70" ry="110" fill="none" stroke="#88a" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <ellipse cx="160" cy="110" rx="70" ry="100" fill="none" stroke="#88a" stroke-width="1.5" stroke-dasharray="4 4"/>
   <circle cx="160" cy="110" r="22" fill="#f4a3a3" stroke="#a84747" stroke-width="2"/>
   <circle cx="153" cy="104" r="6" fill="#d04a4a"/>
   <circle cx="167" cy="106" r="6" fill="#d04a4a"/>
   <circle cx="158" cy="118" r="6" fill="#8a8a8a"/>
   <circle cx="280" cy="110" r="7" fill="#4a8ad0"/>
-  <circle cx="160" cy="0" r="7" fill="#4a8ad0"/>
+  <circle cx="160" cy="10" r="7" fill="#4a8ad0"/>
   <text x="160" y="200" font-size="11" text-anchor="middle" fill="#a84747">Nucleus: protons (+) and neutrons</text>
   <line x1="270" y1="110" x2="240" y2="110" stroke="#4a8ad0" stroke-width="1"/>
   <text x="170" y="20" font-size="11" fill="#4a8ad0">Electrons (-) orbit the nucleus</text>

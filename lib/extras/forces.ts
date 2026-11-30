@@ -10,7 +10,7 @@ export const forcesExtras: TopicExtras = {
     "On the airless Moon a hammer and a feather fall side by side and land at exactly the same time, because with no air resistance gravity speeds up everything at the same rate.",
     "Your weight would be about six times smaller on the Moon, so an Earth high-jump champion could clear a small house there, yet their mass would be completely unchanged.",
     "A single ice skate blade presses on the ice with such a tiny area that the pressure underneath it is enormous, many times greater than under an ordinary shoe.",
-    "Geckos can hang from glass using billions of microscopic hairs on their feet that grip with tiny electrostatic-style forces, a non-contact effect scaled up by sheer numbers.",
+    "Geckos can hang from glass using billions of microscopic hairs on their feet that grip with tiny attractive forces between molecules, a very weak effect scaled up by sheer numbers.",
     "Without friction you could not even strike a match, tie a knot or walk across the room, so a totally frictionless world would be impossible to live in.",
   ],
   experiments: [
@@ -60,7 +60,7 @@ export const forcesExtras: TopicExtras = {
   bonusDiagrams: [
     {
       title: "Free body diagram of a falling skydiver",
-      svg: `<svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A skydiver with a small weight arrow and small drag arrow speeding up, then equal weight and drag arrows at terminal speed">
+      svg: `<svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A skydiver with a large weight arrow and small drag arrow speeding up, then equal weight and drag arrows at terminal speed">
   <rect x="0" y="0" width="320" height="240" fill="#ffffff"/>
   <text x="160" y="22" font-family="sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#1f2937">Forces on a falling skydiver</text>
   <text x="85" y="48" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#b45309">Speeding up</text>

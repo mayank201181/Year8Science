@@ -121,7 +121,7 @@ export const acidsMetals: Topic = {
         "Carbonates give CO₂ (cloudy limewater), metals give H₂ (pop).",
       ],
       thinkDeeper:
-        "You have two unlabelled white powders: one is a metal carbonate, one is a powdered metal. Both fizz in acid. Describe one simple gas test that would reliably tell them apart, and predict the result for each.",
+        "You have two unlabelled powders: one is a metal carbonate, one is a powdered metal. Both fizz in acid. Describe one simple gas test that would reliably tell them apart, and predict the result for each.",
     },
     {
       id: "reactivity-series",

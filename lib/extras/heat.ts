@@ -7,7 +7,7 @@ export const heatExtras: TopicExtras = {
   interactive: "convection",
   hook: "Step out of bed onto a tiled floor and it feels freezing, but the wooden floor next door feels cosy — even though a thermometer says they are exactly the same temperature. So why does one feel so much colder than the other?",
   didYouKnow: [
-    "Hot air really does rise, which is how hot-air balloons fly: heating the air inside makes it spread out, become lighter than the air outside, and float upward.",
+    "Hot air really does rise, which is how hot-air balloons fly: heating the air inside makes it spread out, become less dense than the air outside, and float upward.",
     "Metal feels colder than wood at the same temperature only because metal pulls heat out of your warm hand much faster — the chill is your own heat escaping.",
     "Heat from the Sun crosses 150 million kilometres of empty space with no air to travel through, because radiation needs no material at all.",
     "A vacuum flask keeps drinks hot for hours by attacking all three heat routes at once: a vacuum gap blocks conduction and convection, and a shiny silver coating bounces radiation back.",
@@ -92,7 +92,7 @@ export const heatExtras: TopicExtras = {
   <rect x="110" y="55" width="100" height="130" rx="8" fill="#cbd5e1" stroke="#94a3b8" stroke-width="2"/>
   <rect x="125" y="70" width="70" height="100" rx="6" fill="#fca5a5" stroke="#dc2626" stroke-width="2"/>
   <text x="160" y="125" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#7f1d1d">hot drink</text>
-  <line x1="232" y1="120" x2="285" y2="120" stroke="#374151" stroke-width="1"/>
+  <line x1="203" y1="120" x2="285" y2="120" stroke="#374151" stroke-width="1"/>
   <text x="288" y="116" font-family="sans-serif" font-size="9" fill="#374151">vacuum</text>
   <text x="288" y="128" font-family="sans-serif" font-size="9" fill="#374151">gap</text>
   <line x1="125" y1="190" x2="40" y2="190" stroke="#374151" stroke-width="1"/>

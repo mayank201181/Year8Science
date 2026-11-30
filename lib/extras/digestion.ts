@@ -87,7 +87,7 @@ export const digestionExtras: TopicExtras = {
   <line x1="296" y1="80" x2="330" y2="80" stroke="#2a7a2a" stroke-width="1.5"/>
   <text x="200" y="95" font-size="9" fill="#2a7a2a">food soaks in here</text>
 </svg>`,
-      caption: "Thousands of finger-like villi give the gut a massive surface area, so digested food can be absorbed into the blood quickly.",
+      caption: "Millions of finger-like villi give the gut a massive surface area, so digested food can be absorbed into the blood quickly.",
     },
   ],
 };

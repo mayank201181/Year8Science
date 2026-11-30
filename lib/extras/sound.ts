@@ -84,7 +84,7 @@ export const soundExtras: TopicExtras = {
   <path d="M10 45 Q22 15 34 45 Q46 75 58 45 Q70 15 82 45 Q94 75 106 45 Q118 15 130 45 Q142 75 154 45 Q166 15 178 45 Q190 75 202 45 Q214 15 226 45 Q238 75 250 45 Q262 15 274 45 Q286 75 298 45" fill="none" stroke="#e21b1b" stroke-width="2" />
   <text x="10" y="95" font-size="11" fill="#333">High pitch: waves close together</text>
   <line x1="10" y1="135" x2="290" y2="135" stroke="#ccc" stroke-width="1" />
-  <path d="M10 135 Q45 95 80 135 Q115 175 150 135 Q185 95 220 135 Q255 175 290 135" fill="none" stroke="#1b6be2" stroke-width="2" />
+  <path d="M10 135 Q45 105 80 135 Q115 165 150 135 Q185 105 220 135 Q255 165 290 135" fill="none" stroke="#1b6be2" stroke-width="2" />
   <text x="10" y="172" font-size="11" fill="#333">Low pitch: waves spread apart</text>
 </svg>`,
       caption:
