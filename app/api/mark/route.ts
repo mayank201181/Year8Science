@@ -131,10 +131,11 @@ export async function POST(req: Request) {
 
   try {
     const client = new Anthropic();
+    const isClaude5 = /\bclaude-[a-z]+-[5-9]\b/.test(MODEL);
     const msg = await client.messages.create({
       model: MODEL,
       max_tokens: 1000,
-      temperature: 0,
+      ...(isClaude5 ? { output_config: { effort: "low" as const } } : { temperature: 0 }),
       system: SYSTEM,
       messages: [{ role: "user", content: userPrompt }],
     });
