@@ -6,7 +6,7 @@ import vm from 'node:vm';
 
 // Small hook-state harness: exercises the component's event/state transitions,
 // not a substitute for browser rendering or React integration tests.
-function paperHarness(store) {
+function paperHarness(store, aiMarkMock) {
   let slots = [], cursor = 0, dirty = false;
   const react = {
     useState(initial) {
@@ -34,6 +34,10 @@ function paperHarness(store) {
     if (name === '@/lib/selfAssessment') return {
       claimAssessment(set, id, exists) { if (exists || set.has(id)) return false; set.add(id); return true; },
       scoreSelfAssessment(marks) { const coverage = marks.filter(Boolean).length / marks.length; return { coverage, verdict: coverage === 1 ? 'correct' : 'partial' }; },
+    };
+    if (name === '@/lib/aiMark') return {
+      MAX_STUDENT_ANSWER_CHARS: 2000,
+      requestAiMark: aiMarkMock || (async () => ({ ok: false, code: 'failed', error: 'offline' })),
     };
     if (name === '@/lib/optionOrder') return { optionOrder: q => q.options.map((_, i) => i) };
     return {};
@@ -94,12 +98,38 @@ test('changing paper key resets question state and restores that paper', () => {
   assert.equal(body(tree, 'McqBody').props.selected, null);
   assert.equal(body(tree, 'McqBody').props.checked, false);
 });
-test('written answer remains committed when marking and returning to question', () => {
-  const { store, props } = fixture(); const render = paperHarness(store);
-  const qa = { ...props, kind: 'qa', questions: props.questions.map(q => ({ ...q, marks: 2, markScheme: ['point'], modelAnswer: 'answer' })) };
+test('written answer is marked by AI, saves score, and survives navigation', async () => {
+  const { store, props, results } = fixture();
+  const render = paperHarness(store, async () => ({
+    ok: true,
+    result: {
+      awarded: 2,
+      marks: 2,
+      points: [{ point: 'point', awarded: true, reason: 'Clear explanation.' }],
+      verdict: 'full',
+      feedback: 'Spot on!',
+    },
+  }));
+  const qa = { ...props, kind: 'qa', questions: props.questions.map(q => ({ ...q, marks: 2, markScheme: [{ point: 'point', keywords: [] }], modelAnswer: 'answer' })) };
   let tree = render(qa); body(tree, 'QaBody').props.onChange('my answer'); tree = render(qa);
-  button(tree, 'Compare with model answer').props.onClick(); tree = render(qa);
+  await button(tree, 'Mark my answer').props.onClick(); tree = render(qa);
   assert.equal(body(tree, 'QaBody').props.checked, true);
+  assert.equal(body(tree, 'QaBody').props.savedCoverage, 1);
+  assert.equal(body(tree, 'QaBody').props.aiResult.awarded, 2);
+  assert.equal(results.length, 1);
+  button(tree, 'Next →').props.onClick(); tree = render(qa);
+  assert.equal(body(tree, 'QaBody').props.draft, '');
+  button(tree, '← Previous').props.onClick(); tree = render(qa);
+  assert.equal(body(tree, 'QaBody').props.draft, 'my answer');
+  assert.equal(body(tree, 'QaBody').props.savedCoverage, 1);
+});
+test('written answer falls back to self-marking when AI fails', async () => {
+  const { store, props } = fixture(); const render = paperHarness(store);
+  const qa = { ...props, kind: 'qa', questions: props.questions.map(q => ({ ...q, marks: 2, markScheme: [{ point: 'point', keywords: [] }], modelAnswer: 'answer' })) };
+  let tree = render(qa); body(tree, 'QaBody').props.onChange('my answer'); tree = render(qa);
+  await button(tree, 'Mark my answer').props.onClick(); tree = render(qa);
+  assert.equal(body(tree, 'QaBody').props.checked, true);
+  assert.ok(body(tree, 'QaBody').props.fallbackReason.includes('Mark it yourself'));
   body(tree, 'QaBody').props.onMarkChange(0, true); tree = render(qa);
   body(tree, 'QaBody').props.onSubmit(); tree = render(qa);
   assert.equal(body(tree, 'QaBody').props.savedCoverage, 1);

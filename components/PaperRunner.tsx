@@ -5,6 +5,7 @@ import Link from "next/link";
 import type { MCQ, QA } from "@/lib/types";
 import { useStore, type AttemptState } from "@/lib/store";
 import { scoreSelfAssessment, claimAssessment } from "@/lib/selfAssessment";
+import { MAX_STUDENT_ANSWER_CHARS, requestAiMark, type AiMarkResult } from "@/lib/aiMark";
 import { optionOrder } from "@/lib/optionOrder";
 import { MarkdownLite } from "./MarkdownLite";
 import { AskAI } from "./AskAI";
@@ -44,7 +45,7 @@ function computeAttemptPct(
       const s = scs[item.id];
       if (s !== undefined) {
         if (s >= 0.75) pts += 1;
-        else if (s >= 0.34) pts += 0.5;
+        else if (s >= 0.33) pts += 0.5;
       }
     }
   }
@@ -69,7 +70,11 @@ function PaperAttempt(props: Props) {
   const [showSummary, setShowSummary] = useState(false);
   const [confirmReset, setConfirmReset] = useState(false);
   const [selfMarks, setSelfMarks] = useState<boolean[]>([]);
+  const [marking, setMarking] = useState(false);
+  const [aiResults, setAiResults] = useState<Record<string, AiMarkResult>>({});
+  const [fallbackReasons, setFallbackReasons] = useState<Record<string, string>>({});
   const claimedResults = useRef(new Set<string>());
+  const markReqId = useRef(0);
 
   // ---- persist on change ----
   const persist = useCallback(
@@ -104,7 +109,7 @@ function PaperAttempt(props: Props) {
   }
 
   const go = (i: number) => {
-    if (i < 0 || i >= questions.length) return;
+    if (marking || i < 0 || i >= questions.length) return;
     setIndex(i);
     persist({ index: i });
     props.onProgress?.();
@@ -122,7 +127,7 @@ function PaperAttempt(props: Props) {
         const s = scores[item.id];
         if (s === undefined) return "unanswered";
         if (s >= 0.75) return "correct";
-        if (s >= 0.34) return "partial";
+        if (s >= 0.33) return "partial";
         return "incorrect";
       }
     },
@@ -152,14 +157,65 @@ function PaperAttempt(props: Props) {
     props.onProgress?.();
   }
 
-  // Written answers are explicitly self-assessed against the model and mark points.
-  // Keyword overlap cannot validate the meaning or negation of an explanation.
-  function checkQa() {
-    if (checked || !draft.trim()) return;
+  // Written answers are marked by AI against the official mark scheme.
+  // Falls back to self-marking if AI marking is unavailable or rate-limited.
+  async function checkQa() {
+    if (checked || marking || !draft.trim()) return;
     const qa = q as QA;
-    setChecked(true);
-    const nextAnswers = { ...answers, [qa.id]: draft };
+    const qaId = qa.id;
+    const answerText = draft.trim().slice(0, MAX_STUDENT_ANSWER_CHARS);
+    const reqId = ++markReqId.current;
+    setMarking(true);
+
+    const res = await requestAiMark({
+      questionId: qaId,
+      question: qa.question,
+      marks: qa.marks,
+      markScheme: qa.markScheme,
+      modelAnswer: qa.modelAnswer,
+      studentAnswer: answerText,
+      level: "Year 8 Science",
+    });
+
+    if (markReqId.current !== reqId) return;
+    setMarking(false);
+
+    if (res.ok) {
+      const result = res.result;
+      const coverage = result.marks > 0 ? Math.max(0, Math.min(1, result.awarded / result.marks)) : 0;
+      const nextAnswers = { ...answers, [qaId]: answerText };
+      const nextScores = { ...scores, [qaId]: coverage };
+      setAiResults((prev) => ({ ...prev, [qaId]: result }));
+      setFallbackReasons((prev) => {
+        if (!(qaId in prev)) return prev;
+        const next = { ...prev };
+        delete next[qaId];
+        return next;
+      });
+      setAnswers(nextAnswers);
+      setScores(nextScores);
+      setChecked(true);
+      if (claimAssessment(claimedResults.current, qaId, scores[qaId] !== undefined)) {
+        const isCorrect = result.verdict === "full" || coverage >= 0.75;
+        const isPartial = !isCorrect && (result.verdict === "partial" || coverage >= 0.33);
+        recordResult(qaId, isCorrect);
+        if (isCorrect) award(`ans:${storageKey}:${qaId}`, 2);
+        else if (isPartial) award(`ans:${storageKey}:${qaId}`, 1);
+      }
+      recordPaperBest?.(storageKey, computeAttemptPct(kind, questions, nextAnswers, nextScores));
+      saveAttempt(storageKey, { index, answers: nextAnswers, scores: nextScores, completed, updatedAt: Date.now() });
+      props.onProgress?.();
+      return;
+    }
+
+    const reason =
+      res.code === "rate_limited"
+        ? "Mark it yourself — daily AI marking limit reached."
+        : "Mark it yourself — AI marking is unavailable right now.";
+    setFallbackReasons((prev) => ({ ...prev, [qaId]: reason }));
+    const nextAnswers = { ...answers, [qaId]: answerText };
     setAnswers(nextAnswers);
+    setChecked(true);
     saveAttempt(storageKey, { index, answers: nextAnswers, scores, completed, updatedAt: Date.now() });
   }
 
@@ -195,6 +251,7 @@ function PaperAttempt(props: Props) {
     const bestPct = answeredCount > 0 ? computeAttemptPct(kind, questions, answers, scores) : undefined;
     clearAttempt?.(storageKey, bestPct);
     claimedResults.current.clear();
+    markReqId.current += 1;
     setIndex(0);
     setAnswers({});
     setScores({});
@@ -203,6 +260,9 @@ function PaperAttempt(props: Props) {
     setDraft("");
     setShowHint(false);
     setChecked(false);
+    setMarking(false);
+    setAiResults({});
+    setFallbackReasons({});
     setShowSummary(false);
     setConfirmReset(false);
     setSelfMarks(kind === "qa" && questions[0] ? (questions[0] as QA).markScheme.map(() => false) : []);
@@ -322,11 +382,14 @@ function PaperAttempt(props: Props) {
           <QaBody
             draft={draft}
             checked={checked}
+            marking={marking}
             onChange={setDraft}
             selfMarks={selfMarks}
             onMarkChange={(i, value) => setSelfMarks((marks) => marks.map((mark, j) => j === i ? value : mark))}
             onSubmit={submitQaAssessment}
             savedCoverage={scores[q.id]}
+            aiResult={aiResults[q.id]}
+            fallbackReason={fallbackReasons[q.id]}
             qa={q as QA}
           />
         )}
@@ -361,10 +424,10 @@ function PaperAttempt(props: Props) {
           ) : (
             <button
               onClick={checkQa}
-              disabled={checked || draft.trim().length === 0}
+              disabled={checked || marking || draft.trim().length === 0}
               className="rounded-xl bg-indigo-600 px-5 py-2.5 font-semibold text-white shadow-sm transition hover:bg-indigo-700 disabled:cursor-not-allowed disabled:opacity-40"
             >
-              {checked ? "Compare below" : "Compare with model answer"}
+              {marking ? "Marking…" : checked ? (aiResults[q.id] ? "Marked ✓" : "Compare below") : "Mark my answer"}
             </button>
           )}
 
@@ -424,20 +487,21 @@ function PaperAttempt(props: Props) {
       <div className="flex items-center justify-between gap-3">
         <button
           onClick={() => go(index - 1)}
-          disabled={index === 0}
+          disabled={marking || index === 0}
           className="rounded-xl border border-slate-200 bg-white px-4 py-2 font-medium text-slate-600 disabled:opacity-40"
         >
           ← Previous
         </button>
         <button
           onClick={finish}
-          className="rounded-xl border border-emerald-300 bg-emerald-50 px-4 py-2 font-semibold text-emerald-700 hover:bg-emerald-100"
+          disabled={marking}
+          className="rounded-xl border border-emerald-300 bg-emerald-50 px-4 py-2 font-semibold text-emerald-700 hover:bg-emerald-100 disabled:opacity-40"
         >
           Finish & see score
         </button>
         <button
           onClick={() => go(index + 1)}
-          disabled={index === questions.length - 1}
+          disabled={marking || index === questions.length - 1}
           className="rounded-xl border border-slate-200 bg-white px-4 py-2 font-medium text-slate-600 disabled:opacity-40"
         >
           Next →
@@ -448,7 +512,7 @@ function PaperAttempt(props: Props) {
         <SummaryCard
           title={title}
           questions={questions}
-          selfAssessed={kind === "qa"}
+          selfAssessed={kind === "qa" && Object.keys(fallbackReasons).length > 0 && Object.keys(aiResults).length === 0}
           statusOf={statusOf}
           onClose={() => setShowSummary(false)}
           onReset={handleConfirmReset}
@@ -509,36 +573,138 @@ function McqBody({
 }
 
 function QaBody({
-  draft, checked, onChange, selfMarks, onMarkChange, onSubmit, savedCoverage, qa,
+  draft,
+  checked,
+  marking,
+  onChange,
+  selfMarks,
+  onMarkChange,
+  onSubmit,
+  savedCoverage,
+  aiResult,
+  fallbackReason,
+  qa,
 }: {
   draft: string;
   checked: boolean;
+  marking: boolean;
   onChange: (v: string) => void;
   selfMarks: boolean[];
   onMarkChange: (i: number, value: boolean) => void;
   onSubmit: () => void;
   savedCoverage: number | undefined;
+  aiResult: AiMarkResult | undefined;
+  fallbackReason: string | undefined;
   qa: QA;
 }) {
   const submitted = savedCoverage !== undefined;
+  const verdictBanner =
+    aiResult?.verdict === "full"
+      ? "border-emerald-200 bg-emerald-50 text-emerald-900"
+      : aiResult?.verdict === "partial"
+        ? "border-amber-200 bg-amber-50 text-amber-900"
+        : "border-rose-200 bg-rose-50 text-rose-900";
+  const verdictEmoji =
+    aiResult?.verdict === "full" ? "✅" : aiResult?.verdict === "partial" ? "🟡" : "🔴";
+
   return (
     <div className="space-y-4">
-      <textarea
-        value={draft}
-        onChange={(e) => onChange(e.target.value)}
-        disabled={checked}
-        rows={5}
-        aria-label="Your original written answer"
-        placeholder="Write your answer here…"
-        className="w-full rounded-xl border border-slate-300 bg-slate-50 p-3 text-slate-800 outline-none focus:border-indigo-400 focus:ring-2 focus:ring-indigo-100"
-      />
-      {checked && (
-        <div className="space-y-3">
-          <p className="text-sm text-slate-600">
-            Compare your original answer with the model. Tick only points your answer
-            explained correctly, not words it happened to include. If unsure, leave
-            the point unticked and ask a grown-up or teacher. This is self-assessment.
+      <div>
+        <textarea
+          value={draft}
+          onChange={(e) => onChange(e.target.value)}
+          disabled={checked || marking}
+          maxLength={MAX_STUDENT_ANSWER_CHARS}
+          rows={5}
+          aria-label="Your original written answer"
+          placeholder="Write your answer here…"
+          className="w-full rounded-xl border border-slate-300 bg-slate-50 p-3 text-slate-800 outline-none focus:border-indigo-400 focus:ring-2 focus:ring-indigo-100 disabled:opacity-75"
+        />
+        {!checked && draft.length > 1500 && (
+          <p className="mt-1 text-right text-xs text-slate-400">
+            {draft.length} / {MAX_STUDENT_ANSWER_CHARS}
           </p>
+        )}
+      </div>
+
+      {marking && (
+        <div
+          role="status"
+          aria-live="polite"
+          className="flex items-center gap-2.5 rounded-xl border border-indigo-200 bg-indigo-50 px-4 py-3 text-sm font-medium text-indigo-800"
+        >
+          <span className="inline-block h-4 w-4 animate-spin rounded-full border-2 border-indigo-300 border-t-indigo-600" />
+          <span>Marking…</span>
+        </div>
+      )}
+
+      {checked && aiResult && (
+        <div className="space-y-3">
+          {/* 1. Score */}
+          <div className={`flex flex-wrap items-center justify-between gap-2 rounded-xl border p-4 ${verdictBanner}`}>
+            <p className="text-base font-bold">
+              {verdictEmoji} Score: {aiResult.awarded} / {aiResult.marks} {aiResult.marks === 1 ? "mark" : "marks"}
+            </p>
+            <span className="rounded-full bg-white/80 px-2.5 py-0.5 text-xs font-semibold text-slate-700">
+              AI marked
+            </span>
+          </div>
+
+          {/* 2. Per-point mark scheme breakdown */}
+          <div className="rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <p className="mb-2 text-sm font-bold text-slate-700">Mark scheme</p>
+            <ul className="space-y-2.5 text-sm">
+              {aiResult.points.map((pt, i) => (
+                <li key={i} className="flex items-start gap-2.5">
+                  <span
+                    aria-label={pt.awarded ? "Awarded" : "Not awarded"}
+                    className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-xs font-bold ${
+                      pt.awarded
+                        ? "bg-emerald-100 text-emerald-700"
+                        : "bg-slate-200 text-slate-500"
+                    }`}
+                  >
+                    {pt.awarded ? "✓" : "✕"}
+                  </span>
+                  <div className="min-w-0 flex-1">
+                    <p className={pt.awarded ? "font-medium text-slate-900" : "text-slate-600"}>
+                      {pt.point}
+                    </p>
+                    <p className="mt-0.5 text-xs text-slate-500">{pt.reason}</p>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* 3. Feedback */}
+          <div className="rounded-xl border border-slate-200 bg-white p-4 text-sm text-slate-800">
+            <p className="mb-1 text-xs font-bold uppercase tracking-wide text-indigo-600">Feedback</p>
+            <p>{aiResult.feedback}</p>
+          </div>
+
+          {/* 4. Model answer */}
+          <div className="rounded-xl border border-indigo-200 bg-indigo-50 p-4">
+            <p className="mb-1 text-sm font-bold text-indigo-800">Model answer</p>
+            <MarkdownLite text={qa.modelAnswer} className="text-indigo-900/90" />
+          </div>
+
+          {/* 5. Watch out */}
+          <div className="rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-800">
+            <span className="font-bold">Watch out: </span>
+            {qa.commonError}
+          </div>
+        </div>
+      )}
+
+      {checked && !aiResult && (
+        <div className="space-y-3">
+          {!submitted && (
+            <p className="rounded-xl border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900">
+              <strong>{fallbackReason || "Mark it yourself"}</strong> — compare your answer with the model
+              and tick only the points your answer explained clearly.
+            </p>
+          )}
           <div className="rounded-xl border border-indigo-200 bg-indigo-50 p-4">
             <p className="mb-1 text-sm font-bold text-indigo-800">Model answer</p>
             <MarkdownLite text={qa.modelAnswer} className="text-indigo-900/90" />
@@ -548,10 +714,16 @@ function QaBody({
             <ul className="space-y-2 text-sm">
               {qa.markScheme.map((mp, i) => (
                 <li key={i}>
-                  {submitted ? <span>{mp.point}</span> : (
-                    <label className="flex items-start gap-2 cursor-pointer">
-                      <input type="checkbox" checked={selfMarks[i] ?? false}
-                        onChange={(e) => onMarkChange(i, e.target.checked)} className="mt-1" />
+                  {submitted ? (
+                    <span>{mp.point}</span>
+                  ) : (
+                    <label className="flex cursor-pointer items-start gap-2">
+                      <input
+                        type="checkbox"
+                        checked={selfMarks[i] ?? false}
+                        onChange={(e) => onMarkChange(i, e.target.checked)}
+                        className="mt-1"
+                      />
                       <span>{mp.point}</span>
                     </label>
                   )}
@@ -561,8 +733,8 @@ function QaBody({
           </div>
           {submitted ? (
             <p className="rounded-xl border border-indigo-200 bg-indigo-50 p-3 text-sm text-indigo-900">
-              Saved written-practice score: {Math.round((savedCoverage ?? 0) * qa.markScheme.length)} / {qa.markScheme.length} points.
-              This is an unverified practice score. Earlier saved scores may have used the old automatic checker.
+              Saved score: {Math.round((savedCoverage ?? 0) * qa.marks)} / {qa.marks}{" "}
+              {qa.marks === 1 ? "mark" : "marks"}.
             </p>
           ) : (
             <button onClick={onSubmit} className="rounded-xl bg-indigo-600 px-5 py-2.5 font-semibold text-white">
@@ -570,7 +742,8 @@ function QaBody({
             </button>
           )}
           <div className="rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-800">
-            <span className="font-bold">Watch out: </span>{qa.commonError}
+            <span className="font-bold">Watch out: </span>
+            {qa.commonError}
           </div>
         </div>
       )}
