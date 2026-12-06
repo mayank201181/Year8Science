@@ -14,7 +14,7 @@ export const dynamic = "force-dynamic";
 export const maxDuration = 60;
 
 const MODEL = process.env.AI_MARK_MODEL || "claude-sonnet-5-5";
-const PER_IP_DAILY_LIMIT = 60;
+const PER_IP_DAILY_LIMIT = 200;
 const PER_APP_DAILY_LIMIT = 3000;
 
 const SYSTEM = `You are a strict, fair British school examiner marking a student's written Science answer against an official mark scheme.
