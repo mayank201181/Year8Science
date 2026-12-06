@@ -67,32 +67,57 @@
 
   /* Spoken recap: browser text-to-speech (no downloads). Unlock it on the first tap, for iPad/iPhone. */
   var SYN = window.speechSynthesis || null, voice = null, unlocked = false;
-  function pickVoice() {
-    if (!SYN) return;
+  function pickVoice(lang) {
+    if (!SYN) return null;
     var vs = SYN.getVoices() || [];
+    if (lang && !/^en/i.test(lang)) {
+      var exact = new RegExp('^' + lang.replace(/[-_]/g, '[-_]'), 'i');
+      for (var a = 0; a < vs.length; a++) if (exact.test(vs[a].lang)) return vs[a];
+      if (/^zh/i.test(lang)) {
+        for (var b = 0; b < vs.length; b++) if (/^zh[-_](CN|SG|Hans)/i.test(vs[b].lang)) return vs[b];
+        for (var b2 = 0; b2 < vs.length; b2++) if (/^zh[-_]TW/i.test(vs[b2].lang)) return vs[b2];
+      }
+      var base = new RegExp('^' + lang.split(/[-_]/)[0] + '(?:[-_]|$)', 'i');
+      for (var c = 0; c < vs.length; c++) if (base.test(vs[c].lang)) return vs[c];
+      return null;
+    }
     var pref = ['Daniel', 'Serena', 'Kate', 'Google UK English Female', 'Google UK English Male', 'Microsoft Sonia', 'Microsoft Libby', 'Microsoft Ryan'];
-    for (var i = 0; i < pref.length && !voice; i++) for (var j = 0; j < vs.length; j++) if (vs[j].name.indexOf(pref[i]) === 0) { voice = vs[j]; break; }
-    if (!voice) for (var k = 0; k < vs.length; k++) if (/^en[-_]GB/i.test(vs[k].lang)) { voice = vs[k]; break; }
-    if (!voice) for (var m = 0; m < vs.length; m++) if (/^en/i.test(vs[m].lang)) { voice = vs[m]; break; }
+    for (var i = 0; i < pref.length; i++) for (var j = 0; j < vs.length; j++) if (vs[j].name.indexOf(pref[i]) === 0) return vs[j];
+    for (var k = 0; k < vs.length; k++) if (/^en[-_]GB/i.test(vs[k].lang)) return vs[k];
+    for (var m = 0; m < vs.length; m++) if (/^en/i.test(vs[m].lang)) return vs[m];
+    return null;
   }
-  if (SYN) { pickVoice(); try { SYN.addEventListener('voiceschanged', pickVoice); } catch (e) { /* old Safari */ } }
+  function refreshVoice() { voice = pickVoice(); }
+  if (SYN) { refreshVoice(); try { SYN.addEventListener('voiceschanged', refreshVoice); } catch (e) { /* old Safari */ } }
   document.addEventListener('click', function () {
     if (!SYN || unlocked) return; unlocked = true;
     try { var u = new SpeechSynthesisUtterance(' '); u.volume = 0; SYN.speak(u); } catch (e) { /* ignore */ }
   }, true);
-  function sayable(s) {
-    return String(s).replace(/CO₂/g, 'carbon dioxide').replace(/O₂/g, 'oxygen').replace(/H₂O/g, 'water')
+  function sayable(s, lang) {
+    var t = String(s);
+    if (lang && /^zh/i.test(lang)) {
+      if (/[\u4e00-\u9fff]/.test(t)) t = t.replace(/[A-Za-z\u00C0-\u024F\u1E00-\u1EFF]+(?:['’][A-Za-z\u00C0-\u024F\u1E00-\u1EFF]+)*/g, ' ');
+      return t.replace(/[“”"()（）]/g, '').replace(/[\/—–]+/g, '，').replace(/(\s*，\s*)+/g, '，').replace(/^，|，$/g, '').replace(/\s+/g, ' ').trim();
+    }
+    if (lang && !/^en/i.test(lang)) {
+      return t.replace(/\s*\/\s*/g, ', ').replace(/[“”"()]/g, '').replace(/—|–/g, ', ').replace(/\s+/g, ' ').trim();
+    }
+    return t.replace(/CO₂/g, 'carbon dioxide').replace(/O₂/g, 'oxygen').replace(/H₂O/g, 'water')
       .replace(/→/g, ' to ').replace(/~/g, 'about ').replace(/°C/g, ' degrees Celsius').replace(/°/g, ' degrees')
       .replace(/×/g, ' times ').replace(/÷/g, ' divided by ').replace(/=/g, ' equals ').replace(/\s\/\s/g, ' or ')
       .replace(/(\w)\/(\w)/g, '$1 or $2').replace(/[“”"()]/g, '').replace(/—|–/g, ', ').replace(/\s+/g, ' ').trim();
   }
-  function speak(text, done) {
+  function speak(text, done, lang) {
     if (!SYN) { setTimeout(done, 3500); return; }
+    var v = lang ? pickVoice(lang) : (voice || pickVoice());
+    if (lang && !/^en/i.test(lang) && !v) { setTimeout(done, 900); return; }
+    var clean = sayable(text, lang);
+    if (!clean) { setTimeout(done, 400); return; }
     var finished = false, fin = function () { if (finished) return; finished = true; clearTimeout(guard); done(); };
-    var u = new SpeechSynthesisUtterance(sayable(text));
-    if (voice) u.voice = voice; u.lang = voice ? voice.lang : 'en-GB'; u.rate = 0.95;
+    var u = new SpeechSynthesisUtterance(clean);
+    if (v) u.voice = v; u.lang = v ? v.lang : (lang || 'en-GB'); u.rate = 0.95;
     u.onend = fin; u.onerror = fin;
-    var guard = setTimeout(fin, 2500 + text.length * 90);   // never get stuck if the browser drops the event
+    var guard = setTimeout(fin, 2500 + clean.length * 90);   // never get stuck if the browser drops the event
     try { SYN.cancel(); SYN.speak(u); } catch (e) { fin(); }
   }
 
@@ -148,7 +173,18 @@
         var li = items[k]; li.classList.add('on', 'now');
         try { li.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (e) { /* ignore */ }
         var w = c.words[k];
-        speak(w[0] + '. ' + w[1] + '.', function () { setTimeout(function () { readFrom(k + 1, then, tok); }, 350); });
+        var next = function () { setTimeout(function () { readFrom(k + 1, then, tok); }, 350); };
+        if (w[2] && SYN) {
+          speak(w[0], function () {
+            if (tok !== runId || !document.getElementById('cp-ov')) return;
+            setTimeout(function () {
+              if (tok !== runId || !document.getElementById('cp-ov')) return;
+              speak(w[1] + '.', next);
+            }, 220);
+          }, w[2]);
+        } else {
+          speak(w[0] + '. ' + w[1] + '.', next);
+        }
       }
       setTimeout(function () { readFrom(0, revealQs, tok0); }, 400);
 
