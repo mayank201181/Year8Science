@@ -6,7 +6,9 @@ import { useStore } from "@/lib/store";
 import { lookup } from "@/lib/questionIndex";
 import type { MCQ, QA } from "@/lib/types";
 import { optionOrder } from "@/lib/optionOrder";
+import { shouldHideVoiceAnswer } from "@/lib/useSpeechToText";
 import { MarkdownLite } from "@/components/MarkdownLite";
+import { VoiceAnswerButton } from "@/components/VoiceAnswerButton";
 
 export default function ReviewPage() {
   const { srs, recordResult, award } = useStore();
@@ -106,6 +108,12 @@ export default function ReviewPage() {
               aria-label="Your answer"
               placeholder="Write (or say out loud) your answer first, then check it…"
               className="w-full rounded-xl border border-slate-300 bg-slate-50 p-3 text-slate-800 outline-none focus:border-indigo-400 focus:ring-2 focus:ring-indigo-100"
+            />
+            <VoiceAnswerButton
+              value={draft}
+              onText={setDraft}
+              hidden={shouldHideVoiceAnswer(q)}
+              resetKey={q.id}
             />
             <button onClick={() => setRevealed(true)} className="w-full rounded-xl bg-indigo-600 px-5 py-2.5 font-semibold text-white hover:bg-indigo-700">
               Check against the model answer
