@@ -65,39 +65,97 @@
   var origPlay = HTMLMediaElement.prototype.play;
   HTMLMediaElement.prototype.play = function () { if (this instanceof HTMLAudioElement) audioEl = this; return origPlay.apply(this, arguments); };
 
+  /* Spoken recap: browser text-to-speech (no downloads). Unlock it on the first tap, for iPad/iPhone. */
+  var SYN = window.speechSynthesis || null, voice = null, unlocked = false;
+  function pickVoice() {
+    if (!SYN) return;
+    var vs = SYN.getVoices() || [];
+    var pref = ['Daniel', 'Serena', 'Kate', 'Google UK English Female', 'Google UK English Male', 'Microsoft Sonia', 'Microsoft Libby', 'Microsoft Ryan'];
+    for (var i = 0; i < pref.length && !voice; i++) for (var j = 0; j < vs.length; j++) if (vs[j].name.indexOf(pref[i]) === 0) { voice = vs[j]; break; }
+    if (!voice) for (var k = 0; k < vs.length; k++) if (/^en[-_]GB/i.test(vs[k].lang)) { voice = vs[k]; break; }
+    if (!voice) for (var m = 0; m < vs.length; m++) if (/^en/i.test(vs[m].lang)) { voice = vs[m]; break; }
+  }
+  if (SYN) { pickVoice(); try { SYN.addEventListener('voiceschanged', pickVoice); } catch (e) { /* old Safari */ } }
+  document.addEventListener('click', function () {
+    if (!SYN || unlocked) return; unlocked = true;
+    try { var u = new SpeechSynthesisUtterance(' '); u.volume = 0; SYN.speak(u); } catch (e) { /* ignore */ }
+  }, true);
+  function sayable(s) {
+    return String(s).replace(/CO₂/g, 'carbon dioxide').replace(/O₂/g, 'oxygen').replace(/H₂O/g, 'water')
+      .replace(/→/g, ' to ').replace(/~/g, 'about ').replace(/°C/g, ' degrees Celsius').replace(/°/g, ' degrees')
+      .replace(/×/g, ' times ').replace(/÷/g, ' divided by ').replace(/=/g, ' equals ').replace(/\s\/\s/g, ' or ')
+      .replace(/(\w)\/(\w)/g, '$1 or $2').replace(/[“”"()]/g, '').replace(/—|–/g, ', ').replace(/\s+/g, ' ').trim();
+  }
+  function speak(text, done) {
+    if (!SYN) { setTimeout(done, 3500); return; }
+    var finished = false, fin = function () { if (finished) return; finished = true; clearTimeout(guard); done(); };
+    var u = new SpeechSynthesisUtterance(sayable(text));
+    if (voice) u.voice = voice; u.lang = voice ? voice.lang : 'en-GB'; u.rate = 0.95;
+    u.onend = fin; u.onerror = fin;
+    var guard = setTimeout(fin, 2500 + text.length * 90);   // never get stuck if the browser drops the event
+    try { SYN.cancel(); SYN.speak(u); } catch (e) { fin(); }
+  }
+
   function start() {
     var tlEl = document.getElementById('timeline'), player = document.getElementById('player');
     if (!tlEl || !player) return;
     var TL = JSON.parse(tlEl.textContent), ends = [];
     TL.chapters.forEach(function (c) { if (CP[c.id]) ends.push({ id: c.id, end: c.lines[c.lines.length - 1].end }); });
-    var shown = {}, last = -1, open = false;
+    var shown = {}, last = -1, open = false, runId = 0;
     var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
 
     var css = document.createElement('style');
-    css.textContent = '#cp-ov{position:absolute;inset:0;z-index:50;background:rgba(15,23,42,.94);color:#fff;overflow:auto;padding:16px;font-family:"Atkinson Hyperlegible Next",system-ui,sans-serif}' +
-      '#cp-ov .cp-in{max-width:640px;margin:0 auto}#cp-ov h3{margin:0 0 4px;font-size:20px}#cp-ov .cp-sub{opacity:.8;font-size:14px;margin:0 0 10px}' +
-      '#cp-ov .cp-words{display:grid;gap:6px;margin:0 0 12px;padding:0;list-style:none}#cp-ov .cp-words li{background:rgba(255,255,255,.08);border-radius:10px;padding:7px 10px;font-size:15px}' +
-      '#cp-ov .cp-words b{color:#fde68a}#cp-ov .cp-q{background:rgba(255,255,255,.06);border-radius:12px;padding:10px;margin:0 0 10px}#cp-ov .cp-q p{margin:0 0 8px;font-weight:700}' +
+    css.textContent = '#cp-ov{position:absolute;inset:0;z-index:50;background:rgba(15,23,42,.95);color:#fff;overflow:auto;padding:16px;font-family:"Atkinson Hyperlegible Next",system-ui,sans-serif}' +
+      '#cp-ov .cp-in{max-width:640px;margin:0 auto}#cp-ov h3{margin:0 0 4px;font-size:20px}#cp-ov .cp-sub{opacity:.85;font-size:14px;margin:0 0 10px}' +
+      '#cp-ov .cp-words{display:grid;gap:8px;margin:0 0 12px;padding:0;list-style:none}' +
+      '#cp-ov .cp-words li{background:rgba(255,255,255,.08);border-radius:12px;padding:9px 12px;font-size:16px;opacity:0;transform:translateY(6px);transition:opacity .35s,transform .35s,background .35s}' +
+      '#cp-ov .cp-words li.on{opacity:1;transform:none}#cp-ov .cp-words li.now{background:rgba(251,191,36,.22);box-shadow:0 0 0 2px #fbbf24 inset}' +
+      '#cp-ov .cp-words b{color:#fde68a;font-size:18px}#cp-ov .cp-qs[hidden]{display:none}' +
+      '#cp-ov .cp-q{background:rgba(255,255,255,.06);border-radius:12px;padding:10px;margin:0 0 10px}#cp-ov .cp-q p{margin:0 0 8px;font-weight:700}' +
       '#cp-ov .cp-o{display:block;width:100%;text-align:left;margin:5px 0;padding:9px 12px;min-height:44px;border-radius:10px;border:2px solid rgba(255,255,255,.25);background:transparent;color:#fff;font:600 15px inherit;cursor:pointer}' +
       '#cp-ov .cp-o.ok{border-color:#22c55e;background:rgba(34,197,94,.2)}#cp-ov .cp-o.no{border-color:#ef4444;background:rgba(239,68,68,.2)}#cp-ov .cp-e{font-size:14px;margin:6px 0 0}' +
       '#cp-ov .cp-go{display:inline-block;margin-top:6px;padding:11px 18px;min-height:44px;border-radius:999px;border:0;background:#fbbf24;color:#111;font:800 16px inherit;cursor:pointer}' +
+      '#cp-ov .cp-sec{margin:0 0 10px 0;padding:8px 14px;min-height:40px;border-radius:999px;border:2px solid rgba(255,255,255,.35);background:transparent;color:#fff;font:700 14px inherit;cursor:pointer}' +
       '#cp-ov .cp-skip{margin-left:10px;background:transparent;border:0;color:#cbd5e1;text-decoration:underline;cursor:pointer;font-size:14px}';
     document.head.appendChild(css);
     if (getComputedStyle(player).position === 'static') player.style.position = 'relative';
 
     function show(id) {
       var c = CP[id]; if (!c) return;
-      open = true; shown[id] = true;
+      open = true; shown[id] = true; var tok0 = ++runId;
       var btn = document.getElementById('btn-play');
       if (audioEl && !audioEl.paused && btn) btn.click(); else if (audioEl && !audioEl.paused) audioEl.pause();
-      var h = '<div class="cp-in"><h3>⏸ Quick check: ' + esc(c.title) + '</h3><p class="cp-sub">New words from this scene</p><ul class="cp-words">' +
-        c.words.map(function (w) { return '<li><b>' + esc(w[0]) + '</b>: ' + esc(w[1]) + '</li>'; }).join('') + '</ul>' +
+      var h = '<div class="cp-in"><h3>⏸ Key words: ' + esc(c.title) + '</h3><p class="cp-sub">Listen and read: each new word, then what it means.</p><ul class="cp-words">' +
+        c.words.map(function (w, wi) { return '<li data-wi="' + wi + '"><b>' + esc(w[0]) + '</b>: ' + esc(w[1]) + '</li>'; }).join('') + '</ul>' +
+        '<button type="button" class="cp-sec" data-act="replay" hidden>🔊 Hear the words again</button> <button type="button" class="cp-sec" data-act="skipread">⏭ Skip to the questions</button>' +
+        '<div class="cp-qs" hidden><p class="cp-sub">Quick check</p>' +
         c.qs.map(function (q, qi) { return '<div class="cp-q" data-qi="' + qi + '"><p>' + (qi + 1) + '. ' + esc(q.q) + '</p>' +
           q.o.map(function (o, oi) { return '<button type="button" class="cp-o" data-oi="' + oi + '">' + esc(o) + '</button>'; }).join('') + '<p class="cp-e" hidden></p></div>'; }).join('') +
-        '<button type="button" class="cp-go">▶ Continue the episode</button><button type="button" class="cp-skip">Skip</button></div>';
-      var ov = document.createElement('div'); ov.id = 'cp-ov'; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-label', 'Quick check'); ov.innerHTML = h;
+        '<button type="button" class="cp-go">▶ Continue the episode</button><button type="button" class="cp-skip">Skip</button></div></div>';
+      var ov = document.createElement('div'); ov.id = 'cp-ov'; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-label', 'Key words and quick check'); ov.innerHTML = h;
       player.appendChild(ov);
+      var items = ov.querySelectorAll('.cp-words li'), qs = ov.querySelector('.cp-qs'),
+          replayBtn = ov.querySelector('[data-act="replay"]'), skipBtn = ov.querySelector('[data-act="skipread"]');
+
+      function revealQs() {
+        items.forEach(function (li) { li.classList.add('on'); li.classList.remove('now'); });
+        qs.hidden = false; replayBtn.hidden = false; skipBtn.hidden = true;
+      }
+      function readFrom(k, then, tok) {
+        if (tok !== runId || !document.getElementById('cp-ov')) return;
+        if (k >= items.length) { then(); return; }
+        items.forEach(function (li) { li.classList.remove('now'); });
+        var li = items[k]; li.classList.add('on', 'now');
+        try { li.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (e) { /* ignore */ }
+        var w = c.words[k];
+        speak(w[0] + '. ' + w[1] + '.', function () { setTimeout(function () { readFrom(k + 1, then, tok); }, 350); });
+      }
+      setTimeout(function () { readFrom(0, revealQs, tok0); }, 400);
+
       ov.addEventListener('click', function (e) {
+        var act = e.target.closest('[data-act]');
+        if (act && act.dataset.act === 'skipread') { runId++; if (SYN) SYN.cancel(); revealQs(); return; }
+        if (act && act.dataset.act === 'replay') { if (SYN) SYN.cancel(); var t2 = ++runId; readFrom(0, function () { items.forEach(function (li) { li.classList.remove('now'); }); }, t2); return; }
         var o = e.target.closest('.cp-o');
         if (o) {
           var box = o.closest('.cp-q'); if (box.dataset.done) return; box.dataset.done = '1';
@@ -107,12 +165,12 @@
           return;
         }
         if (e.target.closest('.cp-go') || e.target.closest('.cp-skip')) {
+          runId++; if (SYN) SYN.cancel();
           ov.remove(); open = false;
           var btn2 = document.getElementById('btn-play');
           if (btn2) btn2.click(); else if (audioEl) audioEl.play();
         }
       });
-      var first = ov.querySelector('.cp-o'); if (first) try { first.focus({ preventScroll: true }); } catch (err) { /* ignore */ }
     }
 
     setInterval(function () {
