@@ -150,7 +150,7 @@ export default function Home() {
             <h2 className="mt-1 text-2xl font-extrabold">Dec 8 Test Practice</h2>
             <p className="mt-1 text-indigo-100">
               Light · Sound · Plants &amp; photosynthesis: night-before Exam Cram (don&apos;t drop marks) plus 6 MCQ
-              papers and 3 written papers, 18 questions each.
+              papers and 4 written papers, 18 questions each.
             </p>
           </div>
           <div className="flex shrink-0 flex-wrap gap-2.5 sm:flex-col md:flex-row">
