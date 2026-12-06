@@ -472,7 +472,7 @@ export function ShortsHub({
   const shownCaption = liveCaption?.clipId === current.id ? liveCaption.text : current.summary;
 
   return (
-    <div className={topicId ? "space-y-5 pb-6" : "mx-auto max-w-6xl space-y-6 px-4 py-6 pb-28"}>
+    <div className={topicId ? "min-w-0 max-w-full space-y-5 overflow-x-hidden pb-6" : "mx-auto max-w-6xl min-w-0 space-y-6 overflow-x-hidden px-4 py-6 pb-28"}>
       {!topicId ? (
         <header className="flex flex-wrap items-end justify-between gap-3 rounded-3xl border border-indigo-100 bg-gradient-to-br from-indigo-50 via-white to-sky-50 p-6">
           <div>
@@ -574,9 +574,9 @@ export function ShortsHub({
         </div>
       ) : null}
 
-      <div className="grid items-start gap-6 lg:grid-cols-[400px_1fr]">
+      <div className="grid min-w-0 grid-cols-1 items-start gap-6 lg:grid-cols-[400px_1fr]">
         {/* Vertical 9:16 Phone-Framed Shorts Player */}
-        <div className="mx-auto w-full max-w-[390px]">
+        <div className="mx-auto w-full min-w-0 max-w-[390px]">
           <div
             onTouchStart={onTouchStart}
             onTouchEnd={onTouchEnd}
@@ -732,12 +732,12 @@ export function ShortsHub({
                 </div>
               </div>
 
-              <div className="flex items-center justify-between gap-1.5">
+              <div className="flex flex-wrap items-center justify-between gap-1 sm:gap-1.5">
                 <button
                   type="button"
                   disabled={!prevClip}
                   onClick={() => prevClip && selectClip(prevClip, true)}
-                  className="rounded-xl bg-white/15 px-2.5 py-2 text-xs font-extrabold text-white enabled:hover:bg-white/25 disabled:opacity-35"
+                  className="whitespace-nowrap rounded-xl bg-white/15 px-2 py-1.5 text-xs font-extrabold text-white enabled:hover:bg-white/25 disabled:opacity-35 sm:px-2.5 sm:py-2"
                 >
                   ↑ Prev
                 </button>
@@ -745,7 +745,7 @@ export function ShortsHub({
                   type="button"
                   onClick={replayClip}
                   aria-label="Replay Short"
-                  className="rounded-xl bg-white/15 px-2.5 py-2 text-xs font-extrabold text-white hover:bg-white/25"
+                  className="whitespace-nowrap rounded-xl bg-white/15 px-2 py-1.5 text-xs font-extrabold text-white hover:bg-white/25 sm:px-2.5 sm:py-2"
                   title="Replay from start"
                 >
                   ↺
@@ -753,7 +753,7 @@ export function ShortsHub({
                 <button
                   type="button"
                   onClick={togglePlay}
-                  className="rounded-xl bg-sky-500 px-3.5 py-2 text-xs font-extrabold text-slate-950 hover:bg-sky-400"
+                  className="whitespace-nowrap rounded-xl bg-sky-500 px-2.5 py-1.5 text-xs font-extrabold text-slate-950 hover:bg-sky-400 sm:px-3.5 sm:py-2"
                 >
                   {playing ? "⏸ Pause" : "▶ Play"}
                 </button>
@@ -761,7 +761,7 @@ export function ShortsHub({
                   type="button"
                   disabled={!nextClip}
                   onClick={() => nextClip && selectClip(nextClip, true)}
-                  className="rounded-xl bg-white/15 px-2.5 py-2 text-xs font-extrabold text-white enabled:hover:bg-white/25 disabled:opacity-35"
+                  className="whitespace-nowrap rounded-xl bg-white/15 px-2 py-1.5 text-xs font-extrabold text-white enabled:hover:bg-white/25 disabled:opacity-35 sm:px-2.5 sm:py-2"
                 >
                   ↓ Next
                 </button>
@@ -769,14 +769,14 @@ export function ShortsHub({
                   <button
                     type="button"
                     onClick={onPractise}
-                    className="rounded-xl bg-emerald-500 px-2.5 py-2 text-xs font-extrabold text-slate-950 hover:bg-emerald-400"
+                    className="whitespace-nowrap rounded-xl bg-emerald-500 px-2 py-1.5 text-xs font-extrabold text-slate-950 hover:bg-emerald-400 sm:px-2.5 sm:py-2"
                   >
                     ⚡ Quiz
                   </button>
                 ) : (
                   <Link
                     href={`/topic/${current.topicId}?tab=quiz`}
-                    className="rounded-xl bg-emerald-500 px-2.5 py-2 text-xs font-extrabold text-slate-950 hover:bg-emerald-400"
+                    className="whitespace-nowrap rounded-xl bg-emerald-500 px-2 py-1.5 text-xs font-extrabold text-slate-950 hover:bg-emerald-400 sm:px-2.5 sm:py-2"
                   >
                     ⚡ Quiz
                   </Link>
@@ -786,14 +786,14 @@ export function ShortsHub({
           </div>
         </div>
 
-        <div className="space-y-3">
-          <div className="flex items-center justify-between">
+        <div className="min-w-0 space-y-3">
+          <div className="flex flex-wrap items-center justify-between gap-2">
             <h3 className="text-base font-extrabold text-slate-900">
               {topicId ? "All Concept Shorts in This Topic" : `Shorts Reel (${pool.length})`}
             </h3>
             <span className="text-xs text-slate-500">Tap any concept to jump straight in</span>
           </div>
-          <div className="grid max-h-[76vh] gap-2.5 overflow-y-auto pr-1 sm:grid-cols-2">
+          <div className="grid max-h-[76vh] grid-cols-1 gap-2.5 overflow-y-auto pr-1 sm:grid-cols-2">
             {pool.map((sh) => {
               const isCur = sh.id === current.id;
               const isDone = !!watched[sh.id];
@@ -802,21 +802,21 @@ export function ShortsHub({
                   key={sh.id}
                   type="button"
                   onClick={() => selectClip(sh, true)}
-                  className={`flex flex-col justify-between rounded-2xl border bg-white p-3.5 text-left shadow-sm transition hover:border-indigo-400 ${
+                  className={`flex min-w-0 w-full flex-col justify-between overflow-hidden rounded-2xl border bg-white p-3.5 text-left shadow-sm transition hover:border-indigo-400 ${
                     isCur ? "border-2 border-indigo-600 ring-2 ring-indigo-100" : "border-slate-200"
                   }`}
                 >
-                  <div>
-                    <div className="flex items-center justify-between gap-2 text-xs font-bold text-indigo-600">
-                      <span className="truncate">
+                  <div className="min-w-0 w-full">
+                    <div className="flex min-w-0 items-center justify-between gap-2 text-xs font-bold text-indigo-600">
+                      <span className="min-w-0 truncate">
                         {sh.topicIcon} {sh.topicShort} · #{sh.index}/{sh.totalInTopic}
                       </span>
                       <span className="shrink-0 rounded bg-slate-100 px-1.5 py-0.5 tabular-nums text-slate-600">
                         {fmtSec(sh.durationSec)}
                       </span>
                     </div>
-                    <div className="mt-1 font-extrabold leading-snug text-slate-900">{sh.title}</div>
-                    <p className="mt-1 line-clamp-2 text-xs text-slate-500">{sh.summary}</p>
+                    <div className="mt-1 break-words font-extrabold leading-snug text-slate-900">{sh.title}</div>
+                    <p className="mt-1 line-clamp-2 break-words text-xs text-slate-500">{sh.summary}</p>
                   </div>
                   <div className="mt-2.5 flex items-center justify-between text-[11px] font-bold">
                     <span className={isCur ? "text-indigo-600" : "text-slate-400"}>

@@ -1,10 +1,25 @@
 // Types shared between the client store and the server API.
 
+export interface SavedAiMarkPoint {
+  point: string;
+  awarded: boolean;
+  reason: string;
+}
+
+export interface SavedAiMark {
+  awarded: number;
+  marks: number;
+  points: SavedAiMarkPoint[];
+  verdict: "full" | "partial" | "none";
+  feedback: string;
+}
+
 /** State of a single paper / quiz attempt, used for autosave + resume. */
 export interface AttemptState {
   index: number;
   answers: Record<string, number | string>;
   scores: Record<string, number>;
+  aiResults?: Record<string, SavedAiMark>;
   completed: boolean;
   updatedAt: number;
 }
@@ -120,12 +135,38 @@ function mapOf<T>(v: unknown, item: (value: unknown) => T | undefined): Record<s
 }
 const flag = (v: unknown): true | undefined => (v ? true : undefined);
 
+function savedAiMarkOf(v: unknown): SavedAiMark | undefined {
+  if (!isObj(v) || !Array.isArray(v.points)) return undefined;
+  const verdict = v.verdict === "full" || v.verdict === "partial" || v.verdict === "none" ? v.verdict : undefined;
+  const marks = Math.floor(num(v.marks));
+  if (!verdict || marks < 1 || marks > 30) return undefined;
+  const points: SavedAiMarkPoint[] = [];
+  for (const item of v.points.slice(0, 30)) {
+    if (!isObj(item) || typeof item.point !== "string" || typeof item.awarded !== "boolean") continue;
+    points.push({
+      point: item.point.slice(0, 400),
+      awarded: item.awarded,
+      reason: str(item.reason).slice(0, 240),
+    });
+  }
+  if (!points.length) return undefined;
+  return {
+    awarded: Math.max(0, Math.min(marks, Math.floor(num(v.awarded)))),
+    marks,
+    points,
+    verdict,
+    feedback: str(v.feedback).slice(0, 600),
+  };
+}
+
 function attemptOf(v: unknown): AttemptState | undefined {
   if (!isObj(v)) return undefined;
+  const aiResults = mapOf(v.aiResults, savedAiMarkOf);
   return {
     index: Math.max(0, Math.floor(num(v.index))),
-    answers: mapOf(v.answers, (a) => (typeof a === "number" || typeof a === "string" ? a : undefined)),
+    answers: mapOf(v.answers, (a) => (typeof a === "number" ? a : typeof a === "string" ? a.slice(0, 4000) : undefined)),
     scores: mapOf(v.scores, (s) => (typeof s === "number" && Number.isFinite(s) ? s : undefined)),
+    ...(Object.keys(aiResults).length > 0 ? { aiResults } : {}),
     completed: v.completed === true,
     updatedAt: num(v.updatedAt),
   };

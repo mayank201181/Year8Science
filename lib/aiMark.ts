@@ -1,6 +1,6 @@
 // Shared types, strict response validation, and client helper for /api/mark.
 
-export const MAX_STUDENT_ANSWER_CHARS = 2000;
+export const MAX_STUDENT_ANSWER_CHARS = 4000;
 
 export interface AiMarkSchemePoint {
   point: string;
@@ -133,10 +133,17 @@ export function validateAiMarkResponse(
 /** Client-side call to POST /api/mark with timeout and safe fallback error codes. */
 export async function requestAiMark(
   payload: AiMarkRequest,
-  timeoutMs = 25000,
+  timeoutMs = 60000,
 ): Promise<AiMarkCallResult> {
   if (typeof fetch !== "function") {
     return { ok: false, code: "failed", error: "Fetch unavailable." };
+  }
+  if (payload.studentAnswer.length > MAX_STUDENT_ANSWER_CHARS) {
+    return {
+      ok: false,
+      code: "failed",
+      error: `Answer is too long (maximum ${MAX_STUDENT_ANSWER_CHARS} characters).`,
+    };
   }
   const controller = typeof AbortController !== "undefined" ? new AbortController() : null;
   const timer = controller ? setTimeout(() => controller.abort(), timeoutMs) : null;
@@ -144,10 +151,7 @@ export async function requestAiMark(
     const res = await fetch("/api/mark", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        ...payload,
-        studentAnswer: payload.studentAnswer.slice(0, MAX_STUDENT_ANSWER_CHARS),
-      }),
+      body: JSON.stringify(payload),
       signal: controller?.signal,
     });
     const data = (await res.json().catch(() => null)) as Record<string, unknown> | null;

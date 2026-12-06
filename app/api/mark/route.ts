@@ -34,7 +34,7 @@ where "verdict" is "full" if awarded == marks, "partial" if 0 < awarded < marks,
 function sanitizeMarkScheme(raw: unknown): AiMarkSchemePoint[] {
   if (!Array.isArray(raw)) return [];
   const out: AiMarkSchemePoint[] = [];
-  for (const item of raw.slice(0, 20)) {
+  for (const item of raw.slice(0, 30)) {
     if (typeof item === "string" && item.trim()) {
       out.push({ point: item.trim().slice(0, 400) });
     } else if (item && typeof item === "object" && typeof (item as { point?: unknown }).point === "string") {
@@ -134,7 +134,7 @@ export async function POST(req: Request) {
     const isClaude5 = /\bclaude-[a-z]+-[5-9]\b/.test(MODEL);
     const msg = await client.messages.create({
       model: MODEL,
-      max_tokens: 1000,
+      max_tokens: 3000,
       ...(isClaude5 ? { output_config: { effort: "low" as const } } : { temperature: 0 }),
       system: SYSTEM,
       messages: [{ role: "user", content: userPrompt }],

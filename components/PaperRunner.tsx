@@ -73,7 +73,7 @@ function PaperAttempt(props: Props) {
   const [confirmReset, setConfirmReset] = useState(false);
   const [selfMarks, setSelfMarks] = useState<boolean[]>([]);
   const [marking, setMarking] = useState(false);
-  const [aiResults, setAiResults] = useState<Record<string, AiMarkResult>>({});
+  const [aiResults, setAiResults] = useState<Record<string, AiMarkResult>>(() => initialAttempt?.aiResults ?? {});
   const [fallbackReasons, setFallbackReasons] = useState<Record<string, string>>({});
   const claimedResults = useRef(new Set<string>());
   const markReqId = useRef(0);
@@ -85,12 +85,13 @@ function PaperAttempt(props: Props) {
         index,
         answers,
         scores,
+        ...(Object.keys(aiResults).length > 0 ? { aiResults } : {}),
         completed,
         updatedAt: Date.now(),
         ...next,
       });
     },
-    [saveAttempt, storageKey, index, answers, scores, completed],
+    [saveAttempt, storageKey, index, answers, scores, aiResults, completed],
   );
 
   const q = questions[index];
@@ -155,17 +156,17 @@ function PaperAttempt(props: Props) {
       award(`ans:${storageKey}:${mcq.id}`, 1);
     }
     recordPaperBest?.(storageKey, computeAttemptPct(kind, questions, nextAnswers, scores));
-    saveAttempt(storageKey, { index, answers: nextAnswers, scores, completed, updatedAt: Date.now() });
+    saveAttempt(storageKey, { index, answers: nextAnswers, scores, ...(Object.keys(aiResults).length > 0 ? { aiResults } : {}), completed, updatedAt: Date.now() });
     props.onProgress?.();
   }
 
   // Written answers are marked by AI against the official mark scheme.
   // Falls back to self-marking if AI marking is unavailable or rate-limited.
   async function checkQa() {
-    if (checked || marking || !draft.trim()) return;
+    if (checked || marking || !draft.trim() || draft.length > MAX_STUDENT_ANSWER_CHARS) return;
     const qa = q as QA;
     const qaId = qa.id;
-    const answerText = draft.trim().slice(0, MAX_STUDENT_ANSWER_CHARS);
+    const answerText = draft.trim();
     const reqId = ++markReqId.current;
     setMarking(true);
 
@@ -187,7 +188,8 @@ function PaperAttempt(props: Props) {
       const coverage = result.marks > 0 ? Math.max(0, Math.min(1, result.awarded / result.marks)) : 0;
       const nextAnswers = { ...answers, [qaId]: answerText };
       const nextScores = { ...scores, [qaId]: coverage };
-      setAiResults((prev) => ({ ...prev, [qaId]: result }));
+      const nextAiResults = { ...aiResults, [qaId]: result };
+      setAiResults(nextAiResults);
       setFallbackReasons((prev) => {
         if (!(qaId in prev)) return prev;
         const next = { ...prev };
@@ -205,7 +207,7 @@ function PaperAttempt(props: Props) {
         else if (isPartial) award(`ans:${storageKey}:${qaId}`, 1);
       }
       recordPaperBest?.(storageKey, computeAttemptPct(kind, questions, nextAnswers, nextScores));
-      saveAttempt(storageKey, { index, answers: nextAnswers, scores: nextScores, completed, updatedAt: Date.now() });
+      saveAttempt(storageKey, { index, answers: nextAnswers, scores: nextScores, aiResults: nextAiResults, completed, updatedAt: Date.now() });
       props.onProgress?.();
       return;
     }
@@ -218,7 +220,7 @@ function PaperAttempt(props: Props) {
     const nextAnswers = { ...answers, [qaId]: answerText };
     setAnswers(nextAnswers);
     setChecked(true);
-    saveAttempt(storageKey, { index, answers: nextAnswers, scores, completed, updatedAt: Date.now() });
+    saveAttempt(storageKey, { index, answers: nextAnswers, scores, ...(Object.keys(aiResults).length > 0 ? { aiResults } : {}), completed, updatedAt: Date.now() });
   }
 
   function submitQaAssessment() {
@@ -231,7 +233,7 @@ function PaperAttempt(props: Props) {
     if (result.verdict === "correct") award(`ans:${storageKey}:${qa.id}`, 2);
     else if (result.verdict === "partial") award(`ans:${storageKey}:${qa.id}`, 1);
     recordPaperBest?.(storageKey, computeAttemptPct(kind, questions, answers, nextScores));
-    saveAttempt(storageKey, { index, answers, scores: nextScores, completed, updatedAt: Date.now() });
+    saveAttempt(storageKey, { index, answers, scores: nextScores, ...(Object.keys(aiResults).length > 0 ? { aiResults } : {}), completed, updatedAt: Date.now() });
     props.onProgress?.();
   }
 
@@ -243,7 +245,7 @@ function PaperAttempt(props: Props) {
       recordPaperBest?.(storageKey, computeAttemptPct(kind, questions, answers, scores));
     }
     if (fullyAnswered) award(`done:${storageKey}`, 10);
-    saveAttempt(storageKey, { index, answers, scores, completed: fullyAnswered, updatedAt: Date.now() });
+    saveAttempt(storageKey, { index, answers, scores, ...(Object.keys(aiResults).length > 0 ? { aiResults } : {}), completed: fullyAnswered, updatedAt: Date.now() });
   }
 
   const hasAnyProgress =
@@ -390,7 +392,7 @@ function PaperAttempt(props: Props) {
             onMarkChange={(i, value) => setSelfMarks((marks) => marks.map((mark, j) => j === i ? value : mark))}
             onSubmit={submitQaAssessment}
             savedCoverage={scores[q.id]}
-            aiResult={aiResults[q.id]}
+            aiResult={aiResults[q.id] ?? attempts[storageKey]?.aiResults?.[q.id]}
             fallbackReason={fallbackReasons[q.id]}
             qa={q as QA}
           />
@@ -426,10 +428,10 @@ function PaperAttempt(props: Props) {
           ) : (
             <button
               onClick={checkQa}
-              disabled={checked || marking || draft.trim().length === 0}
+              disabled={checked || marking || draft.trim().length === 0 || draft.length > MAX_STUDENT_ANSWER_CHARS}
               className="rounded-xl bg-indigo-600 px-5 py-2.5 font-semibold text-white shadow-sm transition hover:bg-indigo-700 disabled:cursor-not-allowed disabled:opacity-40"
             >
-              {marking ? "Marking…" : checked ? (aiResults[q.id] ? "Marked ✓" : "Compare below") : "Mark my answer"}
+              {marking ? "Marking…" : checked ? (aiResults[q.id] ?? attempts[storageKey]?.aiResults?.[q.id] ? "Marked ✓" : "Compare below") : "Mark my answer"}
             </button>
           )}
 
@@ -616,7 +618,6 @@ function QaBody({
           value={draft}
           onChange={(e) => onChange(e.target.value)}
           disabled={checked || marking}
-          maxLength={MAX_STUDENT_ANSWER_CHARS}
           rows={5}
           aria-label="Your original written answer"
           placeholder="Write your answer here…"
@@ -631,9 +632,23 @@ function QaBody({
             resetKey={qa.id}
           />
         )}
-        {!checked && draft.length > 1500 && (
-          <p className="mt-1 text-right text-xs text-slate-400">
-            {draft.length} / {MAX_STUDENT_ANSWER_CHARS}
+        {!checked && draft.length > 0 && (
+          <p
+            role={draft.length > MAX_STUDENT_ANSWER_CHARS ? "alert" : undefined}
+            aria-live={draft.length >= Math.floor(MAX_STUDENT_ANSWER_CHARS * 0.8) ? "polite" : undefined}
+            className={`mt-1 text-right text-xs ${
+              draft.length > MAX_STUDENT_ANSWER_CHARS
+                ? "font-bold text-rose-600"
+                : draft.length >= Math.floor(MAX_STUDENT_ANSWER_CHARS * 0.8)
+                  ? "font-semibold text-amber-700"
+                  : "text-slate-400"
+            }`}
+          >
+            {draft.length > MAX_STUDENT_ANSWER_CHARS
+              ? `${draft.length.toLocaleString()} / ${MAX_STUDENT_ANSWER_CHARS.toLocaleString()} characters — ${(draft.length - MAX_STUDENT_ANSWER_CHARS).toLocaleString()} over the limit (shorten before submitting)`
+              : draft.length >= Math.floor(MAX_STUDENT_ANSWER_CHARS * 0.8)
+                ? `${draft.length.toLocaleString()} / ${MAX_STUDENT_ANSWER_CHARS.toLocaleString()} characters (approaching limit)`
+                : `${draft.length.toLocaleString()} / ${MAX_STUDENT_ANSWER_CHARS.toLocaleString()} characters`}
           </p>
         )}
       </div>
