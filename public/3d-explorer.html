@@ -6,7 +6,7 @@
 <title>Year 8 Science 3D Explorer</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#ffffff">
-<meta name="description" content="Explore digestion, breathing, photosynthesis, light, sound and states of matter with interactive 3D models, spoken tours and KS3 science quizzes.">
+<meta name="description" content="Explore Magnetism & Electricity, Forces, Heat Transfer, Atoms & Elements and the six original topics with interactive 3D models and narrated tours.">
 <link rel="icon" href="data:,">
 <style>
 *{box-sizing:border-box}
@@ -307,11 +307,91 @@ body[data-extra=yes] .progress{margin-bottom:22px}
  body[data-extra=yes] .closeups button+button{margin-top:6px}
  .lab-box{padding:9px;gap:6px;margin-top:10px}
 }
+#topicMenu,#topics{display:none}
+.lab-options>strong{display:block;margin-bottom:5px;font-size:.87rem}
+.lab-options .lab-btn{min-height:41px}
+.lab-options .lab-row{gap:5px}
+.lab-box #labResult{white-space:pre-line;line-height:1.35;font-size:.95rem}
+.lab-box .knob span{max-width:46%}
+.lab-box .knob input{cursor:pointer}
+body[data-custom=yes] #hero{height:clamp(70px,12vh,125px)}
+body[data-interactive=yes] #hero{display:none}
+body[data-custom=yes] .lab-btn{padding:6px 9px;line-height:1.18}
+body[data-custom=yes] #tags button{white-space:normal;max-width:min(32%,193px);text-wrap:balance;overflow-wrap:anywhere}
+body[data-custom=yes] #viewname{max-width:38%;text-align:right}
+body[data-custom=yes] .closeups{padding-top:15px;margin-top:17px}
+body[data-custom=yes] .closeups button+button{margin-top:5px}
+body[data-custom=yes] .closeups button{font-size:.96rem}
+body[data-custom=yes] .closeups button[aria-current=true]{background:#e0f6f0;color:var(--deep)}
+body[data-custom=yes] .closeups .thumb{flex-shrink:0}
+@media(min-width:741px) and (min-height:611px){
+ body.many{--header:120px}
+ .many header{padding:0 clamp(12px,1.5vw,26px);flex-direction:row}
+ .many nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));flex:1 1 1150px;gap:3px;padding:5px;border-radius:24px}
+ .many .tab{font-size:clamp(.86rem,1vw,1rem);padding:1px 5px;line-height:1.15;min-height:45px;border-radius:19px}
+ .many .tab svg{width:19px;height:19px}
+ .many h1{font-size:clamp(1.06rem,1.46vw,1.48rem)}
+ body:not(.many) nav{flex:0 1 790px;max-width:830px}
+ body:not(.many) .tab{flex:1 1 0}
+}
+@media(min-width:741px) and (max-width:1190px) and (min-height:611px){
+ .many header{flex-direction:column;gap:6px}
+ body.many{--header:153px}
+ .many nav{flex:0 0 auto;max-width:100%;width:100%}
+ body:not(.many) nav{flex:0 0 auto;width:min(100%,760px)}
+}
+@media(min-width:1191px) and (max-width:1280px) and (min-height:611px){
+ body:not(.many) nav{flex:0 0 auto}
+}
+@media(max-width:900px) and (min-height:740px),(max-width:740px){
+ body[data-custom=yes] .closeups{margin-top:10px;padding-top:10px;gap:6px;grid-template-columns:repeat(auto-fit,minmax(min(112px,30%),1fr))}
+ body[data-custom=yes] .closeups button{font-size:.85rem}
+ body[data-custom=yes] .closeups button+button{margin-top:0}
+ body[data-custom=yes] .lab-btn{min-height:39px}
+ body[data-custom=yes][data-interactive=yes][data-mode=explore] #scene{min-height:284px;height:clamp(284px,calc(100svh - var(--header) - 320px),700px)}
+ body[data-custom=yes] #tags button{max-width:min(30%,170px)}
+}
+@media(max-width:740px),(max-height:610px){
+ body.many,body.few{--header:108px}
+ body.few nav{grid-template-columns:repeat(var(--n),minmax(0,1fr));min-height:54px}
+ .few nav .tab{line-height:1.15;padding:1px 3px;font-size:clamp(.77rem,3.35vw,.955rem);overflow-wrap:anywhere}
+ .many header{position:relative;align-items:stretch;padding:4px 9px;gap:6px}
+ .many #topics{display:flex;align-items:center;justify-content:center;position:absolute;right:10px;top:5px;border:1px solid #d3e2e9;min-height:36px;padding:0 10px;gap:6px;color:#00746e;font-size:.88rem}
+ .many #topics svg{width:17px}
+ .many h1{font-size:clamp(.88rem,4.2vw,1.14rem)}
+ .many nav{position:relative;display:flex;flex-direction:row;justify-content:flex-start;flex:0 0 auto;width:100%;max-width:none;overflow-x:auto;scrollbar-width:none;border-radius:19px;padding:4px}
+ .many nav::-webkit-scrollbar{display:none}
+ .many nav .tab{flex:0 0 auto;max-width:148px;min-width:88px;font-size:.89rem;min-height:43px;padding:0 12px}
+ #topicMenu{position:fixed;top:50px;right:9px;z-index:20;width:min(94%,430px);max-height:calc(100svh - 65px);overflow:auto;padding:9px;border-radius:20px;display:grid;grid-template-columns:1fr 1fr;gap:4px;border:1px solid #c6dfe1;background:white;box-shadow:0 8px 50px #00264838}
+ #topicMenu button{min-height:53px;text-align:left;justify-content:flex-start;padding:5px 9px;gap:6px;line-height:1.15;font-size:.87rem}
+ #topicMenu button[aria-pressed=true]{background:var(--green);color:white}
+ #topicMenu .icon{width:16px;height:16px}
+}
+@media(max-width:370px){
+ .many #topics svg{display:none}
+ .many #topics{font-size:.81rem;padding:0 7px}
+ .many h1 .brand{width:26px;height:26px}
+ .many h1{font-size:.835rem}
+ #topicMenu .icon{display:none}
+}
+@media(orientation:landscape) and (max-height:610px) and (min-width:660px){
+ body.many,body.few{--header:60px}
+ body.many header{align-items:center;gap:5px;padding:0 6px}
+ .many #topics{position:static;flex:0 0 auto}
+ .many h1{font-size:0}
+ .many nav{flex:1 1 0;min-width:0}
+ .many nav .tab{font-size:.85rem}
+ body[data-custom=yes][data-interactive=yes][data-mode=explore] #scene{height:100%;min-height:0}
+}
+body[data-custom=yes] .thumb{display:flex;align-items:center;justify-content:center}
+body[data-custom=yes] .closeups .thumb .icon{width:25px;height:25px;display:block;margin:0;color:inherit;stroke:currentColor}
+body[data-custom=yes] .thumb+span{flex:1}
+@media(max-width:740px){body[data-custom=yes] .closeups .thumb .icon{width:21px;height:21px}}
 
 </style>
 </head>
-<body>
-<header><h1><svg class="brand" width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="14" fill="#00786f"/><g fill="none" stroke="#fff" stroke-width="1.8"><ellipse cx="22" cy="22" rx="16" ry="6.6" transform="rotate(-38 22 22)"/><ellipse cx="22" cy="22" rx="16" ry="6.6" transform="rotate(43 22 22)"/></g><circle cx="22" cy="22" r="3.65" fill="#ffda79"/></svg>Year 8 Science <span>3D Explorer</span></h1><nav role="tablist" aria-label="Science explorers"></nav></header>
+<body class="many" style="--n:4">
+<header><h1><svg class="brand" width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="14" fill="#00786f"/><g fill="none" stroke="#fff" stroke-width="1.8"><ellipse cx="22" cy="22" rx="16" ry="6.6" transform="rotate(-38 22 22)"/><ellipse cx="22" cy="22" rx="16" ry="6.6" transform="rotate(43 22 22)"/></g><circle cx="22" cy="22" r="3.65" fill="#ffda79"/></svg>Year 8 Science <span>3D Explorer</span></h1><button id="topics" aria-controls="topicMenu" aria-expanded="false">Topics</button><div id="topicMenu" hidden></div><nav role="tablist" aria-label="Science explorers"></nav></header>
 <main id="explorer" role="tabpanel">
 <section id="scene" aria-label="Interactive 3D model">
 <canvas id="viewport" aria-label="3D model. Use arrow keys to rotate and plus or minus to zoom." tabindex="0"></canvas>
@@ -324,6 +404,7 @@ body[data-extra=yes] .progress{margin-bottom:22px}
 <aside id="side"><div id="panel"></div><footer></footer></aside>
 </main>
 <script>
+
 (function(){
 "use strict";
 /*
@@ -3562,7 +3643,7 @@ for (const [colour,intensity,x,y,z] of [[0xfff8ef,2.14,-4,6,6],[0xd6ecff,.66,4,0
 function use(key){
   if(!sets[key]){
     let pieces=extraModels[key]?[extraModels[key](T)]:key==='gut'?[gut(T),mouth(T)]:key==='chest'?[chest(T),upperAir(T)]:[key==='micro'?villi(T):alveolus(T)]
-    const group=new T.Group(),anchors={}
+    const group=new T.Group(),anchors=mod.scenes?pieces[0].anchors:{}
     for(const p of pieces){group.add(p.group);Object.assign(anchors,p.anchors)}
     scene.add(group)
     sets[key]={group,anchors,update(...args){for(const p of pieces)p.update?.(...args)}}
@@ -3577,6 +3658,7 @@ function isMicro(){return showing==='micro'||showing==='sac'}
 let W=1,H=1,dirty=true,drag=false,flight=null,pose,shown=[],updated=0,low=false
 const view=(y,size,x=0,z=0,yaw=0,pitch=0,width=size*.95)=>({x,y,z,yaw,pitch,size,width})
 function framing(){
+ if(mod.scenes)return frameForTopic()
  if(which>=2)return newFrame()
  const id=selected
  const front=which?view(-29.5,59,0,0,0,0,41):view(-43.6,91,0,0,0,0,46)
@@ -3611,12 +3693,12 @@ function fit(){
  if(!selected&&W>760&&H>620){padTop=18;padBottom=22}
  const usable=Math.max(170,H-padTop-padBottom)
  const hasCrowding=selected==='mouth'||selected==='saliva'||(mode==='tour'&&which&&step>=2&&step<=4)
- const usableW=which>=2?W-(W>680?Math.min(W*.28,270):W<490?50:125):selected?W-(W>620?(hasCrowding?230:155):hasCrowding?54:20):W-8
+ const usableW=(mod.scenes||which>=2)?W-(W>680?Math.min(W*.28,270):W<490?50:125):selected?W-(W>620?(hasCrowding?230:155):hasCrowding?54:20):W-8
  const unit=Math.max(d.size/usable,d.width/usableW)
  return {...d,size:H*unit,y:d.y+(padTop-padBottom)*unit*.5}
 }
 function aim(animate=true){
- const key=which>=2?labKey:villus.includes(selected)?'micro':sac.includes(selected)?'sac':which?'chest':'gut'
+ const key=(mod.scenes||which>=2)?labKey:villus.includes(selected)?'micro':sac.includes(selected)?'sac':which?'chest':'gut'
  const changed=showing!==key
  use(key)
  const d=fit()
@@ -3647,6 +3729,7 @@ const dots={oxygen:'#00a995',co2:'#ee9212',lacteal:'#399853'}
 const leftSide=['mouth','liver','gall','small','rectum','trachea','right','ribs','diaphragm','bronchi','capillaries','co2','capillary','incisors','premolars']
 function labelSet(){
  if(!labels||!renderer)return []
+ if(mod.scenes)return topicTags()
  if(which>=2)return newLabels()
  if(isMicro())return showing==='micro'?villus:sac
  if(teeth.includes(selected))return teeth
@@ -3666,7 +3749,7 @@ function labelSet(){
 }
 function makeLabels(){
  const tags=$('#tags'),lines=$('#lines');tags.replaceChildren();lines.replaceChildren()
- const ids=labelSet()
+ const ids=labelSet();tagSet=ids.join()
  shown=ids.map(id=>{
    const el=document.createElement('button'),a=document.createElementNS('http://www.w3.org/2000/svg','g')
    const colour=dots[id]|| (selected===id?'#00786f':'#267691')
@@ -3674,10 +3757,10 @@ function makeLabels(){
    el.innerHTML=(dots[id]?'<i class="dot" style="--colour:'+colour+'"></i>':'')+mod.parts[id][0]
    a.innerHTML='<path stroke="'+colour+'" stroke-opacity=".75" fill="none" stroke-width="1.4" stroke-linejoin="round"/><circle r="4.3" fill="'+colour+'" stroke="#fff" stroke-width="1.8"/>'
    tags.append(el);lines.append(a)
-   return {id,el,a,pt:new T.Vector3(...sets[showing].anchors[id]),left:which>=2?leftLab.includes(id):leftSide.includes(id)}
+   return {id,el,a,pt:new T.Vector3(...sets[showing].anchors[id]),left:mod.scenes?ids.indexOf(id)%2===0:which>=2?leftLab.includes(id):leftSide.includes(id)}
  })
  for(const o of shown){o.w=o.el.offsetWidth;o.h=o.el.offsetHeight}
- $('#viewname').textContent=which>=2?labNames[labKey]:isMicro()?'Enlarged cutaway':teeth.includes(selected)?'Lower teeth':selected==='alveoli'?'Enlarged detail':''
+ $('#viewname').textContent=(mod.scenes||which>=2)?labNames[labKey]:isMicro()?'Enlarged cutaway':teeth.includes(selected)?'Lower teeth':selected==='alveoli'?'Enlarged detail':''
 }
 function place(){
  if(!shown.length)return
@@ -3686,9 +3769,9 @@ function place(){
  const top=narrow||H<540?61:73,bot=H-(narrow||H<540?58:75)
  for(const o of shown){
    const point=o.pt.clone()
-   if(which>=2){
+   if((mod.scenes||which>=2)){
      point.fromArray(sets[showing].anchors[o.id])
-     if(['guard','stomata'].includes(selected))point.set(...(o.id==='guard'?[2.93,-5.42,0]:[3.8,-5.05,0]))
+     if(!mod.scenes&&['guard','stomata'].includes(selected))point.set(...(o.id==='guard'?[2.93,-5.42,0]:[3.8,-5.05,0]))
    }
    if(showing==='chest'){
      if(o.id==='diaphragm')point.y=-45.94-1.67*breath
@@ -3703,7 +3786,7 @@ function place(){
    o.px=(p.x+1)*W/2;o.py=(1-p.y)*H/2
    const hide=o.px<0||o.px>W||o.py<0||o.py>H
    o.el.hidden=hide;o.a.style.display=hide?'none':''
-   o.isLeft=(which>=2?!['speaker','echo','block','bell','mirror'].includes(showing):!selected||isMicro()||teeth.includes(selected))&&Math.abs(o.px-W/2)>W*.055?o.px<W/2:o.left
+   o.isLeft=((mod.scenes||which>=2)?!['speaker','echo','block','bell','mirror'].includes(showing):!selected||isMicro()||teeth.includes(selected))&&Math.abs(o.px-W/2)>W*.055?o.px<W/2:o.left
  }
  for(const left of [true,false]){
    const list=shown.filter(o=>!o.el.hidden&&o.isLeft===left).sort((a,b)=>a.py-b.py)
@@ -3711,7 +3794,7 @@ function place(){
    const space=bot-top-list.reduce((s,o)=>s+o.h,0)
    const gap=Math.max(1,Math.min(narrow?12:18,space/Math.max(list.length-1,1)))
    if(space<list.length-1){
-     const omit=list.filter(o=>o.id!==selected&&(which>=2||['alveoli','cartilage','rectum','bronchioles','pancreas','pleura','saliva','diaphragm'].includes(o.id)))
+     const omit=list.filter(o=>o.id!==selected&&((mod.scenes||which>=2)||['alveoli','cartilage','rectum','bronchioles','pancreas','pleura','saliva','diaphragm'].includes(o.id)))
      let deficit=list.length-1-space
      for(const o of omit){
        if(deficit<=0)break
@@ -3748,7 +3831,7 @@ function place(){
        const choices=[low,high,...pins.flatMap(p=>[p.py-h-13,p.py+13])].filter(t=>t>=low&&t<=high&&!blocked(t))
        choices.sort((a,b)=>Math.abs(a-y)-Math.abs(b-y))
        if(choices.length)y=choices[0]
-       else if(which>=2&&px>=x-4&&px<=x+w+4&&py>=y-5&&py<=y+h+5){
+       else if((mod.scenes||which>=2)&&px>=x-4&&px<=x+w+4&&py>=y-5&&py<=y+h+5){
          const fits=[py-h-10,py+10].filter(v=>v>=low&&v<=high)
          if(fits.length)y=fits.sort((a,b)=>Math.abs(a-y)-Math.abs(b-y))[0]
          else if(o.id!==selected){el.hidden=true;a.style.display='none';continue}
@@ -3771,12 +3854,16 @@ function pick(x,y){
  const hits=ray.intersectObject(sets[showing].group,true).filter(h=>{
    let o=h.object
    if(!o.userData.part||!mod.parts[o.userData.part])return false
-   if(o.material.opacity<.36&&!(which>=2&&['pupil','block','prism','jar','echo'].includes(o.userData.part)))return false
+   if(!mod.scenes&&o.material.opacity<.36&&!((mod.scenes||which>=2)&&['pupil','block','prism','jar','echo'].includes(o.userData.part)))return false
    for(;o;o=o.parent)if(!o.visible)return false
    return true
  })
- const hit=hits.find(h=>!(which>=2&&h.object.material.opacity<.36&&h.object.userData.part!=='pupil')&&!h.object.userData.passThrough&&(!h.object.userData.pickWhen||h.object.userData.pickWhen(h)))||hits[0]
- if(hit)choose(hit.object.userData.part)
+ const hit=hits.find(h=>!((mod.scenes||which>=2)&&h.object.material.opacity<.36&&h.object.userData.part!=='pupil')&&!h.object.userData.passThrough&&(!h.object.userData.pickWhen||h.object.userData.pickWhen(h)))||hits[0]
+ if(hit){choose(hit.object.userData.part);return}
+ if(mod.scenes&&labels){
+   const nearest=shown.filter(o=>!o.el.hidden).map(o=>[o.id,Math.hypot(x-b.left-o.px,y-b.top-o.py)]).sort((a,b)=>a[1]-b[1])[0]
+   if(nearest&&nearest[1]<18)choose(nearest[0])
+ }
 }
 function zoom(f){if(!pose)return;flight=null;pose.size=clamp(pose.size*f,2.2,175);dirty=true}
 function rotate(dx,dy){if(!pose)return;flight=null;pose.yaw-=dx;pose.pitch+=dy;dirty=true}
@@ -3824,11 +3911,11 @@ function draw(ms){
  }
  if(mode!=='tour')breath=.46-.43*Math.cos(now*1.42)
  else if(which)breath=step===2?.58*smooth(phase):step===3?.58+.42*smooth(phase):step===4?1-smooth(phase):.28-.23*Math.cos(now*1.25)
- if(which>=2&&['tour','explore','detail'].includes(mode))labUpdate(mode==='tour'&&paused?0:dt)
- sets[showing].update(which>=2?labTime:now,selected,mode==='tour'?phase:null,breath,cfg)
+ if((mod.scenes||which>=2)&&['tour','explore','detail'].includes(mode))(mod.scenes?advanceScene:labUpdate)(mode==='tour'&&paused?0:dt)
+ sets[showing].update((mod.scenes||which>=2)?labTime:now,selected,mode==='tour'?phase:null,breath,mod.scenes?values:cfg)
  orient()
  renderer?.render(scene,camera)
- if(dirty||flight||playing||showing==='chest'||which>=2)place()
+ if(dirty||flight||playing||showing==='chest'||(mod.scenes||which>=2))place()
  dirty=false
 }
 
@@ -4125,6 +4212,1273 @@ function doPractical(act){
 }
 
 ;
+// All demonstrations use one rendering context. Meshes are created only when their scene opens.
+function registerTopic(m,key){
+ m.key=key
+ m.lookup={}
+ for(const [k,s] of Object.entries(m.scenes)){
+  labIDs[k]=s.ids
+  for(const id of s.ids.trim().split(/\s+/))m.lookup[id]=k
+  extraModels[k]=s.make
+  labNames[k]=s.name
+  if(!s.still)activeModels.push(k)
+ }
+ m.home=Object.keys(m.scenes)[0]
+ modules.push(m)
+ topics.push(key)
+}
+let values={},experiment=null,previousGuide=false,tagSet=''
+const settingDefaults=e=>Object.fromEntries((e.controls||[]).map(c=>[c.key,c.value??c.min??0]))
+function startScene(id,guide){
+ const last=labKey
+ labKey=id?mod.lookup[id]:mod.home
+ experiment=mod.scenes[labKey]
+ if(last!==labKey||!id||guide||previousGuide)values=settingDefaults(experiment)
+ if(last!==labKey||!id||guide||previousGuide){labTime=0;frozen=false}
+ previousGuide=guide
+ adding=false;airTarget=null
+ experiment.setup?.(values,id,guide)
+ if(guide)experiment.animate?.(values,id,0,0)
+}
+function frameForTopic(){
+ const f=experiment.frame
+ return view(...(typeof f==='function'?f(selected,mode==='tour',values):f))
+}
+function topicTags(){
+ const ids=experiment.labels
+ let names=typeof ids==='function'?ids(selected,mode==='tour',values):ids||experiment.ids.split(/\s+/)
+ const unavailable=labKey==='magCoil'&&(selected==='iron'&&!values.core||selected==='coilField'&&!values.current)||labKey==='magCircuit'&&selected==='branchPath'&&!values.layout
+ names=[...new Set([unavailable?'':selected,...names].filter(Boolean))]
+ let count=H<300&&W<455?(selected?1:3):H<385&&W<590?3:W<510||H<450?4:W<770?6:9
+ return names.slice(0,count)
+}
+function advanceScene(dt){
+ if(!frozen)labTime+=dt
+ if(mode==='tour'&&!paused)experiment.animate?.(values,selected,phase,labTime)
+ if(typeof experiment.labels==='function'&&labels&&renderer&&topicTags().join()!==tagSet)makeLabels()
+ topicReadouts()
+}
+function topicReadouts(){
+ const e=experiment
+ if(!e||mode==='score'||mode==='quiz')return
+ if(e.readout){
+   const msg=typeof e.readout==='function'?e.readout(values,selected,mode==='tour'):e.readout
+   const output=$('#labResult')
+   if(output){output.hidden=!msg;if(output.textContent!==msg)output.textContent=msg||''}
+ }
+ for(const c of e.controls||[]){
+   const out=$('#unit-'+c.key)
+   if(out){
+    const n=Number(values[c.key]),v=(Math.round(n*1e5)/1e5)+(c.unit||'')
+    if(out.textContent!==v)out.textContent=v
+   }
+ }
+}
+function topicBox(){
+ const e=experiment,guide=mode==='tour'
+ let html=''
+ if(e.readout)html+='<div id="labResult" class="formula"></div>'
+ if(!guide){
+   for(const c of e.controls||[]){
+    const n=values[c.key]
+    if(c.options)html+='<div role="group" class="lab-options" aria-label="'+c.label+'"><strong>'+c.label+'</strong><div class="lab-row">'+c.options.map((name,i)=>'<button class="lab-btn" data-option="'+c.key+'" data-number="'+i+'" aria-pressed="'+(n===i)+'">'+name+'</button>').join('')+'</div></div>'
+    else html+='<label class="knob"><span>'+c.label+'</span><input type="range" data-setting="'+c.key+'" min="'+c.min+'" max="'+c.max+'" step="'+(c.step??1)+'" value="'+n+'"><output id="unit-'+c.key+'"></output></label>'
+   }
+   if(!e.still)html+='<div class="lab-row"><button class="lab-btn freeze" data-anim="toggle">'+icon(frozen?'play':'pause')+(frozen?'Resume':'Pause')+'</button><button class="lab-btn" data-anim="restart">'+icon('reset')+'Restart</button></div>'
+ }
+ return html?'<section class="lab-box">'+html+'</section>':''
+}
+function changeValue(key,value){
+ const before=frameForTopic()
+ values[key]=value
+ const f=frameForTopic()
+ if(Object.keys(f).some(k=>f[k]!==before[k])){pose=fit();flight=null}
+ topicReadouts();makeLabels();dirty=true
+}
+document.addEventListener('input',e=>{
+ if(e.target.dataset.setting&&mod.scenes&&mode!=='tour')changeValue(e.target.dataset.setting,Number(e.target.value))
+})
+function animateControl(el){
+ if(el.dataset.option){
+   const k=el.dataset.option
+   changeValue(k,Number(el.dataset.number))
+   for(const b of document.querySelectorAll('[data-option="'+k+'"]'))b.setAttribute('aria-pressed',String(b===el))
+ }else if(el.dataset.anim==='restart'){
+   labTime=0;frozen=false
+   values=settingDefaults(experiment)
+   experiment.setup?.(values,selected,false)
+   const y=$('#side').scrollTop
+   drawPanel();$('#side').scrollTop=y
+   aim(false)
+ }else{
+   frozen=!frozen
+   el.innerHTML=icon(frozen?'play':'pause')+(frozen?'Resume':'Pause')
+ }
+ dirty=true
+}
+function showTopics(expand){
+ const tile=$('#topicMenu'),btn=$('#topics')
+ if(!tile)return
+ if(expand&&mode==='tour')pause()
+ if(expand)tile.innerHTML=modules.map((m,i)=>'<button data-tab="'+i+'" aria-pressed="'+(i===which)+'">'+icon(topics[i])+m.name+'</button>').join('')
+ tile.hidden=!expand
+ btn.setAttribute('aria-expanded',String(expand))
+}
+function alignTabs(){
+ const el=$('#tab'+which),nav=$('nav')
+ if(el&&nav&&nav.scrollWidth>nav.clientWidth)nav.scrollLeft=el.offsetLeft-nav.offsetLeft-(nav.clientWidth-el.offsetWidth)/2
+}
+window.addEventListener('resize',alignTabs)
+
+;
+const badge={
+ magnet:'M4 4v9a8 8 0 0 0 16 0V4h-5v9a3 3 0 0 1-6 0V4ZM4 9h5m6 0h5',
+ force:'M12 21V3m-4 4 4-4 4 4M4 12h16m-4-4 4 4-4 4',
+ thermal:'M9 4a3 3 0 0 1 6 0v8a5.5 5.5 0 1 1-6 0ZM12 7v10m6-11h3m-3 4h2',
+ atoms:'M12 10a2 2 0 1 0 .01 0M4 4c5-5 21 11 16 16S-1 9 4 4Zm16 0C15-1-1 15 4 20S25 9 20 4Z',
+ nets:'m3 7 9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5m-9 5v10',
+ circles:'M12 2a10 10 0 1 1-.01 0ZM12 12V2m0 10 9 4m-10-4h2',
+ transform:'M4 3v17h16ZM4 16h4v4M15 2l7 7m-5 0h5V4',
+ coasts:'M2 9q4-7 8-4l3 3q5 5 9-2M2 14q4-5 10 0t10 0M2 19q4-5 10 0t10 0',
+ coral:'M12 22V9l3-3V2m-3 9L8 7V4m4 13L5 13V9m7 6 7-5V6m-3 7 5 2V18m-17 3h16',
+ storm:'M22 4C8 0 3 9 5 15c2 5 11 4 11-2s-8-5-8-1c0 5 12 6 12-3M2 20c8 4 16 0 17-7',
+ castle:'M3 21V4h4v4h3V4h4v4h3V4h4v17ZM10 21v-5a2 2 0 1 1 4 0v5',
+ ship:'M2 15h20l-4 5H6ZM11 2v13m0-12L4 12h7m3-8v8h7Z',
+ poles:'M2 7h7v10H2zM15 7h7v10h-7ZM4 4l4-2m8 0 4 2',
+ coil:'M1 12h22M5 8q2-8 4 1t-1 10Q6 19 9 11t5-1q2 10-1 9t2-11q4-7 5 8',
+ circuit:'M4 10V4h16v6m-16 4v6h16v-6M1 10h6m-5 4h4m14-6a4 4 0 1 0 .1 0M17 10l5 5m0-5-5 5',
+ lever:'m2 15 20-7M8 21l4-9 4 9ZM4 3v7M1 7l3 3 3-3',
+ feet:'M5 3v9l6 2 2 5H2V3Zm12 1v15h3l2-15Z',
+ pinShape:'M5 3h14v4H5Zm5 4 2 15 2-15',
+ pan:'M3 11h15v6q0 3-3 3H6q-3 0-3-3ZM18 13l5-3M7 8Q4 6 7 3m6 5q-3-2 0-5',
+ rays:'M12 7a5 5 0 1 0 .01 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2',
+ mug:'M4 5h13v13q0 3-3 3H7q-3 0-3-3ZM17 9q9 2 0 7M8 8v9m5-9v9',
+ molecules:'M12 3a5 5 0 1 0 .01 0M5 12a4 4 0 1 0 .01 0M19 12a4 4 0 1 0 .01 0',
+ grid:'M3 3h5v6h8V3h5v18H3ZM3 15h18M3 9h18M8 8v13m8-13v13'
+}
+for(const [k,d] of Object.entries(badge))paths[k]='<path d="'+d+'"/>'
+const lessonSets={magnet:['poles','coil','circuit'],force:['lever','feet','pinShape'],thermal:['pan','rays','mug'],atoms:['molecules','grid']}
+function lessonThumb(key,name,j){
+ const k=lessonSets[key]?.[j]||key
+ const [bg,fg]=[['#e0f6fb','#177c9e'],['#fff0cf','#a45f19'],['#e2f5e5','#208357'],['#eeeafa','#6550ae'],['#fde6e1','#c54d47']][j%5]
+ return '<span class="thumb" style="background:'+bg+';color:'+fg+'">'+icon(k)+'</span>'
+}
+function lessonHero(key){
+ const d=paths[key]
+ return '<svg viewBox="0 0 280 120" aria-hidden="true"><path d="M12 56C27 1 68-2 110 14S200-3 239 21s30 73-8 82-123-10-171 6S4 84 12 56" fill="#e0f6ef"/><g stroke="#047d74" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" fill="#a6e5d4" transform="translate(50 10) scale(4)">'+d+'</g><path d="M28 28h14m-7-7v14m150 58h14m-7-7v14" stroke="#edab3d" stroke-width="4" stroke-linecap="round"/><circle cx="202" cy="48" r="33" fill="#fff"/><g fill="#ffdb85" stroke="#a66125" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" transform="translate(178 24) scale(2)">'+paths[lessonSets[key]?.[0]||key]+'</g></svg>'
+}
+
+;
+((registerTopic)=>{
+registerTopic((()=>{
+const pi=Math.PI, tau=pi*2, {cos,sin,hypot}=Math
+const red=0xe63946,blue=0x1765ae,navy=0x18384e,white=0xffffff,gold=0xffb835,teal=0x008b87
+function kit(T){
+ const group=new T.Group(),anchors={},V=(...a)=>new T.Vector3(...a)
+ const yAxis=V(0,1,0)
+ const enamel=(color,opts)=>new T.MeshPhongMaterial({color,shininess:43,specular:0x4a5058,...opts})
+ const flat=color=>new T.MeshBasicMaterial({color})
+ function add(id,g,col,p,host=group){
+   const m=new T.Mesh(g,col.isMaterial?col:enamel(col))
+   m.userData.part=id;m.position.set(...p);host.add(m);return m
+ }
+ function sub(p=[0,0,0],host=group){const g=new T.Group();host.add(g);g.position.set(...p);return g}
+ function bar(id,a,b,r,col,parent,rTop=r,n=12){
+   const dir=V(...b).sub(V(...a)),m=add(id,new T.CylinderGeometry(rTop,r,dir.length(),n),col,V(...a).lerp(V(...b),.5).toArray(),parent)
+   m.quaternion.setFromUnitVectors(yAxis,dir.normalize());return m
+ }
+ function ball(id,p,r,c,h){return add(id,new T.SphereGeometry(r,18,12),c,p,h)}
+ function box(id,p,size,c,h){return add(id,new T.BoxGeometry(...size),c,p,h)}
+ function curve(id,points,r,c,h,n=56,s=7){
+   const path=new T.CatmullRomCurve3(points.map(p=>V(...p)))
+   return add(id,new T.TubeGeometry(path,n,r,s),c,[0,0,0],h)
+ }
+ function glyph(id,letter,x,y,z,scale,c,h){
+   const strokes={
+     N:[[[-.67,-1],[-.67,1],[.67,-1],[.67,1]]],S:[[[.64,.74],[.32,1],[-.36,1],[-.69,.65],[-.62,.27],[-.27,.09],[.41,-.12],[.66,-.36],[.65,-.73],[.31,-1],[-.38,-1],[-.68,-.76]]],
+     A:[[[-.76,-1],[0,1],[.76,-1]],[[-.5,-.36],[.5,-.36]]],V:[[[-.76,1],[0,-1],[.76,1]]],
+     '+':[[[-.9,0],[.9,0]],[[0,-.9],[0,.9]]],'-':[[[-.9,0],[.9,0]]]
+   }
+   // Merge short round strokes into a single small mesh, with no font dependency.
+   let points=[]
+   for(const stroke of strokes[letter])for(let i=1;i<stroke.length;i++){
+     const [a,b]=stroke[i-1],[d,e]=stroke[i],l=hypot(d-a,e-b),u=(d-a)/l,v=(e-b)/l
+     const corners=[[-.1,-.13],[l+.1,-.13],[l+.1,.13],[-.1,.13]]
+     for(const j of [0,1,2,0,2,3]){
+       const [s,t]=corners[j];points.push((a+u*s-v*t)*scale,(b+v*s+u*t)*scale,0)
+     }
+   }
+   const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(points,3))
+   return add(id,g,flat(c),[x,y,z],h)
+ }
+ function magnet(a,b,x,sz,flip=false){
+   const holder=sub([x,0,0])
+   for(const j of [-1,1]){
+     const north=(j===-1)!==flip,id=north?a:b
+     box(id,[j*2,0,0],[4,2,2],north?red:blue,holder)
+     const letter=north?'N':'S'
+     glyph(id,letter,j*2.97,0,1.01,.55,white,holder)
+     const rear=glyph(id,letter,j*2.97,0,-1.01,.55,white,holder);rear.rotation.y=pi
+     const top=glyph(id,letter,j*2.97,1.01,0,.55,white,holder);top.rotation.x=-pi/2
+     const edge=glyph(id,letter,j*4.01,0,0,.55,white,holder);edge.rotation.y=j*pi/2
+   }
+   holder.scale.setScalar(sz);return holder
+ }
+ return {group,anchors,V,add,sub,flat,enamel,bar,ball,box,curve,glyph,magnet}
+}
+// A pair of effective poles gives smooth, axisymmetric paths outside the bar.
+// Integrate the tangent starting halfway round each path, mirror it to the
+// north end, and carry both ends just inside the opaque body of the magnet.
+function loop(h){
+ // Fit the long return paths into the section while keeping the two poles fixed.
+ h*=2.72
+ const side=[[0,h]]
+ function step(x,y){
+   const u=hypot(x+3.76,y)**-3,v=hypot(x-3.76,y)**-3
+   const a=(x+3.76)*u-(x-3.76)*v,b=y*(u-v),m=hypot(a,b)
+   return [a/m,b/m]
+ }
+ let x=0,y=h
+ for(let i=0;i<360&&hypot(x-3.76,y)>.14;i++){
+   const [a,b]=step(x,y),[c,d]=step(x+.045*a,y+.045*b)
+   x+=.09*c;y+=.09*d;side.push([x,y])
+ }
+ return [...side.slice(1).reverse().map(([x,y])=>[-x,y]),...side].map(([a,b])=>[a,b/2.72])
+}
+function flux(k,id,h,angle,host,j){
+ const {curve,bar,flat}=k,points=loop(h).map(([x,r])=>[x,r*cos(angle),r*sin(angle)])
+ const c=j?0x4f98af:0x007d80,m=flat(c)
+ curve(id,points,.047,m,host,80,6)
+ const i=Math.round(points.length*(j?.42:.34))
+ bar(id,points[i-4],points[i+4],.195,m,host,0)
+ return points
+}
+function field(T){
+ const k=kit(T),{group,anchors,sub,bar,magnet,flat}=k
+ magnet('northPole','southPole',0,1)
+ let track
+ for(let i=0;i<6;i++)for(let j=0;j<4;j++){
+   const points=flux(k,'fieldLines',[2.25,3.62,5.08,6.56][j],i*pi/3,group,i%3!==0)
+   if(i===0&&j===2)track=points
+ }
+ const disc=sub(),needle=sub([0,0,.17],disc)
+ bar('compass',[0,0,-.1],[0,0,.09],1.05,navy,disc,1.05,36)
+ bar('compass',[0,0,.09],[0,0,.13],.94,flat(0xf4fafb),disc,.94,36)
+ for(let j=0;j<8;j++){
+   const x=cos(j*pi/4),y=sin(j*pi/4)
+   bar('compass',[.78*x,.78*y,.14],[.907*x,.907*y,.14],.027,navy,disc)
+ }
+ for(const s of [-1,1]){
+   bar('compass',[0,0,0],[s*.86,0,0],.216,flat(s===1?red:blue),needle,0,4)
+ }
+ bar('compass',[0,0,.17],[0,0,.41],.117,gold,disc)
+ Object.assign(anchors,{northPole:[-2.96,0,1.08],southPole:[2.96,0,1.08],fieldLines:[-.35,-5.06,0],compass:[0,5.08,.6]})
+ function update(t,id,p,b,s){
+   const a=(.17+.66*s.position/100)*(track.length-1),j=Math.floor(a),u=a-j
+   const [x,y]=track[j],[X,Y]=track[j+1]
+   disc.position.set(x+u*(X-x),y+u*(Y-y),.27)
+   needle.rotation.z=Math.atan2(Y-y,X-x);anchors.compass.splice(0,3,disc.position.x,disc.position.y,.72)
+ }
+ return {group,anchors,update}
+}
+function pairs(T){
+ const {group,anchors,sub,magnet,bar}=kit(T)
+ const left=magnet('pairLeft','pairLeft',0,.78),right=[false,true].map(f=>magnet('pairRight','pairRight',0,.78,f))
+ let earlier=-1,began=0
+ const arrows=[1,-1].map(dir=>{
+   const h=sub()
+   for(let sign of [-1,1]){
+     let x=sign*4.55,a=x+dir*sign*1.46,b=x-dir*sign*.75,c=x-dir*sign*1.46
+     bar('poleForce',[a,1.85,0],[b,1.85,0],.115,teal,h)
+     bar('poleForce',[b,1.85,0],[c,1.85,0],.35,teal,h,0)
+   }
+   return h
+ })
+ Object.assign(anchors,{pairLeft:[-2,0,.8],pairRight:[2,0,.8],poleForce:[-4.5,1.85,0]})
+ function update(t,id,p,b,s){
+   if(s.facing!==earlier||t<began){began=t;earlier=s.facing}
+   const mode=s.facing,move=(1-cos(2.8*Math.min(t-began,pi/2.8)))/2
+   const d=3.14+2.84*(mode?move:1-move)
+   left.position.x=-d
+   right.forEach((o,i)=>{o.position.x=d;o.visible=arrows[i].visible=i===mode})
+   anchors.pairLeft[0]=-d;anchors.pairRight[0]=d
+ }
+ return {group,anchors,update}
+}
+function coil(T){
+ const k=kit(T),{group,anchors,sub,bar,box,curve,ball,glyph}=k
+ const core=bar('iron',[-4.03,0,0],[4.03,0,0],.92,0x8994a2,group,.92,40)
+ const winds=[5,10,15].map(n=>{
+   const points=Array.from({length:24*n+1},(_,j)=>[-3+6*j/(24*n),-1.22*cos(j*tau/24),1.22*sin(j*tau/24)])
+   return curve('coil',points,.147,0xeb7829,group,n*18,9)
+ })
+ for(const s of [-1,1]){
+   curve('powerUnit',[[3*s,-1.22,0],[3.12*s,-1.88,0],[2.68*s,-2.4,0],[1.55*s,-2.8,0],[1.34*s,-3.72,1.06]],.107,s===-1?red:navy,group,36,9)
+   ball('powerUnit',[1.34*s,-3.72,1.05],.19,s===-1?red:navy)
+   glyph('powerUnit',s===-1?'+':'-',s*.82,-3.72,.85,.198,white)
+ }
+ box('powerUnit',[0,-3.72,0],[3.62,1.22,1.68],navy)
+ const lit=ball('powerUnit',[0,-3.72,.848],.213,teal)
+ const lines=Array.from({length:7},(_,i)=>{
+   const h=sub()
+   for(const a of [0,pi+.44])flux(k,'coilField',2.18+.61*i,a,h,false)
+   return h
+ })
+ Object.assign(anchors,{iron:[-3.79,0,.7],coil:[2.7,0,1.22],powerUnit:[0,-3.72,1.06],coilField:[0,2.18,0]})
+ function update(t,id,p,b,s){
+   core.visible=!!s.core
+   anchors.iron[0]=s.core?-3.79:-2.72
+   winds.forEach((o,j)=>o.visible=j===s.turns)
+   const n=s.current?1+s.turns+(s.current-1)*2+s.core*2:0
+   lines.forEach((o,j)=>o.visible=j<n)
+   lit.material.color.set(n?0x4cd69c:0x647489)
+   anchors.coilField[1]=2.18+.61*Math.max(0,n-1)
+ }
+ return {group,anchors,update}
+}
+function circuit(T){
+ const {group,anchors,sub,bar,ball,flat,enamel,glyph}=kit(T)
+ const grid=sub(),R=7.45,lo=-4.3,top=2.12,branch=-1.16
+ const wire=(a,b,c,d,h=grid,id='wire',shade=0x246385)=>bar(id,[a,b,0],[c,d,0],.119,shade,h)
+ const contact=(x,y,id,h=grid)=>ball(id,[x,y,0],.225,gold,h)
+ // The external circuit runs clockwise, from the positive button of the cell.
+ wire(-2.87,lo,-R,lo);wire(-R,lo,-R,-3.74);wire(-R,-1.74,-R,branch)
+ wire(-R,branch,-R,top);wire(R,top,R,lo);wire(R,lo,5.05,lo);wire(2.73,lo,.8,lo)
+ const cell=sub([-1,lo,0])
+ bar('cell',[-1.68,0,0],[1.68,0,0],.69,navy,cell,.69,36)
+ bar('cell',[-1.79,0,0],[-.94,0,0],.697,0xdd6a28,cell,.697,36)
+ bar('cell',[-1.99,0,0],[-1.79,0,0],.28,0xbcc4cb,cell)
+ bar('cell',[1.68,0,0],[1.85,0,0],.495,0x96aab8,cell)
+ glyph('cell','+',-1.36,0,.713,.26,white,cell)
+ glyph('cell','-',1.22,0,.713,.26,white,cell)
+ for(const x of [2.73,5.05])contact(x,lo,'switchPart')
+ const lever=sub([2.73,lo,.125])
+ bar('switchPart',[0,0,0],[2.32,0,0],.132,0x38645c,lever)
+ bar('switchPart',[.32,0,0],[1.5,0,0],.205,0x028583,lever)
+ function meter(id,name,c,x,y){
+   const h=sub([x,y,0])
+   bar(id,[0,0,-.43],[0,0,.29],1.055,c,h,1.055,40)
+   bar(id,[0,0,.3],[0,0,.39],.858,flat(0xf2fbff),h,.858,40)
+   glyph(id,name,0,0,.417,.529,c,h)
+   return h
+ }
+ meter('ammeter','A',0x177269,-R,-2.74)
+ const volt=meter('voltmeter','V',0x7851b4,0,5.08)
+ const vshade=0x7851b4
+ for(const sign of [-1,1]){
+   wire(sign*.99,0,sign*1.95,0,volt,'voltmeter',vshade)
+   wire(sign*1.95,0,sign*1.95,top-5.08,volt,'voltmeter',vshade)
+   contact(sign*1.95,top-5.08,'voltmeter',volt)
+ }
+ const serial=sub(),parallel=sub()
+ for(const sign of [-1,1]){
+   wire(sign*R,top,sign*4.04,top,serial)
+   for(const y of [top,branch])wire(sign*R,y,sign*1.04,y,parallel,'branchPath')
+   contact(sign*R,branch,'branchPath',parallel)
+ }
+ wire(-1.96,top,1.96,top,serial)
+ const glass=enamel(0xffdd76,{transparent:true,opacity:.38,depthWrite:false}),filament=flat(0xff9019)
+ const bulbs=[0,1].map(()=>{
+   const h=sub()
+   bar('bulb',[0,0,-.43],[0,0,.19],1.047,0x365575,h,1.047,36)
+   bar('bulb',[0,0,.19],[0,0,.24],.905,0xf5e5bc,h,.905,36)
+   const globe=ball('bulb',[0,0,.31],.94,glass,h)
+   globe.scale.z=1.11
+   for(let side of [-1,1])bar('bulb',[-.54,.54*side,.463],[.54,-.54*side,.463],.088,filament,h)
+   return h
+ })
+ // Mark equal packets of charge at a fixed spacing in time. Each branch
+ // receives alternate packets when the identical bulbs are in parallel.
+ const markers=new T.InstancedMesh(new T.SphereGeometry(.186,10,6),flat(0xffa117),84)
+ markers.frustumCulled=false;markers.userData.part='wire';markers.userData.passThrough=true
+ group.add(markers)
+ const matrix=new T.Matrix4()
+ function send(points,offset,spacing){
+   let d=offset
+   for(let j=1;j<points.length;j++){
+     const [x,y]=points[j-1],[X,Y]=points[j],length=hypot(X-x,Y-y)
+     while(d<length){
+       markers.setMatrixAt(markers.count++,matrix.makeTranslation(x+(X-x)*d/length,y+(Y-y)*d/length,0))
+       d+=spacing
+     }
+     d-=length
+   }
+   return d
+ }
+ const start=[[-2.96,lo],[-R,lo],[-R,branch]],end=[[R,branch],[R,lo],[.74,lo]]
+ const upper=[[-R,branch],[-R,top],[R,top],[R,branch]],lower=[[-R,branch],[R,branch]]
+ Object.assign(anchors,{cell:[-1,lo,.7],wire:[-R,.14,0],switchPart:[3.9,lo,.21],bulb:[3,top,1.22],ammeter:[-R,-2.74,.47],voltmeter:[-3,5.08,.47],branchPath:[4,branch,.04]})
+ function update(t,id,p,b,s){
+   const on=s.closed,split=s.layout
+   serial.visible=!split;parallel.visible=!!split
+   lever.rotation.z=on?0:.56
+   anchors.switchPart.splice(0,2,2.73+1.16*cos(lever.rotation.z),lo+1.16*sin(lever.rotation.z))
+   volt.position.x=anchors.voltmeter[0]=split?0:-3
+   bulbs[0].position.set(split?0:-3,top,0)
+   bulbs[1].position.set(split?0:3,split?branch:top,0)
+   anchors.bulb[0]=split?0:3
+   anchors.branchPath[1]=split?branch:top
+   anchors.wire.splice(0,2,-R,0)
+   glass.color.set(!on?0xc6d7dc:split?0xffbb12:0xffe27f)
+   filament.color.set(!on?navy:split?0xff7000:0xda9329)
+   markers.count=0
+   if(on){
+     const gap=split?(top-branch)/4:1.42
+     const offset=(t*gap*(split?6:1.5))%(2*gap)
+     if(split){
+       send(start,offset%gap,gap)
+       const branchStart=(offset+2*gap-((R-2.96+branch-lo)%(2*gap)))%(2*gap)
+       const out1=send(upper,branchStart,2*gap)
+       const out2=send(lower,(branchStart+gap)%(2*gap),2*gap)
+       send(end,out1,2*gap);send(end,out2,2*gap)
+     }else send([...start,...upper.slice(1),...end.slice(1)],offset%gap,gap)
+   }
+   markers.instanceMatrix.needsUpdate=true;markers.boundingSphere=null
+ }
+ return {group,anchors,update}
+}
+const powered=['Off','Low','High'],setups=['Series','Parallel']
+const fieldHint='The red end of the compass needle points along the field.'
+const coilHint='Compare the number of field lines to see the effect on field strength.'
+const offHint='Current off — the magnetic field of the electromagnet disappears.'
+const openHint='Switch open — no current flows and both bulbs are off.'
+const seriesHint='One loop — the current is the same at both bulbs.'
+const parallelHint='The current splits equally between these identical bulbs and rejoins.'
+const pairHints=['Unlike poles attract.','Like poles repel.']
+return {
+ name:'Magnetism & Electricity',title:'From magnets to circuits',intro:'How can switching on a current make a magnet?',
+ parts:{
+  northPole:['North pole','Outside this bar magnet, the magnetic field points away from the north pole.'],
+  southPole:['South pole','Outside this bar magnet, the magnetic field points towards the south pole.'],
+  fieldLines:['Field lines','The arrows show the direction of the magnetic field and closer lines show a stronger field.'],
+  compass:['Plotting compass','The north end of the needle points in the direction of the magnetic field.'],
+  pairLeft:['Left magnet','The south pole of this magnet faces the other magnet.'],
+  pairRight:['Right magnet','Turning this magnet round changes which pole faces the left magnet.'],
+  poleForce:['Magnetic forces','Unlike poles attract and like poles repel.'],
+  coil:['Coil','A current in the turns of insulated wire produces a magnetic field.'],
+  iron:['Iron core','The soft iron becomes magnetised and strengthens the field when current flows.'],
+  powerUnit:['Power supply','Switching the current off turns off the electromagnet.'],
+  coilField:['Magnetic field','More turns or a greater current make the field stronger when other conditions stay the same.'],
+  cell:['Cell','A cell supplies energy to a circuit.'],
+  wire:['Connecting wire','The wires provide a path for electric current between components.'],
+  switchPart:['Switch','Closing the switch completes the circuit and opening it breaks the circuit.'],
+  bulb:['Bulb','The bulb lights when current flows through it.'],
+  branchPath:['Parallel branches','The current divides between the branches and joins up again.'],
+  ammeter:['Ammeter','An ammeter measures current and is connected in series.'],
+  voltmeter:['Voltmeter','A voltmeter measures voltage and is connected in parallel across a component.']
+ },
+ views:[['poleForce','Attract or repel'],['coil','Electromagnet'],['cell','Circuits']],
+ tour:[
+  ['northPole','Follow the arrows','Outside a bar magnet the magnetic field lines run from the north pole to the south pole.'],
+  ['fieldLines','Where is the field strongest?','The lines are closest together near the poles, where the field is strongest.'],
+  ['compass','Plot the field','The red north end of this plotting compass turns to follow the direction of the magnetic field.'],
+  ['poleForce','Push or pull?','Unlike poles attract each other, but like poles repel each other.'],
+  ['coil','Make an electromagnet','When a current flows through a coil of insulated wire, it creates a magnetic field.'],
+  ['iron','Strengthen the field','You can make the field stronger by adding more turns, increasing the current or putting a soft iron core inside the coil.'],
+  ['powerUnit','Switch it off','When you switch off the current, the electromagnet loses its magnetism.'],
+  ['switchPart','A series circuit','Closing the switch completes the loop, so the same current flows through the cell and both bulbs in series.'],
+  ['branchPath','A parallel circuit','In parallel, the current splits at a junction and joins up again after passing through the branches.'],
+  ['voltmeter','Measure the circuit','Connect an ammeter in series to measure current and a voltmeter in parallel across a bulb to measure voltage.']
+ ],
+ quiz:[
+  ['Which change makes an electromagnet stronger if the other conditions stay the same?',['Decreasing the current','Adding more turns of wire','Removing the iron core'],1,'Each extra turn adds to the magnetic field of the coil.'],
+  ['Two bulbs are connected in series to a cell with the switch closed. What happens to the current?',['It is the same at each bulb.','The first bulb uses some of it up.','It splits between the bulbs.'],0,'The two bulbs share a single path, so the same current flows through both.']
+ ],
+ notes:['N — North pole','S — South pole','+ — Positive terminal','− — Negative terminal','A — Ammeter','V — Voltmeter',fieldHint,...pairHints,coilHint,offHint,openHint,seriesHint,parallelHint,'Moving dots show the direction of conventional current. The meters are treated as ideal. Field lines are a visual model, not measured field strengths.'],
+ refs:['magnets-and-electromagnets/lessons/the-magnetic-field-of-a-bar-magnet','magnets-and-electromagnets/lessons/current-through-an-electromagnet','magnets-and-electromagnets/lessons/electromagnets','series-circuits/lessons/measuring-electric-current','series-circuits/lessons/measuring-voltage','resistance-and-parallel-circuits/lessons/measuring-current-in-a-parallel-circuit'].map(path=>'https://www.thenational.academy/teachers/programmes/science-secondary-ks3/units/'+path),
+ scenes:{
+  magField:{make:field,ids:'northPole southPole fieldLines compass',name:'Bar magnet',labels:['compass','fieldLines','northPole','southPole'],frame:[0,15.5,0,0,.08,.125,18.8],still:true,
+   controls:[{key:'position',label:'Compass position',min:0,max:100,step:1,value:30}],
+   animate:(s,id,p)=>{if(id==='compass')s.position=100*p},
+   readout:()=>fieldHint},
+  magPoles:{make:pairs,ids:'pairLeft pairRight poleForce',name:'Facing poles',frame:[.34,9,0,0,.075,.18,20.45],
+   controls:[{key:'facing',label:'Facing poles',options:['Unlike','Like'],value:0}],
+   animate:(s,id,p)=>{s.facing=+(p>.5)},readout:s=>pairHints[s.facing]},
+  magCoil:{make:coil,ids:'coil iron powerUnit coilField',name:'Electromagnet',frame:[0,14,0,0,.14,.12,17],
+   controls:[{key:'current',label:'Current',options:powered,value:1},{key:'turns',label:'Turns',options:['5','10','15'],value:1},{key:'core',label:'Iron core',options:['Out','In'],value:1}],
+   labels:(id,g,s)=>['coil','powerUnit',...(s.core?['iron']:[]),...(s.current?['coilField']:[])],
+   setup:(s,id)=>{if(id==='iron')s.core=1;if(id==='coilField'&&!s.current)s.current=1},
+   animate:(s,id,p)=>{if(id==='iron'){s.turns=p<.33?0:2;s.current=p<.58?1:2;s.core=+(p>.78)}else if(id==='powerUnit')s.current=+(p<.41)},
+   readout:s=>s.current?coilHint:offHint,still:true},
+  magCircuit:{make:circuit,ids:'cell wire switchPart bulb branchPath ammeter voltmeter',name:'Electric circuit',frame:[.42,13.8,0,0,.025,.065,19.6],
+   controls:[{key:'layout',label:'Circuit',options:setups,value:0},{key:'closed',label:'Switch',options:['Open','Closed'],value:1}],
+   labels:(id,g,s)=>['cell','switchPart','bulb','ammeter','voltmeter',...(s.layout?['branchPath']:[])],
+   setup:(s,id)=>{if(id==='branchPath')s.layout=1},
+   animate:(s,id,p)=>{if(id==='switchPart')s.closed=+(p>.16)},
+   readout:s=>!s.closed?openHint:s.layout?parallelHint:seriesHint}
+ }
+}
+})())
+
+})(m=>registerTopic(m,"magnet"))
+;
+((registerTopic)=>{
+registerTopic((()=>{
+function kit(T){
+  const group=new T.Group(),anchors={},v=(...p)=>new T.Vector3(...p),paints=new Map()
+  function mesh(id,g,c,x=0,y=0,z=0,parent=group){
+    if(!paints.has(c))paints.set(c,new T.MeshPhongMaterial({color:c,shininess:32,specular:0x343a44}))
+    const o=new T.Mesh(g,paints.get(c))
+    if(id)o.userData.part=id
+    o.position.set(x,y,z);parent.add(o);return o
+  }
+  const box=(id,c,x,y,z,w,h,d,parent)=>mesh(id,new T.BoxGeometry(w,h,d),c,x,y,z,parent)
+  const cyl=(id,c,x,y,z,rt,rb,h,parent)=>mesh(id,new T.CylinderGeometry(rt,rb,h,24),c,x,y,z,parent)
+  const oval=(id,c,x,y,z,a,b,d,parent)=>{
+    const o=mesh(id,new T.SphereGeometry(1,20,12),c,x,y,z,parent)
+    o.scale.set(a,b,d);return o
+  }
+  function rod(id,c,a,b,r,R=r,parent=group){
+    const p=v(...a),q=v(...b),diff=q.clone().sub(p),m=p.lerp(q,.5)
+    const o=cyl(id,c,m.x,m.y,m.z,R,r,diff.length(),parent)
+    o.quaternion.setFromUnitVectors(v(0,1,0),diff.normalize());return o
+  }
+  function tube(id,c,P,r){
+    const path=new T.CatmullRomCurve3(P.map(p=>v(...p)))
+    return mesh(id,new T.TubeGeometry(path,Math.max(18,P.length*4),r,8),c)
+  }
+  function arrow(id,c,x,y,z,sign=1){
+    const o=new T.Group();group.add(o)
+    o.position.set(x,y,z);if(sign<0)o.rotation.z=Math.PI
+    const stick=cyl(id,c,0,0,0,.146,.146,1,o)
+    const tip=cyl(id,c,0,0,0,0,.45,1,o)
+    return length=>{
+      const h=Math.min(.94,length*.39)
+      stick.position.y=(length-h)/2;stick.scale.y=length-h+.015
+      tip.position.y=length-h/2;tip.scale.set(Math.min(1,.66+length*.09),h,Math.min(1,.66+length*.09))
+    }
+  }
+  return {group,anchors,mesh,box,cyl,oval,rod,tube,arrow}
+}
+const navy=0x1f3554,teal=0x008e86,red=0xe24937,cream=0xfff4da,gold=0xffab35,blue=0x2479c6
+function diver(T){
+  const {group,anchors,oval,rod,arrow,box}=kit(T)
+  const part='skydiver'
+  // Body faces down, arms spread, knees bent and boots above the hips.
+  oval(part,teal,0,0,.29,.98,.58,1.43)
+  oval(part,navy,0,-.02,-.72,.85,.51,.67)
+  oval(part,navy,0,.52,.11,.79,.41,1.12)
+  oval(part,red,0,.72,.09,.73,.29,.99)
+  for(const s of [-1,1]){
+    const a=[.78*s,.01,1],b=[2.09*s,.2,.7],d=[2.84*s,.68,1.72]
+    oval(part,teal,...a,.43,.42,.52)
+    rod(part,teal,a,b,.4,.32);oval(part,navy,...b,.338,.34,.339)
+    rod(part,teal,b,d,.312,.234)
+    rod(part,cream,[2.57*s,.506,1.35],[2.68*s,.58,1.51],.269,.264)
+    oval(part,navy,...d,.263,.23,.248)
+    oval(part,gold,3.04*s,.81,1.98,.278,.169,.383).rotation.y=s*.58
+    oval(part,gold,2.867*s,.802,2.13,.13,.13,.174)
+    const k=[1.42*s,.04,-2.53],f=[1.68*s,1.41,-3.3]
+    rod(part,navy,[.46*s,0,-.68],k,.458,.354)
+    oval(part,teal,...k,.373,.361,.38);rod(part,navy,k,f,.328,.264)
+    rod(part,teal,[1.58*s,.83,-2.97],[1.62*s,1.07,-3.11],.316,.303)
+    oval(part,navy,1.695*s,1.66,-3.42,.303,.557,.28).rotation.x=-.33
+    oval(part,gold,1.7*s,1.71,-3.62,.287,.534,.119).rotation.x=-.33
+    oval(part,navy,.56*s,-.13,.95,.146,.596,.536)
+  }
+  oval(part,navy,0,0,1.59,.435,.402,.457)
+  oval(part,gold,0,.084,2.023,.68,.688,.697)
+  oval(part,navy,0,.02,2.358,.637,.476,.413)
+  oval(part,0x2d79a2,0,.085,2.48,.559,.339,.327)
+  oval(part,0xacf3ff,-.192,.265,2.711,.212,.049,.047).rotation.z=.22
+  const up=arrow('resistance',blue,0,1.655,0)
+  arrow('weight',red,0,-1.655,0,-1)(5.15)
+  const streaks=[]
+  for(let j=0;j<16;j++){
+    const x=(j%2?1:-1)*(3.9+(j*17%13)*.197)
+    streaks.push(box('',0x9fdbed,x,0,-.9+(j%5)*.36,.053,.7+.34*(j%3),.053))
+  }
+  Object.assign(anchors,{skydiver:[.96,.07,1.02],weight:[0,-6.24,0],resistance:[0,2.12,0]})
+  function update(t,id,p,b,s){
+    const k=s.drag??(s.stage?1:.34),len=5.15*k;up(len)
+    anchors.resistance[1]=1.655+.87*len
+    streaks.forEach((o,j)=>{
+      o.position.y=(t*(2.65+2.22*k)+j*5.31)%11.6-5.8
+      o.scale.y=Math.min(1,(5.8-Math.abs(o.position.y))*1.6)
+    })
+  }
+  return {group,anchors,update}
+}
+function seeSaw(T){
+  const {group,anchors,oval,rod,box,cyl,tube,arrow,mesh}=kit(T)
+  const P='pivot',D='distance',L='anti',R='clockwise',y=-.5
+  box(P,navy,0,-3.32,0,4.6,.32,2.68)
+  box(P,teal,0,-3.095,0,4.33,.15,2.4)
+  for(const z of [-.82,.82]){
+    const path=new T.Shape()
+    path.moveTo(-1.8,-3.03);path.lineTo(-.27,-.32);path.lineTo(.27,-.32);path.lineTo(1.8,-3.03);path.closePath()
+    mesh(P,new T.ExtrudeGeometry(path,{depth:.24,bevelSize:.065,bevelThickness:.06,bevelSegments:2}),teal,0,0,z-.12)
+    rod(P,navy,[0,y,z-.23],[0,y,z+.23],.428)
+    rod(P,gold,[0,y,z-.255],[0,y,z+.255],.27)
+  }
+  box('lever',0xb57437,0,y,0,15.56,.566,1.2)
+  box('lever',0xf7b85e,0,y+.244,0,15.58,.106,1.22)
+  for(let n=-8;n<=8;n++)box(D,navy,n*.882,y+(n%2?.14:.064),.609,.06,n%2?.185:.356,.025)
+  const lengthScale=1.764
+  const fixed=2*lengthScale
+  const pad=box(L,blue,0,y+.37,0,1.08,.157,1.32)
+  box(R,red,fixed,y+.37,0,1.08,.157,1.32)
+  const a=arrow(L,blue,0,y+.46,0),shaft=group.children.at(-1)
+  const b=arrow(R,red,fixed,y+.46,0);b(3*1.21)
+  const far=group.children.at(-1)
+  far.rotation.z=Math.PI;far.position.y=y+.46+3*1.21
+  shaft.rotation.z=Math.PI
+  const mark=box(D,navy,0,-1.45,1.31,.078,.46,.081)
+  const span=box(D,navy,0,-1.45,1.31,1,.068,.068)
+  box(D,navy,0,-1.45,1.31,.08,.46,.08)
+  box(D,navy,fixed,-1.45,1.31,.08,.46,.08)
+  box(D,navy,fixed/2,-1.45,1.31,fixed,.068,.068)
+  Object.assign(anchors,{pivot:[0,y,1.11],distance:[-2,-1.45,1.31],lever:[6.13,y,.62],anti:[-5,1.9,0],clockwise:[fixed,2.8,0]})
+  function update(t,id,p,breath,s){
+    const x=-s.reach*lengthScale,l=1.21*s.load
+    pad.position.x=shaft.position.x=mark.position.x=x
+    span.scale.x=-x;span.position.x=x/2;shaft.position.y=y+.46+l;a(l)
+    anchors.distance[0]=x/2;anchors.anti.splice(0,3,x,y+.46+l*.79,0)
+  }
+  return {group,anchors,update}
+}
+function shoes(T){
+  const {group,anchors,oval,rod,box,cyl,tube,mesh,arrow}=kit(T)
+  const S='snowshoe',H='heel',F='applied'
+  // The contact patches illustrate a force applied at the heel and one spread over the deck.
+  box(S,0xbbe4f1,-4.3,-2.74,0,8.13,.54,4.2)
+  box(S,0xe3f6fb,-4.3,-2.38,0,8.14,.22,4.22)
+  box(H,0xbbe4f1,4.09,-2.74,0,7.61,.54,4.2)
+  box(H,0xe3f6fb,4.09,-2.38,0,7.62,.22,4.22)
+  const ring=[]
+  for(let i=0;i<=40;i++){
+    const q=i/40*2*Math.PI
+    ring.push([-4.3+3.67*Math.cos(q),-2.03+.35*Math.max(0,-Math.cos(q))**6,1.66*Math.sin(q)*(1-.275*Math.cos(q))])
+  }
+  tube(S,0xdf791d,ring,.132)
+  oval(S,0x477d8d,-4.24,-2.105,0,3.57,.165,1.63)
+  for(let i=-4;i<=4;i++){
+    const d=1.46*Math.sqrt(1-(i*.19)**2)*(1-.19*.27*i)
+    rod(S,navy,[-4.3+i*.701,-1.968,-d],[-4.3+i*.701,-1.968,d],.052)
+  }
+  oval(S,navy,-4.55,-1.72,0,2.06,.309,.917)
+  oval(S,teal,-4.55,-1.446,0,1.989,.476,.875)
+  oval(S,teal,-3.847,-.748,0,1.03,1.083,.856)
+  cyl(S,teal,-3.82,.01,0,.996,.889,1.198)
+  cyl(S,navy,-3.82,.569,0,1.04,1.047,.272);cyl(S,0x53657e,-3.82,.715,0,.834,.834,.029)
+  for(let i=0;i<3;i++){
+    const x=-5.22+i*.22
+    tube(S,gold,[[x,-1.026+.176*i,-.47],[x-.12,-.933+.167*i,0],[x,-1.026+.176*i,.47]],.058)
+  }
+  for(const x of [-5.52,-3.44])tube(S,0x334356,[[x,-1.95,-1.16],[x,-1.21,-.813],[x,-1.08,.797],[x,-1.95,1.16]],.128)
+  // A continuous raised arch connects the toe to the narrow heel.
+  const sh=new T.Shape()
+  sh.moveTo(-2.74,-1.958);sh.bezierCurveTo(-1.58,-1.506,-1.22,-1.48,-.88,-1.489)
+  sh.bezierCurveTo(-.21,-1.75,.529,-.27,1.02,.204)
+  sh.quadraticCurveTo(1.53,.86,1.99,.92)
+  sh.bezierCurveTo(2.24,.35,2.18,-.049,2.098,-.48)
+  sh.lineTo(1.31,-.48);sh.bezierCurveTo(.784,-.55,.03,-2.154,-1.04,-2.155)
+  sh.bezierCurveTo(-2.28,-2.206,-2.68,-2.129,-2.74,-1.958)
+  mesh(H,new T.ExtrudeGeometry(sh,{depth:1.07,bevelSize:.105,bevelThickness:.08,bevelSegments:3,curveSegments:12}),0xc03055,4,0,-.535)
+  oval(H,0x681b34,5.654,.668,0,.45,.079,.509).rotation.z=.395
+  cyl(H,navy,5.827,-1.301,0,.35,.103,1.706)
+  cyl(H,red,5.827,-2.189,0,.109,.109,.162)
+  const contact=mesh(H,new T.TorusGeometry(.32,.047,8,28),red,5.827,-2.249,0)
+  contact.rotation.x=Math.PI/2
+  const a=arrow(F,red,-3.82,4.635,0,-1),A=group.children.at(-1)
+  const b=arrow(F,red,5.827,4.635,0,-1),B=group.children.at(-1)
+  Object.assign(anchors,{snowshoe:[-6.19,-2.03,1.6],heel:[5.827,-2.096,.085],applied:[5.827,2.7,.07]})
+  return {group,anchors,update(t,id,p,u,s){
+    const l=s.push*.013;a(l);b(l);A.position.y=B.position.y=1.117+l
+    anchors.applied[1]=1.117+l*.69
+  }}
+}
+function pin(T){
+  const {group,anchors,cyl,rod,box,oval,tube,arrow}=kit(T)
+  cyl('head',gold,0,1.04,0,3.12,3.1,.397)
+  oval('head',0xf8b74e,0,1.23,0,3.12,.23,3.12)
+  cyl('head',0xc98132,0,.833,0,.782,.909,.252)
+  cyl('point',0x8194af,0,-.762,0,.369,.342,3.025)
+  cyl('point',0x677f9d,0,-3.145,0,.342,.038,1.74)
+  box('point',0xbb8250,0,-4.858,0,10,1.692,6.2)
+  box('point',0xe3ad77,0,-4.252,0,10.03,.474,6.24)
+  for(const z of [-1,1])for(let i=0;i<13;i++){
+    box('',0xaa7443,-4.59+.747*i,-4.111-.133*(i%2),3.126*z,.195+(i%4)*.055,.052,.027)
+  }
+  const a=arrow('press',red,0,5.74,0,-1),g=group.children.at(-1)
+  Object.assign(anchors,{head:[-2.898,1.046,.897],point:[0,-3.865,.053],press:[0,3.68,.13]})
+  return {group,anchors,update(t,id,p,u,s){
+    const l=s.press*.207;a(l);g.position.y=l+1.54;anchors.press[1]=1.54+l*.78
+  }}
+}
+const stages=['Speeding up','Terminal velocity']
+const f1='Moment = force × perpendicular distance from the pivot'
+const f2='Pressure = force ÷ area'
+const outcomes=['Anticlockwise turning effect','Balanced moments','Clockwise turning effect']
+const fall=['Weight > air resistance · Speeding up','Weight = air resistance · Terminal velocity']
+return {
+ name:'Forces',title:'Follow a skydiver',intro:'How can a skydiver keep falling when the forces balance?',
+ parts:{
+  skydiver:['Skydiver','The skydiver speeds up when weight is greater than air resistance.'],
+  weight:['Weight','Gravity pulls the skydiver downwards.'],
+  resistance:['Air resistance','Air pushes upwards against the falling skydiver, with a larger force as speed increases.'],
+  lever:['Lever','The beam of this see-saw can turn about the pivot.'],
+  pivot:['Pivot','This is the fixed point about which the lever turns.'],
+  distance:['Distance from pivot','Measure at right angles from the pivot to the line along which the force acts.'],
+  anti:['Anticlockwise moment','The downward force on the left tends to turn this lever anticlockwise.'],
+  clockwise:['Clockwise moment','The downward force on the right tends to turn this lever clockwise.'],
+  applied:['Equal forces','Both red arrows show the same size of downward force.'],
+  snowshoe:['Snowshoe','The wide base spreads the force over a large area, reducing pressure on the snow.'],
+  heel:['Stiletto heel','The narrow heel concentrates the force on a small area, increasing pressure.'],
+  head:['Drawing pin head','The broad head spreads the force over a large area of your thumb.'],
+  point:['Drawing pin point','The tiny contact area creates high pressure on the board.'],
+  press:['Push','A larger push on the same area produces greater pressure.']
+ },
+ views:[['lever','See-saw'],['snowshoe','Snowshoe & heel'],['head','Drawing pin']],
+ tour:[
+  ['weight','Falling through air','The red arrow shows the skydiver’s weight pulling down and the blue arrow shows air resistance pushing up.'],
+  ['skydiver','Unbalanced forces','When weight is greater than air resistance, the forces are unbalanced and the skydiver speeds up.'],
+  ['resistance','Terminal velocity','As the skydiver speeds up, air resistance grows until it balances weight and the skydiver falls at a constant speed called terminal velocity.'],
+  ['pivot','Turning a lever','The turning effect of a force about a pivot is called a moment.'],
+  ['distance','Measuring a moment','Multiply the force by the perpendicular distance from the pivot to the line of the force to find the moment.'],
+  ['anti','Moving the force','Moving the same force further from the pivot increases its turning effect.'],
+  ['clockwise','Balancing the see-saw','The see-saw balances when the total clockwise moment equals the total anticlockwise moment.'],
+  ['applied','Pressure','To find the pressure on a surface, divide the force acting at right angles to it by the area it acts on.'],
+  ['heel','Spreading the force','For the same force, a wide snowshoe produces less pressure than a narrow stiletto heel.'],
+  ['point','Pushing a drawing pin','The broad head keeps pressure on your thumb low while the sharp point creates high pressure on the board.']
+ ],
+ quiz:[
+  ['What happens when a falling skydiver reaches terminal velocity?',['The skydiver stops moving.','The skydiver falls at constant speed.','The skydiver speeds up.'],1,'Air resistance balances weight, so the skydiver continues falling at the same speed.'],
+  ['A downward force of 3 N acts 2 m to the right of the pivot on a level see-saw. Which downward force balances it on the left?',['2 N at 2 m','3 N at 3 m','2 N at 3 m'],2,'Both moments are 6 N m, so the clockwise and anticlockwise moments balance.']
+ ],
+ notes:[...fall,f1,'The level see-saw is shown at release. The right force is 3 N at 2 m, giving a clockwise moment of 6 N m. The left force ranges from 1 N to 4 N at 1 m to 4 m.','Anticlockwise · 2 N × 3 m = 6 N m','Clockwise · 3 N × 2 m = 6 N m',...outcomes,f2,'Illustrative areas and loads. The same force acts on a 500 cm² snowshoe base and a 1 cm² stiletto heel tip. Forces range from 100 N to 300 N.','Snowshoe · 200 N ÷ 500 cm² = 0.4 N/cm²','Heel tip · 200 N ÷ 1 cm² = 200 N/cm²','Same push, smaller contact area, greater pressure.'],
+ refs:['https://www.thenational.academy/teachers/programmes/science-secondary-ks3/units/moving-by-force/lessons/changing-the-speed-of-a-parachute','https://www.thenational.academy/teachers/programmes/science-secondary-ks3/units/hidden-forces/lessons/turning-forces','https://www.thenational.academy/teachers/programmes/science-secondary-ks3/units/hidden-forces/lessons/pressure'],
+ scenes:{
+   forceFall:{make:diver,ids:'skydiver weight resistance',name:'Free fall',frame:[0,14.2,0,0,.225,-.48,14.8],
+    controls:[{key:'stage',label:'Stage of fall',options:stages,value:0}],
+    setup:(s,id,guide)=>{delete s.drag;if(guide)s.stage=0},
+    animate:(s,id,p)=>{if(id==='resistance'){const r=Math.min(1,p*1.88);s.drag=1-.66*(1-r)**2;s.stage=r>=1?1:0}},
+    readout:s=>fall[s.stage]},
+   forceLever:{make:seeSaw,ids:'pivot lever anti clockwise distance',name:'At release',frame:[.58,11,0,0,0,.082,17.3],still:true,
+    controls:[{key:'load',label:'Left force',min:1,max:4,step:1,value:2,unit:' N'},{key:'reach',label:'Left distance',min:1,max:4,step:1,value:3,unit:' m'}],
+    animate:(s,id,p)=>{if(id==='anti')s.reach=Math.min(4,1+Math.floor(4*p))},
+    readout:s=>[f1,'Anticlockwise · '+s.load+' N × '+s.reach+' m = '+s.load*s.reach+' N m','Clockwise · 3 N × 2 m = 6 N m',outcomes[1+Math.sign(6-s.load*s.reach)]].join('\n')},
+   forceFeet:{make:shoes,ids:'snowshoe heel applied',name:'Equal loads',frame:[.68,11,0,0,-.122,.29,18.9],still:true,
+    controls:[{key:'push',label:'Force on each',min:100,max:300,step:50,value:200,unit:' N'}],
+    readout:s=>[f2,'Snowshoe · '+s.push+' N ÷ 500 cm² = '+s.push/500+' N/cm²','Heel tip · '+s.push+' N ÷ 1 cm² = '+s.push+' N/cm²'].join('\n')},
+   forcePin:{make:pin,ids:'head point press',name:'Drawing pin',frame:[-.1,14.4,0,0,.235,.19,14],still:true,
+    controls:[{key:'press',label:'Push',min:5,max:20,step:5,value:15,unit:' N'}],
+    readout:()=>f2+'\nSame push, smaller contact area, greater pressure.'}
+ }
+}
+})())
+
+})(m=>registerTopic(m,"force"))
+;
+((registerTopic)=>{
+registerTopic((()=>{
+ const {PI,sin,cos}=Math
+ const tau=2*PI
+ const grey=0x8198ac,steel=0xbcd2dd,navy=0x28475f,teal=0x078f93,orange=0xe34b22,blue=0x1261af,gold=0xffb531
+ function kit(T){
+   const group=new T.Group(),anchors={}
+   const v=(...args)=>new T.Vector3(...args),up=v(0,1,0)
+   function mesh(id,geo,c,x=0,y=0,z=0,m={},parent=group){
+     const mat=c?.isMaterial?c:new T.MeshPhongMaterial({color:c,shininess:36,specular:0x524c42,...m})
+     const o=new T.Mesh(geo,mat)
+     o.position.set(x,y,z);o.userData.part=id;parent.add(o);return o
+   }
+   const ink=(c,s={})=>new T.MeshBasicMaterial({color:c,...s})
+   const box=(id,c,x,y,z,a,b,d,m,p)=>mesh(id,new T.BoxGeometry(a,b,d),c,x,y,z,m,p)
+   const drum=(id,c,x,y,z,r,h,m,p)=>mesh(id,new T.CylinderGeometry(r,r,h,40),c,x,y,z,m,p)
+   function ring(id,c,x,y,z,r,w,p){
+     const o=mesh(id,new T.TorusGeometry(r,w,8,48),c,x,y,z,{},p);o.rotation.x=PI/2;return o
+   }
+   function tube(id,c,a,b,r,p){
+     const A=v(...a),B=v(...b),k=B.clone().sub(A)
+     const o=drum(id,c,0,0,0,r,k.length(),{},p);o.position.lerpVectors(A,B,.5);o.quaternion.setFromUnitVectors(up,k.normalize())
+     return o
+   }
+   function arrow(id,c,a,b,r,p=group){
+     const A=v(...a),B=v(...b),L=A.distanceTo(B),tip=Math.min(4.2*r,L*.43)
+     const g=new T.Group();p.add(g);g.position.copy(A);g.quaternion.setFromUnitVectors(up,B.clone().sub(A).normalize())
+     const m=ink(c)
+     mesh(id,new T.CylinderGeometry(r,r,L-tip,12),m,0,(L-tip)*.5,0,{},g)
+     mesh(id,new T.ConeGeometry(2.2*r,tip,16),m,0,L-tip*.5,0,{},g)
+     return g
+   }
+   function heater(id,x,y,z){
+     const base=new T.Group();base.position.set(x,y,z);group.add(base)
+     drum(id,navy,0,-.67,0,1.86,.54,{},base)
+     drum(id,steel,0,-.37,0,1.83,.13,{},base)
+     drum(id,0x963f28,0,-.19,0,1.59,.27,{},base)
+     ring(id,ink(gold),0,-.17,0,1.57,.095,base)
+     ring(id,ink(orange),0,-.065,0,1.21,.1,base)
+     const lamp=mesh(id,new T.SphereGeometry(.13,12,8),ink(gold),0,-.67,1.84,{},base)
+     return {base,lamp}
+   }
+   return {group,anchors,v,mesh,box,drum,ring,tube,arrow,ink,heater}
+ }
+ function rod(T){
+   const {group,anchors,mesh,box,drum,ring,arrow,ink,heater}=kit(T)
+   // The front half is cut away between the collars to reveal an enlarged particle model.
+   const wall=mesh('rodWall',new T.CylinderGeometry(1.58,1.58,13.2,32,1,true,PI/2,PI),grey,0,.3,0,{side:T.DoubleSide})
+   wall.rotation.z=PI/2
+   for(const sign of [-1,1]){
+     const cap=drum('rodWall',steel,7.43*sign,.3,0,1.59,1.68);cap.rotation.z=PI/2
+     for(const xx of [6.62,8.17]){
+       const collar=ring('rodWall',grey,sign*xx,.3,0,1.59,.095)
+       collar.rotation.set(0,PI/2,0)
+     }
+   }
+   // An electric heating block couples the flat heater to the rod.
+   const b=heater('rodHeater',-6.76,-1.63,0)
+   box('rodHeater',0xdb6837,-6.76,-1.47,0,2.75,.38,1.82)
+   box('rodWall',navy,6.87,-1.89,0,1.9,1.21,1.48);drum('rodWall',grey,6.87,-2.535,0,1.33,.1)
+   const hot=new T.Color(0xfa5329),cold=new T.Color(0x1879ba),shade=new T.Color()
+   const spheres=new T.InstancedMesh(new T.SphereGeometry(.303,12,8),new T.MeshPhongMaterial({color:0xffffff,shininess:40}),17*4*3)
+   spheres.userData.part='rodParticles';spheres.frustumCulled=false;group.add(spheres)
+   const M=new T.Matrix4(),list=[]
+   for(let z=-1;z<=1;z++)for(let j=0;j<4;j++)for(let i=0;i<17;i++){
+     list.push({x:(i-8)*.762,y:.3+(j-1.5)*.695,z:z*.686,k:i/16,f:(i+33*j+141*z)*135.29})
+   }
+   const flow=arrow('rodFlow',0xe47711,[-6.12,2.93,0],[6.12,2.93,0],.152)
+   Object.assign(anchors,{rodWall:[7.42,.8,1.5],rodHeater:[-7.3,-2.12,1.74],rodParticles:[-3.81,.652,1],rodFlow:[2,2.93,.14]})
+   function update(t,id,p,breath,s){
+     const high=s.rodPower===1
+     const age=.13+s.rodTime*.87
+     b.lamp.material.color.set(high?0xffda4e:0xe8691f)
+     for(let j=0;j<list.length;j++){
+       const q=list[j],th=(high?1:.59)*Math.exp(-q.k/(.045+age*1.17))
+       const a=.015+.052*th,w=(8+9*th)*t
+       M.makeTranslation(q.x+a*sin(w+q.f),q.y+a*sin(w*1.19+q.f*.73),q.z+a*cos(w*1.41+q.f*.39))
+       spheres.setMatrixAt(j,M);spheres.setColorAt(j,shade.copy(cold).lerp(hot,th))
+     }
+     spheres.instanceColor.needsUpdate=spheres.instanceMatrix.needsUpdate=true
+     flow.scale.x=flow.scale.z=(high?1:.67)*(.92+.08*sin(t*3.2))
+   }
+   return {group,anchors,update}
+ }
+ function pan(T){
+   const {group,anchors,v,mesh,drum,ring,tube,ink,heater}=kit(T)
+   const rear=mesh('pan',new T.CylinderGeometry(5.7,5.52,6.9,48,1,true,PI/2,PI),grey,0,.29,0,{side:T.DoubleSide})
+   drum('pan',navy,0,-3.21,0,5.61,.34)
+   ring('pan',steel,0,3.74,0,5.7,.17)
+   ring('pan',grey,0,-3.02,0,5.51,.105)
+   for(const d of [-1,1]){
+     tube('pan',steel,[d*5.51,-3.05,0],[d*5.69,3.73,0],.13)
+     for(const z of [-1,1])tube('pan',grey,[d*5.44,2.19,z],[d*6.83,2.67,z],.27)
+     tube('pan',navy,[d*6.8,2.67,-1.24],[d*6.8,2.67,1.24],.39)
+   }
+   const water=drum('pan',0x49bdef,0,-.16,0,5.43,5.72,{opacity:.2,transparent:true,depthWrite:false,side:T.DoubleSide})
+   water.userData.passThrough=true
+   ring('pan',0x5ac4d2,0,2.7,0,5.39,.046)
+   const heat=heater('panHeater',-3.06,-3.38,0)
+   const g=new T.Group();group.add(g)
+   const nodes=[[-3.74,-1.68],[-3.61,1.43],[-2.51,1.93],[2.5,1.93],[3.74,1.43],[3.74,-1.68],[2.32,-2.08],[-2.28,-2.08]]
+   const path=new T.CatmullRomCurve3(nodes.map(([x,y])=>v(x,y,.36)),true)
+   const stops=[0,.17,.5,.67,1],tags=['warmWater','current','coolWater','current']
+   const up=v(0,1,0)
+   for(let i=0;i<4;i++){
+     const start=stops[i],end=stops[i+1],id=tags[i],colour=[orange,0xcc7835,blue,0x11878e][i]
+     const pts=Array.from({length:18},(_,k)=>path.getPointAt(start+(end-start)*k/17))
+     mesh(id,new T.TubeGeometry(new T.CatmullRomCurve3(pts),20,.10,8),ink(colour),0,0,0,{},g)
+     const u=(start+end)*.5,tip=mesh(id,new T.ConeGeometry(.38,.81,16),ink(colour),0,0,0,{},g)
+     tip.position.copy(path.getPointAt(u));tip.quaternion.setFromUnitVectors(up,path.getTangentAt(u))
+   }
+   const balls=Array.from({length:21},(_,j)=>mesh('current',new T.SphereGeometry(.121,10,8),ink(teal),0,0,0,{},g))
+   const hot=new T.Color(orange),cold=new T.Color(blue)
+   Object.assign(anchors,{pan:[5.53,2.97,.2],panHeater:[-3.1,-3.99,1.86],warmWater:[-3.66,.24,.38],coolWater:[3.8,.24,.38],current:[-.45,1.96,.5]})
+   function update(t,id,p,b,s){
+     const sign=s.heaterSide===0?1:-1
+     heat.base.position.x=anchors.panHeater[0]=sign*-3.06
+     g.scale.x=sign;anchors.warmWater[0]=-3.66*sign;anchors.coolWater[0]=sign*3.8
+     balls.forEach((a,j)=>{
+       const u=(t*.126+j/balls.length)%1
+       a.position.copy(path.getPointAt(u));a.position.z+=.37
+       a.material.color.copy(cold).lerp(hot,Math.min(1,Math.max(0,.5-a.position.x/5.9)))
+     })
+   }
+   return {group,anchors,update}
+ }
+ function radiation(T){
+   const {group,anchors,box,arrow,mesh,ink}=kit(T)
+   const incoming=new T.Group(),outgoing=new T.Group();group.add(incoming,outgoing)
+   const rays=[]
+   function beam(parent,x,y,X,Y,r,c){
+     const o=arrow('infrared',c,[x,y,0],[X,Y,0],r,parent)
+     const m=mesh('infrared',new T.SphereGeometry(r*1.31,12,8),ink(0xffc431),0,0,0,{},parent)
+     rays.push({o,m,x,y,X,Y})
+   }
+   for(const d of [-1,1]){
+     const x=4.52*d,id=d<0?'matt':'shiny'
+     box(id,navy,x,-3.16,0,7.57,.68,5.38)
+     box(id,d<0?0x202932:0xbbd2e1,x,-2.54,0,7.61,.66,5.42,d<0?{specular:0x000000,shininess:2}:{specular:0xffffff,shininess:78})
+     if(d>0)for(const offset of [-1.75,-1.09,1.46])box(id,0xe5f4fc,x+offset,-2.201,0,.21,.018,5.25).rotation.y=.25
+     for(const off of [-2.8,2.8])box(id,grey,x+off,-3.79,0,.6,.6,3.8)
+     beam(incoming,x-2.62,4.01,x,-2.18,.213,0xde4524)
+     beam(incoming,x,-2.18,x+2.62,4.01,d<0?.061:.194,0xda7916)
+     for(const k of [-1,0,1])beam(outgoing,x+1.32*k,-2.18,x+2.88*k,4.02-Math.abs(k)*.56,d<0?.207:.064,0xde4524)
+   }
+   Object.assign(anchors,{infrared:[-6.05,1.41,0],matt:[-4.62,-2.18,1.41],shiny:[4.62,-2.18,1.41]})
+   function update(t,id,p,b,s){
+     const emit=s.irMode===1
+     incoming.visible=!emit;outgoing.visible=emit
+     anchors.infrared[0]=emit?-4.52:-6.05
+     const u=(t*.72)%1
+     for(const ray of rays){
+       if(!ray.m.parent.visible)continue
+       ray.m.position.set(ray.x+(ray.X-ray.x)*u,ray.y+(ray.Y-ray.y)*u,.02)
+       ray.m.scale.setScalar(Math.min(1,u*14,(1-u)*14))
+     }
+   }
+   return {group,anchors,update}
+ }
+ function jacket(T){
+   const {group,anchors,mesh,box,ring,drum,ink,arrow}=kit(T)
+   // Half of the jacket and the container are removed along z=0.
+   function half(id,c,r,h,y,mat={},host=group){
+     const surface=mesh(id,new T.CylinderGeometry(r,r,h,44,1,false,PI/2,PI),c,0,y,0,mat,host)
+     box(id,c,0,y,(4.1-r)*.009,r*2,h,.03,mat,host)
+     return surface
+   }
+   const layers=[]
+   for(let layer=0;layer<2;layer++){
+     const radius=4.03-.79*layer,g=new T.Group();group.add(g);layers.push(g)
+     half('jacket',layer?0x1bb7aa:0x05828f,radius,8.3,-.21,{},g)
+     for(const sign of [-1,1])for(let j=0;j<9;j++){
+       const bubble=mesh('trappedAir',new T.SphereGeometry(.349,14,8),0xc3f1f5,sign*(radius-.398),-3.84+.902*j,.079,{shininess:64},g)
+       bubble.scale.set(.86,1.10,.61)
+     }
+   }
+   half('cup',steel,2.45,8.62,-.18)
+   half('drink',0xd97a29,2.21,7.74,-.31)
+   box('drink',0xb95a16,0,-.31,.039,4.41,7.74,.025)
+   box('cup',navy,0,4.21,0,5.32,.69,1.2)
+   drum('cup',navy,0,4.21,-.005,2.69,.69)
+   ring('cup',teal,0,4.49,0,2.38,.12)
+   drum('cup',grey,0,-4.62,0,2.63,.25)
+   const arrows=[]
+   for(const sign of [-1,1])for(const y of [-1.87,0,1.87])arrows.push({sign,a:arrow('energyLoss',0xd95323,[4.41*sign,y,.2],[7.22*sign,y,.2],.174)})
+   Object.assign(anchors,{drink:[-.62,1.4,.1],cup:[2.19,4.19,.92],jacket:[-3.24,-1.29,0],trappedAir:[3.64,2.48,.27],energyLoss:[-6.03,-1.87,.2]})
+   function update(t,id,p,b,s){
+     const thick=s.thickness===1
+     layers[0].visible=thick
+     anchors.trappedAir[0]=thick?3.64:2.85
+     anchors.jacket[0]=thick?-3.24:-2.61
+     for(const {a,sign} of arrows){
+       a.position.x=sign*(thick?4.4:3.64)
+       a.scale.x=a.scale.z=(thick?.58:1)*(.89+.11*sin(3*t))
+     }
+   }
+   return {group,anchors,update}
+ }
+ const read=[
+   'Warmer particles are shown in orange and cooler particles in blue. The arrow shows the direction of energy transfer.',
+   'The red arrow shows warmer water rising. The blue arrow shows cooler water sinking.',
+   'Equal amounts of infrared reach each surface. The orange arrows show how much is reflected.',
+   'Both surfaces have the same temperature. The thicker arrows show that the dark matt surface emits more infrared.',
+   'The thicker jacket traps more air and slows down energy transfer to the surroundings.',
+   'The thinner jacket traps less air, so the drink loses energy more quickly.'
+ ]
+ return {
+   name:'Heat Transfer',title:'Follow the energy',intro:'How can energy reach the far end of a metal rod, travel around a pan or cross empty space?',
+   parts:{
+     rodHeater:['Heater','The heater transfers energy to one end of the metal rod.'],
+     rodWall:['Metal rod','Metal is a good thermal conductor, so energy passes along the rod quickly.'],
+     rodParticles:['Vibrating particles','Particles in the solid vibrate about fixed positions and pass energy to their neighbours.'],
+     rodFlow:['Conduction','Energy passes from the hotter end of the rod towards the cooler end.'],
+     pan:['Pan of water','The cutaway shows how water circulates when one side of the pan is heated.'],
+     panHeater:['Heat source','The heater warms the water just above it through the base of the pan.'],
+     warmWater:['Warmer water','The warmer water expands, becomes less dense and rises.'],
+     coolWater:['Cooler water','Cooler, denser water sinks and flows towards the heater.'],
+     current:['Convection current','Circulating liquid or gas transfers energy from warmer to cooler regions.'],
+     infrared:['Infrared radiation','Infrared radiation can transfer energy through a vacuum.'],
+     matt:['Dark matt surface','A dark matt surface is usually a good absorber and emitter of infrared radiation.'],
+     shiny:['Shiny metal','Shiny metal reflects much of the infrared that reaches it and is a poor emitter.'],
+     cup:['Cup and lid','The cutaway shows the hot drink inside the covered cup.'],
+     drink:['Hot drink','The drink transfers energy to its cooler surroundings.'],
+     jacket:['Insulating jacket','This layer of material holds air in small pockets around the cup.'],
+     trappedAir:['Trapped air','Air is a poor thermal conductor and small pockets restrict convection currents.'],
+     energyLoss:['Energy transfer','Thinner arrows show a slower transfer of energy through the sides of the cup.']
+   },
+   views:[['current','Convection'],['infrared','Radiation'],['jacket','Insulation']],
+   tour:[
+     ['rodWall','Heating a metal rod','When we heat one end of a metal rod, energy moves towards the cooler end by conduction.'],
+     ['rodParticles','Inside the metal','Particles at the hotter end vibrate more vigorously and pass energy to neighbouring particles.'],
+     ['rodFlow','What moves along the rod?','Energy travels along the rod while the particles vibrate about fixed positions.'],
+     ['warmWater','A pan of water','Water heated near the base of the pan expands, becomes less dense and rises.'],
+     ['coolWater','Making a loop','Cooler, denser water sinks and flows towards the heater, completing a convection current.'],
+     ['current','Moving fluids','Convection transfers energy by the movement of a fluid, which can be a liquid or a gas.'],
+     ['infrared','Across empty space','Infrared radiation can transfer energy through a vacuum because it needs no particles.'],
+     ['matt','Absorbing infrared','A dark matt surface usually absorbs more infrared radiation than shiny metal, which reflects much of it.'],
+     ['shiny','Emitting infrared','At the same temperature, a dark matt surface usually emits more infrared than an equal area of shiny metal.'],
+     ['trappedAir','Keeping a drink warm','Small pockets of trapped air slow energy transfer because air conducts poorly and cannot circulate easily.']
+   ],
+   quiz:[
+     ['Why does warmer water rise in the pan?',['It becomes denser.','It becomes less dense.','Its particles stop moving.'],1,'Water warmed in this pan expands and becomes less dense than the cooler water around it.'],
+     ['Which method can transfer energy through a vacuum?',['Conduction','Convection','Infrared radiation'],2,'Infrared radiation can travel through empty space, while conduction and convection need particles.']
+   ],
+   notes:[...read,'The cutaways enlarge particles and air pockets. Colours and arrow widths show relative differences.'],
+   refs:['https://www.thenational.academy/teachers/programmes/science-secondary-ks3/units/heating-and-cooling/lessons/thermal-conductors','https://www.thenational.academy/teachers/programmes/science-secondary-ks3/units/heating-and-cooling/lessons/thermal-insulators','https://www.thenational.academy/teachers/lessons/explaining-convection','https://www.turtonschool.com/wp-content/uploads/sites/2/2019/12/Science__Y8_Heat_Transfer_KO.pdf'],
+   scenes:{
+     thermalRod:{make:rod,ids:'rodHeater rodWall rodParticles rodFlow',name:'Conduction',
+       frame:id=>id==='rodParticles'?[.2,7,-2.9,0,-.04,.16,11.8]:[0,10.8,0,0,.055,.17,19.5],
+       labels:id=>id==='rodParticles'?['rodParticles','rodHeater']:['rodHeater','rodWall','rodFlow','rodParticles'],
+       controls:[{key:'rodPower',label:'Heater',options:['Low','High'],value:1},{key:'rodTime',label:'Heating time',options:['Short','Longer'],value:1}],
+       animate:(s,id,p)=>{s.rodTime=id==='rodWall'?p:1},
+       readout:()=>read[0]},
+     thermalPan:{make:pan,ids:'pan panHeater warmWater coolWater current',name:'Convection',frame:[-.34,13,0,0,.025,.16,17.1],
+       controls:[{key:'heaterSide',label:'Heater position',options:['Left','Right'],value:0}],
+       readout:()=>read[1]},
+     thermalRays:{make:radiation,ids:'infrared matt shiny',name:'Infrared radiation',frame:[0,12,0,0,.03,.28,19.1],
+       controls:[{key:'irMode',label:'Compare',options:['Absorption','Emission'],value:0}],
+       setup:(s,id,guide)=>{if(guide)s.irMode=id==='shiny'?1:0},readout:s=>read[2+s.irMode]},
+     thermalJacket:{make:jacket,ids:'cup drink jacket trappedAir energyLoss',name:'Insulation',frame:[0,12,0,0,-.14,.11,16.5],
+       controls:[{key:'thickness',label:'Jacket',options:['Thin','Thick'],value:1}],
+       readout:s=>read[s.thickness?4:5]}
+   }
+ }
+})())
+
+})(m=>registerTopic(m,"thermal"))
+;
+((registerTopic)=>{
+// Atoms & Elements. The colours in the particle models distinguish types of atom.
+// No atom counts are inferred from the drawing: each centre represents one atom.
+registerTopic((()=>{
+const atColour={He:0x31afa4,C:0x293d57,O:0xe14545,H:0xf6fbff}
+const pictures='Each ball represents one atom. Teal is helium, red is oxygen and dark blue is carbon.'
+const moleculeKey='Red is oxygen, white is hydrogen and dark blue is carbon.'
+const formulae=['O₂  •  2 oxygen atoms','H₂O  •  2 hydrogen atoms + 1 oxygen atom','CO₂  •  1 carbon atom + 2 oxygen atoms']
+const moleculeIds=['oxygenPair','waterPair','carbonPair']
+function spheres(T,detail){
+ const group=new T.Group(),anchors={}
+ const geometry=new T.SphereGeometry(1,detail?32:20,detail?20:14)
+ const colours={}
+ function atom(root,id,symbol,x,y,z,r){
+   const material=colours[symbol]??(colours[symbol]=new T.MeshPhongMaterial({color:atColour[symbol],specular:0x646976,shininess:65}))
+   const ball=new T.Mesh(geometry,material)
+   ball.position.set(x,y,z);ball.scale.setScalar(r)
+   ball.userData={part:id,symbol};root.add(ball)
+ }
+ return {group,anchors,atom}
+}
+function samples(T){
+ const {group,anchors,atom}=spheres(T,false)
+ const tin=new T.MeshPhongMaterial({color:0x507192,shininess:55})
+ const clear=new T.MeshPhongMaterial({color:0xa9e6fb,transparent:true,opacity:.11,side:T.DoubleSide,depthWrite:false})
+ clear.forceSinglePass=true
+ const shells=new T.CylinderGeometry(2.65,2.65,8.18,40,1,true)
+ const plate=new T.CylinderGeometry(2.78,2.78,.22,40)
+ const rim=new T.TorusGeometry(2.65,.105,8,40)
+ const slots=[[-1.02,2.7,.21,.6],[1.08,2.75,-.4,-.86],[1.16,.04,.52,.44],[-1.23,.05,-.5,-.95],[-1.12,-2.62,.05,.29],[1.11,-2.64,-.3,1.17]]
+ for(const [j,id] of ['pureElement','pureCompound','gasMix'].entries()){
+   const cx=(j-1)*6.38,edge=new T.MeshPhongMaterial({color:[0x069b90,0xe7803f,0x7655bc][j],shininess:55})
+   function shell(g,m,y){
+     const o=new T.Mesh(g,m)
+     o.position.set(cx,y,0);o.userData.part=id;group.add(o)
+     if(m===clear)o.userData.passThrough=true
+     return o
+   }
+   shell(shells,clear,0)
+   for(const sign of [-1,1]){
+     shell(plate,tin,sign*4.2)
+     shell(rim,edge,sign*4.04).rotation.x=Math.PI/2
+   }
+   // A consistent colour key is used throughout all three samples.
+   slots.forEach(([x,y,z,a],i)=>{
+     const helium=j===0||(j===2&&[0,2,5].includes(i))
+     if(helium){
+       atom(group,j===0&&i===0?'singleAtom':id,'He',cx+x,y,z,.53)
+     }else{
+       atom(group,id,'C',cx+x,y,z,.48)
+       for(const d of [-.82,.82])atom(group,id,'O',cx+x+d*Math.cos(a),y+d*Math.sin(a),z,.43)
+     }
+   })
+ }
+ Object.assign(anchors,{singleAtom:[-7.4,2.7,.74],pureElement:[-7.5,-2.62,.58],pureCompound:[1.16,.04,1],gasMix:[7.46,2.75,.08]})
+ return {group,anchors,update(){}}
+}
+function molecularModels(T){
+ const {group,anchors,atom}=spheres(T,true)
+ const [o,w,c]=moleculeIds
+ // Each highlighted cluster can also be inspected on its own. In the home view
+ // the centres are deliberately far enough apart to avoid suggesting bonding.
+ const sets=moleculeIds.map(()=>{const obj=new T.Group();group.add(obj);return obj})
+ sets[0].position.set(-4.84,2.63,0)
+ sets[1].position.set(4.46,2.9,0)
+ sets[2].position.set(0,-2.83,0)
+ for(const side of [-1,1])atom(sets[0],o,'O',side*1.28,0,0,1.48)
+ atom(sets[1],w,'O',0,.45,0,1.47)
+ const half=52.25*Math.PI/180
+ for(const sign of [-1,1])atom(sets[1],w,'H',sign*2.04*Math.sin(half),.45-2.04*Math.cos(half),0,.96)
+ atom(sets[2],c,'C',0,0,0,1.56)
+ for(const side of [-1,1])atom(sets[2],c,'O',side*2.55,0,0,1.42)
+ const local=[new T.Vector3(-1.28,0,0),new T.Vector3(0,.45,0),new T.Vector3(0,0,0)]
+ const temp=new T.Vector3()
+ for(const key of moleculeIds)anchors[key]=[0,0,0]
+ function update(t,id,p,b,s={}){
+   for(let j=0;j<3;j++){
+     const child=sets[j],k=moleculeIds[j]
+     child.visible=id==='molecules'||!id||id===k
+     const angle=s.turn===0?0:.27*Math.sin(t*.67+j)
+     child.rotation.set(.09*Math.cos(t*.55+j)*(s.turn===0?0:1),angle,j===0?.23:j===2?-.1:0)
+     temp.copy(local[j]).applyEuler(child.rotation).add(child.position).toArray(anchors[k])
+   }
+ }
+ anchors.molecules=[2.5,-3.1,0]
+ update(0,'',null,0,{turn:1})
+ return {group,anchors,update}
+}
+// Coordinates use the 18-column layout. Only the ten examples are colour
+// coded. Other occupied positions stay neutral, including the stepped border.
+const elements=[
+ ['hydrogenTile','H','Hydrogen',1,1,0],['heliumTile','He','Helium',18,1,0],
+ ['carbonTile','C','Carbon',14,2,0],['nitrogenTile','N','Nitrogen',15,2,0],
+ ['oxygenTile','O','Oxygen',16,2,0],['sodiumTile','Na','Sodium',1,3,1],
+ ['magnesiumTile','Mg','Magnesium',2,3,1],['chlorineTile','Cl','Chlorine',17,3,0],
+ ['ironTile','Fe','Iron',8,4,1],['copperTile','Cu','Copper',11,4,1]
+]
+const gridX=col=>col-9.5,gridY=row=>5.16-row
+const guideText=['Teal tiles show metals. Purple tiles show non-metals. Grey tiles show other elements.','A group runs down a column, like the one containing oxygen.','A period runs across a row, like the one containing sodium, magnesium and chlorine.']
+function periodicTable(T){
+ const group=new T.Group(),anchors={}
+ const neutral=0xcadce6,colours=[0x714ba8,0x007f77]
+ const tile=new T.BoxGeometry(.934,.934,.24)
+ const cells=[],featured=[]
+ for(let r=1;r<=7;r++)for(let col=1;col<=18;col++){
+   if(r===1&&col!==1&&col!==18)continue
+   if((r===2||r===3)&&col>2&&col<13)continue
+   const el=elements.find(item=>item[3]===col&&item[4]===r)
+   if(el)featured.push(el)
+   else cells.push([col,r])
+ }
+ // Fourteen extra positions from each of the two long bottom periods.
+ for(const r of [8.45,9.45])for(let col=4;col<=17;col++)cells.push([col,r])
+ const plain=new T.InstancedMesh(tile,new T.MeshPhongMaterial({shininess:14}),cells.length)
+ plain.userData.part='tableMap';group.add(plain)
+ const matrix=new T.Matrix4(),colour=new T.Color()
+ const featuredObjects=[]
+ function symbolTexture(symbol){
+   if(typeof document==='undefined')return null
+   const cv=document.createElement('canvas')
+   cv.width=cv.height=128
+   const ctx=cv.getContext?.('2d')
+   if(!ctx)return null
+   ctx.font='bold '+(symbol.length===1?94:73)+'px Arial, sans-serif'
+   ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle='#ffffff'
+   ctx.fillText(symbol,64,67,119)
+   const tex=new T.CanvasTexture(cv);tex.colorSpace=T.SRGBColorSpace
+   return tex
+ }
+ const face=new T.PlaneGeometry(.9,.9)
+ for(const [id,sym,name,col,r,isMetal] of featured){
+   const block=new T.Mesh(tile,new T.MeshPhongMaterial({color:colours[isMetal],shininess:22}))
+   block.position.set(gridX(col),gridY(r),0);block.userData={part:id,symbol:sym};group.add(block)
+   const map=symbolTexture(sym)
+   if(map){
+     const white=new T.MeshBasicMaterial({map,transparent:true,depthWrite:false})
+     for(const d of [1,-1]){
+       const m=new T.Mesh(face,white)
+       m.position.z=.127*d;m.rotation.y=d===1?0:Math.PI
+       m.userData.part=id;block.add(m)
+     }
+   }
+   anchors[id]=[gridX(col)-.34,gridY(r)+.34,.13]
+   featuredObjects.push({block,id,col,r})
+ }
+ // Fine brackets mark one complete column and one complete row.
+ function bracket(key,x,y,l,w,hex){
+   const material=new T.MeshBasicMaterial({color:hex})
+   const shell=new T.Group();group.add(shell)
+   for(const d of [-1,1]){
+     for(const [a,b,c,f] of [[x+d*l/2,y,.08,w+.08],[x,y+d*w/2,l,.08]]){
+       const edge=new T.Mesh(new T.BoxGeometry(c,f,.08),material)
+       edge.position.set(a,b,.39);edge.userData.part=key;shell.add(edge)
+     }
+   }
+   return shell
+ }
+ const vertical=bracket('oneGroup',gridX(16),gridY(4.5),1,6,0xe07516)
+ const horizontal=bracket('onePeriod',0,gridY(3),18,1,0xe07516)
+ Object.assign(anchors,{tableMap:[-.5,-.84,.12],oneGroup:[7,gridY(4),.44],onePeriod:[-7,gridY(3)+.5,.44],
+    metalSide:[-8.84,2.5,.15],nonMetalSide:[7.84,2.5,.15]})
+ let last=''
+ function update(t,id,p,b,s={}){
+   const v=s.show||0,flag=v+'|'+id
+   if(last===flag)return
+   last=flag
+   vertical.visible=v===1;horizontal.visible=v===2
+   const match=(col,r)=>v===1&&col===16&&r<=7||v===2&&r===3
+   cells.forEach(([col,r],k)=>{
+     const raised=match(col,r)
+     plain.setMatrixAt(k,matrix.makeTranslation(gridX(col),gridY(r),raised?.12:0))
+     plain.setColorAt(k,colour.setHex(raised?0xffcf87:neutral))
+   })
+   plain.instanceMatrix.needsUpdate=true;plain.instanceColor.needsUpdate=true
+   for(const o of featuredObjects){
+     const z=o.id===id?.24:match(o.col,o.r)?.17:.06
+     o.block.position.z=z;anchors[o.id][2]=z+.14
+   }
+ }
+ update(0,'',null,0,{})
+ return {group,anchors,update}
+}
+const parts={
+ singleAtom:['Atom','An atom is a tiny particle that makes up matter.'],
+ pureElement:['Element','An element contains just one type of atom, like the helium atoms here.'],
+ pureCompound:['Compound','A compound contains atoms of different elements chemically bonded together, as in carbon dioxide.'],
+ gasMix:['Mixture','Here helium atoms and carbon dioxide molecules are mixed together without bonding to one another.'],
+ molecules:['Molecules','A molecule is made of two or more atoms bonded together.'],
+ oxygenPair:['Oxygen · O₂','Each oxygen molecule contains two oxygen atoms, so oxygen is an element.'],
+ waterPair:['Water · H₂O','Each water molecule contains two hydrogen atoms and one oxygen atom.'],
+ carbonPair:['Carbon dioxide · CO₂','Each carbon dioxide molecule contains one carbon atom and two oxygen atoms.'],
+ tableMap:['Periodic table','Each element has its own place and chemical symbol in the periodic table.'],
+ oneGroup:['Group','A group is a vertical column in the periodic table.'],
+ onePeriod:['Period','A period is a horizontal row in the periodic table.'],
+ metalSide:['Metals','Metals occupy the left and centre of the periodic table.'],
+ nonMetalSide:['Non-metals','Most non-metals are on the right, but hydrogen is a non-metal on the left.']
+}
+for(const [id,symbol,name,col,r,metal] of elements)parts[id]=[name+' · '+symbol,symbol+' is the symbol for '+name.toLowerCase()+', a '+(metal?'metal':'non-metal')+'.']
+return {
+ name:'Atoms & Elements',title:'Read the particle pictures',intro:'How can you spot an element, a compound or a mixture?',
+ parts,
+ views:[['molecules','Molecules'],['tableMap','Periodic table']],
+ tour:[
+  ['singleAtom','One tiny particle','Each ball here stands for one atom, and different colours represent atoms of different elements.'],
+  ['pureElement','An element','The teal balls are all helium atoms, so this sample contains just one element.'],
+  ['pureCompound','A compound','In the middle sample, carbon and oxygen atoms are chemically bonded together to form a compound called carbon dioxide.'],
+  ['gasMix','A mixture','The last sample is a mixture because the helium and carbon dioxide are together but have no chemical bonds between the two substances.'],
+  ['oxygenPair','Two atoms, one element','Two oxygen atoms bonded together make a molecule of oxygen, which is still an element because both atoms are the same type.'],
+  ['waterPair','Count the atoms','The small two after the symbol for hydrogen tells you that a water molecule has two hydrogen atoms and one oxygen atom.'],
+  ['carbonPair','Where does the two go?','In the formula for carbon dioxide, the small two comes after the oxygen symbol because each molecule has two oxygen atoms and one carbon atom.'],
+  ['tableMap','Find the symbols','The periodic table gives each element a symbol, with metals on the left and in the centre and most non-metals on the right.'],
+  ['oneGroup','Down a group','A vertical column is a group, like the highlighted column containing oxygen.'],
+  ['onePeriod','Across a period','A horizontal row is a period, and this one contains sodium, magnesium and chlorine.']
+ ],
+ quiz:[
+  ['Why is oxygen gas an element even though each molecule contains two atoms?',['It contains only one type of atom.','Its atoms are not bonded.','It contains two different elements.'],0,'Both atoms in each oxygen molecule are oxygen atoms.'],
+  ['How many atoms of each type are in one molecule of CO₂?',['Two carbon and one oxygen','One carbon and one oxygen','One carbon and two oxygen'],2,'The small 2 follows O, so it counts the oxygen atoms.']
+ ],
+ notes:[pictures,moleculeKey,...formulae,...guideText,'Chemical symbols shown on the tiles — '+elements.map(x=>x[1]).join(', '),'Only the ten featured elements carry symbols in this model.'],
+ refs:['https://www.thenational.academy/teachers/programmes/science-secondary-ks3/units/atoms-elements-and-compounds/lessons/atoms-and-elements','https://www.thenational.academy/teachers/programmes/science-secondary-ks3/units/atoms-elements-and-compounds/lessons/molecular-elements','https://www.thenational.academy/teachers/programmes/science-secondary-ks3/units/atoms-elements-and-compounds/lessons/compounds-and-their-formation','https://www.thenational.academy/teachers/programmes/science-secondary-ks3/units/atoms-elements-and-compounds/lessons/chemical-formulae','https://periodic-table.rsc.org/'],
+ scenes:{
+  atomSamples:{make:samples,name:'Particle pictures',ids:'singleAtom pureElement pureCompound gasMix',still:true,
+    frame:(id,guide)=>id&&!guide?[0,11.4,id==='pureCompound'?0:id==='gasMix'?6.38:-6.38,0,.02,.08,8.8]:[0,12,0,0,-.08,.09,21.2],
+    labels:(id,guide)=>id&&!guide?([ 'singleAtom','pureElement'].includes(id)?['singleAtom','pureElement']:[id]):['singleAtom','pureElement','pureCompound','gasMix'],
+    readout:()=>pictures},
+  atomMolecules:{make:molecularModels,name:'Molecular models',ids:'molecules oxygenPair waterPair carbonPair',
+    frame:id=>{const n=moleculeIds.indexOf(id);return n<0?[0,12,0,0,0,.03,18]:[[2.63,7.6,-4.84,0,0,.03,9],[2.7,7.6,4.46,0,0,.03,9],[-2.83,8.4,0,0,0,.03,11]][n]},
+    labels:id=>moleculeIds.includes(id)?[id]:moleculeIds,
+    readout:(s,id)=>{const i=moleculeIds.indexOf(id);return i===-1?moleculeKey:formulae[i]+'\n'+moleculeKey}},
+  atomTable:{make:periodicTable,name:'Periodic table',ids:'tableMap oneGroup onePeriod metalSide nonMetalSide '+elements.map(x=>x[0]).join(' '),still:true,
+    controls:[{key:'show',label:'Highlight',options:['Symbols','Group','Period'],value:0}],
+    setup:(s,id)=>{s.show=id==='oneGroup'?1:id==='onePeriod'?2:0},
+    labels:(id,guide,s)=>s.show===1?['oneGroup']:s.show===2?['onePeriod']:id==='tableMap'?['metalSide','nonMetalSide']:[id],
+    frame:(id,guide,s)=>{const el=elements.find(x=>x[0]===id);return el&&!s?.show?[gridY(el[4]),5.2,gridX(el[3]),0,0,0,7]:[0,11.5,0,0,0,0,20.3]},
+    readout:s=>guideText[s.show||0]}
+ }
+}
+})())
+
+})(m=>registerTopic(m,"atoms"))
+;
 const synth=window.speechSynthesis
 let utter=null,token=0,speechDone=false,started=false,quietTime=0,boundary=0,lastWord=0,pastTime=0,answers=[],q=0,noticeTimer
 function notice(s,time=3700){clearTimeout(noticeTimer);$('#alert').textContent=s;$('#alert').hidden=false;if(time)noticeTimer=setTimeout(()=>$('#alert').hidden=true,time)}
@@ -4184,7 +5538,7 @@ function tour(n){
  if(n<0)return
  closeParts();hush();paused=false;step=n;mode='tour'
  selected=mod.tour[n][0];elapsed=phase=0
- if(which>=2)prepareLab(selected,true)
+ if(mod.scenes)startScene(selected,true);else if(which>=2)prepareLab(selected,true)
  duration=mod.tour[n][2].split(/\s+/).length/2.33+.65
  drawPanel();aim();narrate()
 }
@@ -4197,21 +5551,21 @@ function choose(id){
  if(mode==='tour'){pause();notice(mod.parts[id].join(' — '),6500);return}
  if(mode==='quiz'||mode==='score')return
  hush();selected=id;mode=id?'detail':'explore';paused=false
- if(which>=2)prepareLab(id)
+ if(mod.scenes)startScene(id);else if(which>=2)prepareLab(id)
  drawPanel();aim()
 }
 function home(animate=true){
  closeParts();hush();selected='';mode='explore';paused=false
  $('#alert').hidden=true
- if(which>=2)prepareLab('');else{labKey='';frozen=false;adding=false;airTarget=null}
+ if(mod.scenes)startScene('');else if(which>=2)prepareLab('');else{labKey='';frozen=false;adding=false;airTarget=null}
  drawPanel();aim(animate)
  if(!renderer)notice('3D needs WebGL. Use Parts to read the labels or start a tour for the captions.',0)
 }
 function goTab(i){
- which=i;mod=modules[i]
+ which=i;mod=modules[i];showTopics(false)
  $('nav').innerHTML=modules.map((m,j)=>'<button id="tab'+j+'" class="tab" role="tab" aria-controls="explorer" aria-selected="'+(j===i)+'" tabindex="'+(j===i?0:-1)+'" data-tab="'+j+'">'+icon(topics[j])+'<span>'+m.name+'</span></button>').join('')
  $('#explorer').setAttribute('aria-labelledby','tab'+i)
- home(false)
+ home(false);alignTabs()
 }
 function closeParts(){$('#parts').hidden=true;$('#find')?.setAttribute('aria-expanded','false')}
 function openParts(){
@@ -4238,6 +5592,10 @@ function start(label='Start tour'){
  return '<div class="row cta"><button class="solid" data-action="start">'+icon('play')+label+'</button>'+audioControl()+'</div>'
 }
 function closer(){
+ if(mod.scenes){
+   if(!mod.views.length)return ''
+   return '<section class="closeups" aria-label="Look closer"><h3>Look closer</h3>'+mod.views.map(([id,name],j)=>'<button aria-current="'+(mod.lookup[id]===labKey)+'" data-part="'+id+'">'+lessonThumb(mod.key,name,j)+name+icon('zoom')+'</button>').join('')+'</section>'
+ }
  return '<section class="closeups" aria-label="Look closer"><h3>Look closer</h3>'+mod.views.map(([id,name,key])=>'<button data-part="'+id+'">'+thumb(key)+name+icon('zoom')+'</button>').join('')+'</section>'
 }
 function cap(label,img='head'){return '<div class="eyebrow">'+icon(img)+label+'</div>'}
@@ -4246,23 +5604,24 @@ function bar(label,img='head'){
 }
 function drawPanel(){
  document.body.dataset.mode=mode
- document.body.dataset.extra=which>=2?'yes':'no';document.body.dataset.lab=labKey
+ document.body.dataset.custom=mod.scenes?'yes':'no';document.body.dataset.interactive=mod.scenes&&experiment?.controls?.length?'yes':'no'
+ document.body.dataset.extra=mod.scenes||which>=2?'yes':'no';document.body.dataset.lab=labKey
  const panel=$('#panel')
  let html=''
  if(mode==='explore'){
-   html='<div id="hero">'+(which>=2?labArt(which):art(which))+'</div><section id="summary">'+cap('Guided tour')+'<h2>'+mod.title+'</h2><p class="intro">'+mod.intro+'</p>'+start()+'<div class="meta">'+mod.tour.length+' stops <i></i> 2 questions</div></section>'+labUI()+closer()
+   html='<div id="hero">'+(mod.scenes?lessonHero(mod.key):which>=2?labArt(which):art(which))+'</div><section id="summary">'+cap('Guided tour')+'<h2>'+mod.title+'</h2><p class="intro">'+mod.intro+'</p>'+start()+'<div class="meta">'+mod.tour.length+' stops <i></i> 2 questions</div></section>'+(mod.scenes?topicBox():labUI())+closer()
  }else if(mode==='detail'){
    const [name,txt]=mod.parts[selected]
    html=bar('Explore a part','pin')+'<div aria-live="polite"><h2>'+name+'</h2><p class="caption">'+txt+'</p></div>'
    const related=selected==='mouth'?['incisors','View teeth']:selected==='small'?['villi','View villi']:selected==='alveoli'?['alveolus','View one alveolus']:null
    if(related)html+='<button class="textbtn" data-part="'+related[0]+'">'+icon('zoom')+related[1]+'</button>'
-   html+='<div class="row cta"><button class="soft" data-action="home">Whole model</button><button data-action="start" class="solid">'+icon('play')+'Start tour</button></div>'+labUI()+closer()
+   html+='<div class="row cta"><button class="soft" data-action="home">Whole model</button><button data-action="start" class="solid">'+icon('play')+'Start tour</button></div>'+(mod.scenes?topicBox():labUI())+closer()
  }else if(mode==='tour'){
    const [,title,line]=mod.tour[step],num=mod.tour.length
    html=bar('Stop '+(step+1)+' of '+num)+'<div class="row progress">'+mod.tour.map((_,j)=>'<span class="segment '+(j<step?'filled':'')+'">'+(j===step?'<b style="transform:scaleX('+phase+')"></b>':'')+'</span>').join('')+'</div><div aria-live="polite"><h2>'+title+'</h2><p class="caption">'+line+'</p></div>'
    html+='<div class="row navrow"><button class="soft" data-action="back" '+(!step?'disabled':'')+'>Back</button><button class="solid" data-action="pause">'+icon(paused?'play':'pause')+(paused?'Resume':'Pause')+'</button><button class="soft" data-action="next">'+(step===num-1?'Quiz':'Next')+'</button></div>'
    html+='<div class="row replay" style="margin-top:14px;justify-content:space-between"><button data-action="repeat" class="textbtn">'+icon('reset')+'Replay stop</button>'+audioControl()+'</div>'
-   html+=labUI()
+   html+=mod.scenes?topicBox():labUI()
  }else if(mode==='quiz'){
    const [question,options,key,why]=mod.quiz[q],a=answers[q],done=a!==undefined
    html=bar('Question '+(q+1)+' of 2','check')+'<section class="quiz"><h2>'+question+'</h2><div class="answers">'+options.map((x,i)=>'<button class="'+(done&&i===key?'correct':a===i?'wrong':'')+'" data-answer="'+i+'" '+(done?'disabled':'')+'><span>'+'ABC'[i]+'</span>'+x+'</button>').join('')+'</div><div role="status" aria-live="polite">'
@@ -4273,13 +5632,16 @@ function drawPanel(){
    html=bar('Tour complete','tick')+'<h2>'+score+' out of 2 correct</h2><div class="row cta"><button class="soft" data-action="retry">Try again</button><button class="solid" data-action="home">Explore model</button></div>'+start('Replay tour')
  }
  panel.innerHTML=html;$('#side').scrollTop=0
- if(which>=2)updateReadouts()
+ if(mod.scenes)topicReadouts();else if(which>=2)updateReadouts()
  if(mode==='quiz'||mode==='score')closeParts()
  if(matchMedia('(max-width:740px)').matches&&mode==='quiz')window.scrollTo(0,0)
  dirty=true
 }
 document.addEventListener('click',e=>{
  const el=e.target.closest('button')
+ if(el?.id==='topics'){showTopics($('#topicMenu').hidden);return}
+ if($('#topicMenu')&&!$('#topicMenu').hidden)showTopics(false)
+ if(el&&(el.dataset.option||el.dataset.anim)){animateControl(el);return}
  if(!el){if(!e.target.closest('#parts'))closeParts();return}
  const {part,action,tab,answer}=el.dataset
  if(action!=='find')closeParts()
@@ -4313,7 +5675,7 @@ document.addEventListener('click',e=>{
  }
 })
 document.addEventListener('keydown',e=>{
- if(e.key==='Escape'){if(!$('#parts').hidden)closeParts();else home()}
+ if(e.key==='Escape'){if($('#topicMenu')&&!$('#topicMenu').hidden)showTopics(false);else if(!$('#parts').hidden)closeParts();else home()}
  if(e.target.getAttribute('role')==='tab'&&['ArrowRight','ArrowLeft'].includes(e.key)){goTab((which+(e.key==='ArrowRight'?1:modules.length-1))%modules.length);$('#tab'+which).focus();e.preventDefault()}
 })
 document.addEventListener('visibilitychange',()=>{if(document.hidden)pause();else dirty=true})
@@ -4323,7 +5685,7 @@ window.addEventListener('resize',resize)
 new ResizeObserver(resize).observe(stage)
 document.fonts?.ready.then(()=>{makeLabels();dirty=true})
 synth?.getVoices()
-controls();resize();goTab(0);requestAnimationFrame(draw)
+mod=modules[0];controls();resize();goTab(0);requestAnimationFrame(draw)
 
 })();
 </script>
