@@ -142,6 +142,25 @@ export default function Home() {
         </section>
       ))}
 
+      {/* 3D Explorer pilot: Digestion + Breathing */}
+      <section className="mt-12">
+        <div className="flex flex-col gap-4 rounded-3xl border border-teal-200 bg-gradient-to-br from-teal-600 to-emerald-600 p-6 text-white shadow-sm sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <p className="text-xs font-bold uppercase tracking-wide text-teal-100">🧊 New · 3D</p>
+            <h2 className="mt-1 text-2xl font-extrabold">3D Explorer</h2>
+            <p className="mt-1 text-teal-100">
+              Spin, zoom and tap real 3D models of the digestive system and the lungs, with a narrated guided tour
+              and a quick check at the end.
+            </p>
+          </div>
+          <div className="flex shrink-0 flex-wrap gap-2.5">
+            <a href="/3d-explorer.html" className="rounded-xl bg-white px-5 py-2.5 text-center font-bold text-teal-700 shadow-sm transition hover:bg-teal-50">
+              Open 3D Explorer →
+            </a>
+          </div>
+        </div>
+      </section>
+
       {/* Dec 8 test practice: Light + Sound + Plants & photosynthesis */}
       <section className="mt-12">
         <div className="flex flex-col gap-4 rounded-3xl border border-indigo-200 bg-gradient-to-br from-indigo-600 to-violet-600 p-6 text-white shadow-sm sm:flex-row sm:items-center sm:justify-between">
