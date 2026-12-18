@@ -2,10 +2,11 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Year 8 Science 3D Explorer</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#ffffff">
-<meta name="description" content="Explore digestion, breathing and gas exchange with interactive 3D models, spoken tours and KS3 science quizzes.">
+<meta name="description" content="Explore digestion, breathing, photosynthesis, light, sound and states of matter with interactive 3D models, spoken tours and KS3 science quizzes.">
 <link rel="icon" href="data:,">
 <style>
 *{box-sizing:border-box}
@@ -222,6 +223,91 @@ footer svg.icon{width:16px;height:16px;color:var(--green)}
  #gesture{display:none}
  .closeups{margin:13px 0 0;padding-top:14px}
 }
+/* Keep all six topics in view at tablet and phone widths. */
+header{padding:0 clamp(15px,2vw,40px);gap:14px}
+h1{font-size:clamp(1.05rem,1.43vw,1.42rem)}
+nav{flex:0 1 1100px;min-width:0}
+.tab{flex:1 1 auto;padding:0 clamp(8px,1vw,16px);font-size:.94rem;gap:6px;min-height:46px}
+.tab .icon{width:21px}
+.tab span{text-wrap:balance}
+#viewname{font-size:.84rem;letter-spacing:-.01em}
+.lab-box{background:#f3f9fb;border:1px solid #dce9f0;border-radius:14px;padding:14px;margin:17px 0 0;display:grid;gap:9px}
+.lab-box small{display:block;font-size:.88rem;color:#455f74;line-height:1.4}
+.lab-box strong,.lab-box b,.formula{font-size:.97rem;color:#15435a;letter-spacing:-.015em;font-weight:680}
+.lab-box .formula{color:#02675f;font-size:1rem;line-height:1.45;text-wrap:balance}
+.lab-row,.measure,.knob{display:flex;align-items:center;gap:8px;justify-content:space-between;font-size:.92rem}
+.lab-row{flex-wrap:wrap;gap:6px}
+.lab-btn{background:#fff;border:1px solid #c8dde4;color:#155962;min-height:40px;padding:7px 10px;font-size:.89rem;border-radius:10px;flex:1 1 auto}
+.measure .lab-btn{flex:0 0 auto;min-height:34px;padding:5px 10px}
+.lab-btn[aria-pressed=true]{background:var(--green);color:white;border-color:transparent}
+.lab-btn .icon{width:15px;height:15px}
+.knob{font-size:.88rem;font-weight:570;color:#294a5c}
+.knob output{font-size:.83rem;font-weight:650;min-width:39px;color:#056d66;text-align:right}
+.knob input{width:80px;flex:1;min-width:45px;height:34px;margin:0;accent-color:var(--green);touch-action:pan-y}
+.knob:has([data-knob=heat]) output{display:none}
+.lab-box progress{width:100%;height:11px;accent-color:var(--green)}
+.scope{display:block;width:100%;height:78px;background:#123744;border-radius:8px}
+.spectrumBar{height:8px;border-radius:10px;background:linear-gradient(to right,#ed3446,#ff8326,#ffd336,#2da962,#1684d3,#5848c7,#a52ec4)}
+body[data-extra=yes] .closeups{margin-top:19px;padding-top:17px}
+body[data-extra=yes] .closeups button{padding:7px}
+body[data-extra=yes] .thumb{width:39px;height:39px}
+body[data-extra=yes] #hero{height:clamp(72px,11vh,126px);margin-bottom:12px}
+body[data-lab=speaker] #hero{display:none}
+body[data-extra=yes] #viewname{font-weight:600}
+body[data-extra=yes] .progress{margin-bottom:22px}
+@media(max-width:1280px) and (min-height:611px){
+ :root{--header:114px}
+ header{flex-direction:column;justify-content:center;gap:6px}
+ h1{font-size:1.15rem}
+ h1 .brand{width:34px;height:34px}
+ nav{width:min(100%,1080px);flex:0 0 auto;padding:4px;gap:2px}
+ .tab{font-size:.9rem;padding:0 8px;min-height:44px}
+ .tab svg.icon{height:19px;width:19px}
+}
+@media(max-width:980px){.tab svg.icon{display:none}.tab{font-size:.88rem}}
+@media(max-width:900px) and (min-height:740px),(max-width:740px){
+ body[data-extra=yes] .closeups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;padding-top:10px;margin-top:10px}
+ body[data-extra=yes] .closeups button{flex-direction:column;text-align:center;min-height:68px;line-height:1.16;font-size:.84rem;padding:6px 2px;gap:4px;height:100%;justify-content:center}
+ body[data-extra=yes] .closeups h3,body[data-extra=yes] .closeups button>.icon{display:none}
+ body[data-extra=yes] .closeups button .thumb{width:31px;height:31px}
+ body[data-extra=yes] .progress{margin-bottom:14px}
+ body[data-extra=yes] #scene{height:clamp(330px,calc(100svh - var(--header) - 240px),760px);min-height:320px}
+ body[data-extra=yes][data-mode=detail] #scene,body[data-extra=yes][data-mode=tour] #scene,body[data-lab=speaker] #scene{height:clamp(248px,calc(100svh - var(--header) - 350px),700px);min-height:248px}
+ .lab-box{margin-top:10px;padding:10px;gap:6px}
+ .scope{height:58px}
+ body[data-extra=yes] #panel{padding-top:12px}
+ body[data-extra=yes] .navrow{margin-top:12px}
+ .knob{min-height:36px}
+}
+@media(max-width:740px) and (min-height:611px),(max-width:659px){
+ :root{--header:151px}
+ header{gap:5px;justify-content:center;flex-direction:column;padding:5px 8px}
+ h1{font-size:1.1rem}
+ h1 .brand{height:32px;width:32px}
+ nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:4px;gap:2px;flex:0 0 auto;border-radius:18px;width:100%;max-width:600px}
+ .tab{border-radius:14px;font-size:clamp(.79rem,3.55vw,.93rem);min-height:46px;line-height:1.14;letter-spacing:-.02em;padding:0 4px}
+ #viewname{font-size:.76rem;top:14px;max-width:32%}
+ body[data-extra=yes] #tags button{max-width:30vw;overflow-wrap:break-word}
+ body[data-extra=yes] #tags button .dot{display:none}
+ .lab-row .lab-btn{font-size:.84rem}
+}
+@media(max-width:355px){.tab{font-size:.756rem}.tab span{letter-spacing:-.035em}#viewname{font-size:.69rem}#tools .tool{padding:0 8px}}
+@media(orientation:landscape) and (max-height:610px) and (min-width:660px){
+ :root{--header:62px}
+ header{padding:0 6px;gap:8px}
+ h1{font-size:0}
+ h1 .brand{width:32px;margin:0}
+ nav{flex:1;gap:1px}
+ .tab{font-size:.82rem;padding:0 5px;min-height:46px;line-height:1.12}
+ .tab svg.icon{display:none}
+ body[data-extra=yes] #hero{display:none}
+ body[data-extra=yes][data-mode] #scene{height:100%;min-height:0}
+ body[data-extra=yes] .closeups{display:block}
+ body[data-extra=yes] .closeups button{flex-direction:row;text-align:left;justify-content:flex-start;height:auto;min-height:40px;gap:9px}
+ body[data-extra=yes] .closeups button+button{margin-top:6px}
+ .lab-box{padding:9px;gap:6px;margin-top:10px}
+}
+
 </style>
 </head>
 <body>
@@ -354,6 +440,169 @@ const modules=[{
   ]
 }];
 const terms="Terms checked against KS3 syllabus";
+modules.push({
+ name:"Photosynthesis",title:"Inside a green leaf",intro:"How does a leaf use light to make glucose?",
+ parts:{
+  leaf:["Leaf","Its broad surface catches light and its thin shape gives gases a short distance to diffuse."],
+  sunlight:["Light energy","Light provides the energy for photosynthesis."],
+  carbonIn:["Carbon dioxide","Carbon dioxide diffuses into the leaf through open stomata during photosynthesis."],
+  waterIn:["Water","Water reaches the leaf from the roots through the xylem."],
+  oxygenOut:["Oxygen","Oxygen made in photosynthesis can diffuse out through the stomata."],
+  vein:["Leaf vein","A vein contains xylem and phloem for transporting substances."],
+  cuticle:["Waxy cuticle","This transparent coating reduces water loss."],
+  upper:["Upper epidermis","This protective layer lets light reach the palisade cells below."],
+  palisade:["Palisade mesophyll","These closely packed cells near the top of the leaf contain many chloroplasts."],
+  chloroplasts:["Chloroplasts","These parts of plant cells contain chlorophyll and are where photosynthesis takes place."],
+  spongy:["Spongy mesophyll","The cells are loosely packed, leaving spaces for gases to move through."],
+  spaces:["Air spaces","Carbon dioxide and oxygen diffuse through these gaps between cells."],
+  lower:["Lower epidermis","This protective layer contains many of the stomata in a typical broad leaf."],
+  stomata:["Stomata","These pores allow gases to diffuse into and out of the leaf."],
+  guard:["Guard cells","A pair of guard cells controls the opening and closing of each pore."],
+  xylem:["Xylem","Xylem carries water and dissolved minerals from the roots to the leaves."],
+  phloem:["Phloem","Phloem carries dissolved sugars to parts of the plant that use or store them."],
+  chloroplast:["Chloroplast","This is where light energy is used to make glucose from carbon dioxide and water."],
+  chlorophyll:["Chlorophyll","This green pigment absorbs light energy for photosynthesis."],
+  iodine:["Iodine solution","This orange-brown solution tests for starch."],
+  starch:["Starch present","Iodine solution turns blue-black where starch is present."],
+  noStarch:["No starch","Iodine solution stays orange-brown where there is no starch."]
+ },
+ views:[["palisade","Leaf cross-section","layers"],["chloroplast","Chloroplast","green"],["iodine","Starch test","drop"]],
+ notes:["Carbon dioxide + water → glucose + oxygen","Light energy and chlorophyll are needed.","Iodine test on decolourised leaf samples","Add iodine","Repeat test","Before the test","Starch turns the iodine solution blue-black."],
+ tour:[
+  ["leaf","Making glucose","In photosynthesis, a plant uses light energy to turn carbon dioxide and water into glucose and oxygen."],
+  ["chlorophyll","Why leaves look green","Chlorophyll in chloroplasts absorbs light energy and reflects some green light, making leaves look green."],
+  ["palisade","Catching light","The broad leaf catches light over a large area, and cells in the palisade mesophyll near the top contain many chloroplasts."],
+  ["stomata","Openings in the leaf","Guard cells open the stomata, allowing carbon dioxide to diffuse in and oxygen from photosynthesis to diffuse out."],
+  ["spaces","A short journey","Air spaces in the spongy mesophyll let gases spread through the leaf, and its thin shape keeps diffusion distances short."],
+  ["xylem","Inside a vein","Xylem carries water up from the roots, while phloem transports dissolved sugars around the plant."],
+  ["sunlight","What limits the rate?","Too little light, too little carbon dioxide or an unsuitable temperature can limit the rate of photosynthesis."],
+  ["vein","Building the plant","Plants use glucose to make cellulose for cell walls and use glucose with nitrates to make proteins."],
+  ["iodine","Testing for starch","Plants can store glucose as starch, which turns iodine solution blue-black."],
+  ["oxygenOut","Link to respiration","Plant cells use glucose and oxygen in aerobic respiration to release energy, producing carbon dioxide and water."]
+ ],
+ quiz:[
+  ["Which substances does a leaf use to make glucose in photosynthesis?",["Oxygen and water","Carbon dioxide and water","Carbon dioxide and oxygen"],1,"Chlorophyll absorbs the light energy needed to make glucose and oxygen from carbon dioxide and water."],
+  ["A patch of a tested leaf turns blue-black with iodine solution. What does this show?",["The patch contains starch.","The patch has no chlorophyll.","The patch contains no starch."],0,"Iodine solution turns blue-black in the presence of starch."]
+ ]
+},{
+ name:"Light & the Eye",title:"Follow a ray of light",intro:"What happens when light meets a mirror, passes through glass or enters your eye?",
+ parts:{
+  cornea:["Cornea","This clear front surface bends light as it enters the eye."],
+  iris:["Iris","This coloured ring changes the size of the pupil to control how much light enters."],
+  pupil:["Pupil","Light enters through this opening in the iris."],
+  lens:["Lens","The lens bends light to help focus a sharp image on the retina."],
+  ciliary:["Ciliary muscles","These muscles change the shape of the lens to focus on objects at different distances."],
+  retina:["Retina","Light-sensitive cells in this layer detect light and produce electrical signals."],
+  optic:["Optic nerve","It carries electrical signals from the retina to the brain."],
+  focus:["Focusing light","The cornea and lens bend rays from a point on an object to meet at a point on the retina."],
+  mirror:["Plane mirror","A flat mirror reflects light and forms an image behind the mirror."],
+  object:["Object","Light from the object travels to the mirror."],
+  image:["Image","The image appears as far behind the mirror as the object is in front."],
+  normal:["Normal","This imaginary line is at right angles to the surface where the ray meets it."],
+  incident:["Incident ray","This ray travels towards a surface."],
+  reflected:["Reflected ray","This ray leaves the mirror at the same angle to the normal as the incident ray."],
+  block:["Glass block","A rectangular block has parallel faces, so the emerging ray is parallel to the incoming ray in air."],
+  refracted:["Refracted ray","When light enters glass from air at an angle, it slows down and bends towards the normal."],
+  emerging:["Emerging ray","When light leaves the glass at an angle, it speeds up and bends away from the normal."],
+  prism:["Prism","A glass prism separates white light because it bends different colours by different amounts."],
+  white:["White light","White light contains all the colours of the visible spectrum."],
+  spectrum:["Spectrum","The colours run from red, which bends least in glass, to violet, which bends most."]
+ },
+ views:[["mirror","Plane mirror","reflect"],["block","Glass block","glass"],["prism","Prism & spectrum","rainbow"]],
+ notes:["Angle of incidence","Angle of reflection","Angles are measured from the normal.","The dashed lines behind the mirror show where the rays appear to come from.","ROYGBIV","Red · Orange · Yellow · Green · Blue · Indigo · Violet"],
+ tour:[
+  ["focus","How we see","Light travels in straight lines through air from a luminous source, reflects off an object and enters your eye."],
+  ["pupil","Letting light in","Light passes through the clear cornea and the pupil, whose size is controlled by the iris."],
+  ["lens","Focusing an image","Ciliary muscles change the shape of the lens so that the cornea and lens focus an image on the retina."],
+  ["optic","From eye to brain","The retina detects light and the optic nerve carries electrical signals to the brain."],
+  ["normal","Finding the normal","When a ray hits a plane mirror, draw the normal at right angles to the mirror where the ray hits."],
+  ["reflected","The law of reflection","The angle of incidence equals the angle of reflection, and both are measured from the normal."],
+  ["image","Where is the image?","The image appears as far behind the plane mirror as the object is in front of it."],
+  ["refracted","Refraction in glass","A ray entering glass from air at an angle slows down and bends towards the normal."],
+  ["emerging","Back into air","The ray bends away from the normal as it leaves the rectangular glass block, emerging parallel to the incident ray."],
+  ["spectrum","Dispersion","A prism disperses white light into a spectrum of red, orange, yellow, green, blue, indigo and violet."]
+ ],
+ quiz:[
+  ["A ray hits a plane mirror at 35° to the normal. What is the angle of reflection?",["55°","70°","35°"],2,"Both angles are measured from the normal and they are equal."],
+  ["Where does a sharp image form in the eye?",["On the retina","On the iris","On the optic nerve"],0,"The cornea and lens focus light on the retina, which detects the light."]
+ ]
+},{
+ name:"Sound & the Ear",title:"See sound travel",intro:"How can a wave reach your ear when the air particles only move back and forth?",
+ parts:{
+  speaker:["Loudspeaker cone","The cone vibrates, making nearby air particles move back and forth."],
+  compression:["Compression","Air particles are closer together than usual in this part of the sound wave."],
+  rarefaction:["Rarefaction","Air particles are further apart than usual in this part of the sound wave."],
+  particle:["Air particle","The marked particle vibrates about one position as the wave passes."],
+  pinna:["Pinna","The outer part of the ear collects sound and directs it into the ear canal."],
+  canal:["Ear canal","Sound waves travel along this passage to the eardrum."],
+  drum:["Eardrum","This thin membrane vibrates when sound waves reach it."],
+  ossicles:["Ossicles","Three small bones pass vibrations from the eardrum to the inner ear."],
+  cochlea:["Cochlea","This coiled structure contains cells that turn vibrations into electrical signals."],
+  auditory:["Auditory nerve","It carries electrical signals from the cochlea to the brain."],
+  bell:["Bell","The bell can still vibrate when the air has been removed."],
+  jar:["Bell jar","Removing the air from the jar leaves fewer particles to carry sound."],
+  air:["Air in the jar","Air particles pass the vibrations on to neighbouring particles."],
+  source:["Sound source","A pulse of sound travels from here to the wall and its echo returns here."],
+  wall:["Reflecting wall","The wall reflects the sound wave back towards the source."],
+  echo:["Echo","An echo is a reflected sound heard after the original sound."]
+ },
+ views:[["pinna","Inside the ear","ear"],["bell","Bell in a vacuum","bell"],["echo","Echoes","pulse"]],
+ notes:["Oscilloscope","Amplitude","Frequency","Greater amplitude makes a louder sound.","Higher frequency gives a higher pitch.","Slowed down","Air in the jar","Remove air","Restore air","Vacuum","No particles to carry sound","Echo return time","Distance = speed × time ÷ 2","Speed in air ≈ 340 m/s","Human hearing ≈ 20–20,000 Hz","Ultrasound has a frequency above 20,000 Hz."],
+ tour:[
+  ["speaker","Starting a sound","A vibrating loudspeaker cone pushes and pulls on the air, producing a sound wave."],
+  ["compression","Compressions and rarefactions","As the wave passes, particles bunch together in compressions and spread further apart in rarefactions."],
+  ["particle","A longitudinal wave","In a longitudinal wave, particles vibrate back and forth along the direction of travel without moving along with the wave."],
+  ["speaker","Loudness and pitch","On the oscilloscope a taller wave shows greater amplitude and louder sound, while more cycles in the same time show higher frequency and higher pitch."],
+  ["bell","A bell in a vacuum","The bell still vibrates in a vacuum, but sound cannot travel through the vacuum because there are no particles to carry it."],
+  ["canal","Reaching the eardrum","The pinna collects sound waves and directs them along the ear canal, making the eardrum vibrate."],
+  ["ossicles","Three tiny bones","The ossicles pass vibrations from the eardrum to the cochlea, where cells turn them into electrical signals."],
+  ["auditory","Hearing sound","The auditory nerve carries signals to the brain, and humans typically hear frequencies from about twenty to twenty thousand hertz."],
+  ["source","The speed of sound","Sound travels at about three hundred and forty metres per second in air and usually travels faster in liquids and solids."],
+  ["echo","Echoes and ultrasound","For an echo, including one made using ultrasound, multiply the speed of sound by the return time and divide by two to find the distance."]
+ ],
+ quiz:[
+  ["What happens if a loudspeaker vibrates more frequently at the same amplitude?",["The pitch rises.","The pitch falls.","The air particles travel with the wave."],0,"More vibrations each second mean a higher frequency and a higher pitch."],
+  ["An echo returns after 2 seconds. At 340 m/s in air, how far away is the wall?",["170 m","340 m","680 m"],1,"The sound travels 680 m to the wall and back, so the wall is 340 m away."]
+ ]
+},{
+ name:"Particles & States",title:"Watch particles move",intro:"What changes when the same substance melts, boils or cools down?",
+ parts:{
+  solid:["Solid","Particles are close together and vibrate about fixed positions in a regular arrangement."],
+  liquid:["Liquid","Particles are close together in an irregular arrangement and can move past each other."],
+  gas:["Gas","Particles are far apart and move rapidly in random directions."],
+  heating:["Heating and cooling","A rise in temperature means particles have more kinetic energy on average."],
+  melting:["Melting","A solid changes into a liquid as particles leave their fixed positions."],
+  freezing:["Freezing","A liquid becomes a solid as its particles settle into fixed positions and vibrate."],
+  evaporation:["Evaporation","Some particles escape from the surface of a liquid as a gas, even below boiling point."],
+  boiling:["Boiling","Bubbles of gas form throughout a liquid at its boiling point."],
+  condensing:["Condensing","Gas changes into liquid as particles come closer together."],
+  sublimation:["Sublimation","A solid changes directly into a gas without becoming a liquid."],
+  diffusion:["Diffusion","Random movement causes an overall spread from higher to lower concentration."],
+  atom:["Atom","An atom is the smallest unit of an element."],
+  molecule:["Molecule","Two or more atoms bonded together form a molecule."],
+  element:["Element","An element contains just one type of atom."],
+  compound:["Compound","A compound contains atoms of different elements chemically bonded together."],
+  mixture:["Mixture","A mixture contains two or more substances that are not chemically bonded to each other."]
+ },
+ views:[["heating","Changes of state","heat"],["diffusion","Diffusion","mix"],["element","Particle pictures","atoms"]],
+ notes:["Heating slider","Heating & cooling","Heating level","Heat","Cool","Pause","Play","Evaporation","Sublimation","Restart diffusion","Each colour represents a different type of atom in these pictures.","The particles are shown enlarged and the movement is slowed down."],
+ tour:[
+  ["solid","A solid","In this solid the particles are closely packed in a regular arrangement and vibrate about fixed positions."],
+  ["liquid","A liquid","Liquid particles stay close together but have an irregular arrangement and move past one another."],
+  ["gas","A gas","Gas particles are far apart and move rapidly in random directions, spreading out to fill their container."],
+  ["melting","Heating and melting","As the temperature rises particles gain kinetic energy on average, and at melting point the solid starts changing into a liquid."],
+  ["evaporation","Escaping at the surface","Evaporation happens when particles escape from the surface of a liquid, even below its boiling point."],
+  ["boiling","Bubbles throughout","At the boiling point, bubbles of gas form throughout the liquid as it changes to a gas."],
+  ["condensing","Cooling down","On cooling, a gas can condense into a liquid, which can then freeze to become a solid."],
+  ["sublimation","Skipping the liquid state","Some solids change straight into a gas by sublimation."],
+  ["diffusion","Mixing by diffusion","Random motion causes particles to spread overall from a region of higher concentration to one of lower concentration."],
+  ["compound","Reading particle pictures","Two or more atoms can bond to form a molecule, like the pairs you see in the compound and the mixture."]
+ ],
+ quiz:[
+  ["Which change happens only at the surface of a liquid?",["Boiling","Freezing","Evaporation"],2,"Evaporation happens at the surface, while boiling forms bubbles throughout the liquid."],
+  ["A sample contains only identical molecules, each made of two different types of atom. What is it?",["An element","A compound","A mixture"],1,"Different elements are chemically bonded together, and the sample contains only one substance."]
+ ]
+})
 
 ;
 // A translucent anatomical outline provides a frame of reference while leaving organs visible.
@@ -1581,6 +1830,1717 @@ function art(b){
 }
 
 ;
+// Three linked scales of a broad leaf. Part ids are shared with the tour.
+function leafModel(T){
+  const group=new T.Group(),V=(...a)=>new T.Vector3(...a),C=a=>new T.Color(a);
+  const {sin,cos,PI,pow,abs,max,min}=Math;
+  const samples=(n,f)=>Array.from({length:n+1},(_,i)=>f(i/n));
+  const mat=(c,opts={})=>new T.MeshPhongMaterial({color:c,specular:0x26361b,shininess:36,...opts});
+  const satin=mat(0xffffff,{vertexColors:true,side:T.DoubleSide});
+  const vein=mat(0xbddf6b),fine=mat(0x8bc657),stalk=mat(0x86be4b);
+  function put(part,geo,m){
+    const o=new T.Mesh(geo,m);o.userData.part=part;group.add(o);return o;
+  }
+  function tube(id,points,colour,r,n=16,s=6){
+    const curve=Array.isArray(points)?new T.CatmullRomCurve3(points):points;
+    return put(id,new T.TubeGeometry(curve,n,r,s,false),colour);
+  }
+  function surface(u,v,lift=0){
+    const width=4.76*pow(max(0,sin(PI*v)),.74)*(1.16-.44*v);
+    const k=1+abs(u)**3*(.027*sin(47*v+.4*u)+.018*sin(79*v)+.013*cos(112*v));
+    const w=width*u*k*(1-.05*u);
+    const x=-2.43+5.92*v-.35*sin(PI*v)+w*.921;
+    const y=-4.12+10.92*v-w*.389+.27*u*u*sin(v*PI);
+    const z=.39-.7*v-.51*v*v+.5*sin(3.2*v)+.41*sin(9*v)*(u*u)
+      +width*(.178*abs(u)-.24*u*u+.034*sin(16*v+5*u)*u)+lift;
+    return V(x,y,z);
+  }
+  const nx=76,ny=132,positions=[],colours=[],index=[];
+  const dark=C(0x107746),light=C(0x9bd129),sides=C(0x317e39);
+  for(let j=0;j<=ny;j++)for(let i=0;i<=nx;i++){
+    const u=2*i/nx-1,v=j/ny,p=surface(u,v);
+    const amount=.12+.56*v+.075*cos(v*66-u*12)+.075*cos(u*31+v*27)+.101*abs(u)+.054*sin(u*82+v*53);
+    const col=dark.clone().lerp(light,max(0,amount)).lerp(sides,abs(u)**6*.46);
+    col.multiplyScalar(.83+.17*sin(v*PI)+.035*sin(131*u+201*v));
+    positions.push(...p.toArray());colours.push(col.r,col.g,col.b);
+    const a=j*(nx+1)+i;
+    if(i<nx&&j<ny)index.push(a,a+1,a+nx+1,a+nx+1,a+1,a+nx+2);
+  }
+  const blade=new T.BufferGeometry();
+  blade.setAttribute('position',new T.Float32BufferAttribute(positions,3));
+  blade.setAttribute('color',new T.Float32BufferAttribute(colours,3));
+  blade.setIndex(index);blade.computeVertexNormals();put('leaf',blade,satin);
+  const stem=[V(-4.26,-7.02,.41),V(-3.21,-5.82,.63),V(-2.43,-4.12,.39)];
+  const mid=new T.CatmullRomCurve3([...stem,...samples(20,v=>surface(0,.03+.967*v,.025))]);
+  // The midrib tapers into the tip.
+  const rib=new T.TubeGeometry(mid,90,.19,12,false);
+  const attr=rib.attributes.position;
+  const scratch=V();
+  for(let j=0;j<=90;j++){
+    const point=mid.getPointAt(j/90);
+    for(let i=0;i<=12;i++){
+      const k=j*13+i;
+      scratch.fromBufferAttribute(attr,k).lerp(point,.904*j/90);
+      attr.setXYZ(k,scratch.x,scratch.y,scratch.z);
+    }
+  }
+  rib.computeVertexNormals();put('vein',rib,vein);
+  const end=put('vein',new T.SphereGeometry(.189,12,8),stalk);end.position.copy(stem[0]);
+  // Reticulate pattern. The finest branches run between the lateral veins.
+  for(const side of [-1,1]){
+    tube('leaf',samples(105,t=>surface(side,t)),fine,.027,136,5);
+    let prev=null;
+    for(let j=0;j<8;j++){
+      const b=.027+.107*j+(side===1?.024:0),len=.89-.033*cos(j*1.9);
+      const run=u=>b+(.257-.127*b)*(.54*u+.46*u*u);
+      const veinPt=u=>surface(side*u*len,run(u),.012);
+      tube('vein',samples(15,veinPt),j<4?vein:fine,.053-.0034*j,24,7);
+      if(prev){
+        for(let i=0;i<3;i++){
+          const p=.16+.23*i+.027*sin(j*2.13+i);
+          tube('vein',samples(9,t=>{
+            const u=p+t*.238;
+            return surface(side*u*((1-t)*prev.len+t*len),prev.run(u)*(1-t)+run(u)*t,.007);
+          }),fine,.021,12,5);
+        }
+        tube('vein',samples(9,t=>surface(side*(prev.len*(1-t)+len*t+.042*sin(PI*t)),
+          prev.run(1)*(1-t)+run(1)*t,.007)),fine,.021,12,5);
+      }
+      prev={len,run};
+    }
+  }
+  const anchors={leaf:surface(.62,.57).toArray(),vein:surface(0,.35,.09).toArray()};
+  const movers=[],up=V(0,1,0);
+  const bright=colour=>mat(colour,{emissive:colour,emissiveIntensity:.22,specular:0x413526});
+  const yellow=bright(0xffc62a),amber=bright(0xf59c18),blue=bright(0x369ae7),teal=bright(0x00ad9a);
+  function stream(id,pts,m,ratio,mark=true,thick=.052){
+    const path=new T.CatmullRomCurve3(pts);
+    tube(id,path,m,thick,26,7);
+    const arrow=put(id,new T.ConeGeometry(thick*3.6,thick*8.6,16),m);
+    arrow.position.copy(path.getPointAt(ratio));arrow.quaternion.setFromUnitVectors(up,path.getTangentAt(ratio));
+    if(mark)anchors[id]=path.getPointAt(ratio*.64).toArray();
+    const bubble=new T.SphereGeometry(thick*2.16,12,7);
+    for(let i=0;i<3;i++)movers.push({path,ratio,obj:put(id,bubble,m),offset:i/3});
+  }
+  const sun=V(-5.84,5.73,2.45);
+  const orb=put('sunlight',new T.SphereGeometry(.89,28,18),yellow);orb.position.copy(sun);
+  for(let i=0;i<10;i++){
+    const a=i*PI/5;
+    tube('sunlight',[1.08,1.39].map(k=>V(sun.x+k*cos(a),sun.y+k*sin(a),sun.z)),yellow,.06,3,8);
+  }
+  anchors.sunlight=sun.toArray();
+  for(let i=-1;i<2;i++){
+    const p=surface(-.54+i*.22,.49+.08*i,.13);
+    const from=sun.clone().lerp(p,.29);
+    stream('sunlight',[from,p],yellow,.903,false,.067);
+  }
+  stream('carbonIn',[V(-8.31,-3.16,.13),V(-6.84,-3.61,.08),V(-5.67,-3.45,-.08),V(-4.57,-2.88,-.1),V(-3.7,-2.05,.668)],amber,.682,true,.079);
+  stream('oxygenOut',[V(2.24,-.39,.37),V(3.84,-1.36,-.5),V(5.97,-1.71,-.28),V(7.93,-.68,-.05)],teal,.957,true,.079);
+  stream('waterIn',[V(-4.26,-7.02,.615),V(-3.21,-5.82,.824),V(-2.43,-4.12,.58),surface(0,.139,.18)],blue,.914,true,.072);
+  // Batch the fine veins, keeping independent pick targets for the arrows.
+  for(const material of [fine,vein,stalk,yellow]){
+    const subset=group.children.filter(obj=>obj.material===material&&obj.geometry.isBufferGeometry&&obj.geometry.type==='TubeGeometry');
+    if(subset.length<2)continue;
+    for(const name of new Set(subset.map(obj=>obj.userData.part))){
+      const pos=[],norm=[],ix=[];
+      for(const obj of subset.filter(o=>o.userData.part===name)){
+        const g=obj.geometry,offset=pos.length/3;
+        for(const x of g.index.array)ix.push(x+offset);
+        for(const x of g.attributes.position.array)pos.push(x);
+        for(const x of g.attributes.normal.array)norm.push(x);
+        group.remove(obj);g.dispose();
+      }
+      const g=new T.BufferGeometry();
+      g.setAttribute('position',new T.Float32BufferAttribute(pos,3));
+      g.setAttribute('normal',new T.Float32BufferAttribute(norm,3));
+      g.setIndex(ix);put(name,g,material);
+    }
+  }
+  function update(t,id,progress){
+    for(const m of movers){
+      const u=(t*.437+m.offset)%1;
+      m.path.getPointAt(u*(m.ratio-.08),m.obj.position);
+      m.obj.scale.setScalar(min(1,u*10,(1-u)*10));
+    }
+  }
+  update(0);
+  return {group,anchors,update};
+}
+
+function leafSection(T){
+  const group=new T.Group(),batches=new Map(),C=c=>new T.Color(c);
+  const {abs,sign,pow,PI,sin,cos,max,min}=Math;
+  const powS=(x,k)=>abs(x)<1e-9 ? 0 : sign(x)*pow(abs(x),k);
+  // A cell surface can be drawn many times in one call per tissue.
+  function grid(id,n,m,fn){
+    if(!batches.has(id))batches.set(id,{p:[],i:[],c:[]});
+    const {p,i,c}=batches.get(id),offset=p.length/3;
+    for(let b=0;b<=m;b++)for(let a=0;a<=n;a++){
+      const [x,y,z,col]=fn(a/n,b/m);
+      p.push(x,y,z);c.push(col.r,col.g,col.b);
+      if(a<n&&b<m){
+        const k=offset+b*(n+1)+a;
+        i.push(k,k+1,k+n+1,k+1,k+n+2,k+n+1);
+      }
+    }
+  }
+  function bulge(id,x,y,z,rx,ry,rz,colour,k=1,r=0,n=12,m=8,shape=null){
+    const c=C(colour);
+    grid(id,n,m,(u,v)=>{
+      const a=u*2*PI,b=(v-.5)*PI;
+      const w=powS(cos(b),k),X=w*powS(cos(a),k),Y=powS(sin(b),k),Z=-w*powS(sin(a),k);
+      const local=shape?shape(X,Y,Z):[X,Y,Z];
+      const [px,py,pz]=local;
+      const light=.8+.17*Z+.065*Y;
+      return [x+rx*px*cos(r)-ry*py*sin(r),y+rx*px*sin(r)+ry*py*cos(r),z+rz*pz,c.clone().multiplyScalar(light)];
+    });
+  }
+  const front=3.06,wide=8.36,gx=-3.8;
+  const anchors={cuticle:[-5.02,5.385,2.48],upper:[5.88,4.67,3.03],lower:[6.81,-4.79,3.02],
+    palisade:[-6.43,2.35,2.91],spongy:[-6.8,-1.86,2.77],spaces:[-3.69,-3.16,2.47],
+    stomata:[gx,-4.84,3.01],guard:[gx-.60,-4.692,3.09],
+    xylem:[2.46,.331,3.074],phloem:[2.38,-1.71,3.07]};
+  // A thin wax layer sits over the closely fitted, pale epidermal cells.
+  bulge('cuticle',0,5.28,0,wide+.05,.154,front+.05,0xadc948,.079,0,36,14);
+  for(let row=0;row<3;row++)for(let i=0;i<11;i++){
+    const x=-7.6+1.52*i,z=2.04-2.04*row;
+    bulge('upper',x,4.63,z,.767,.551,1.03,0xdcebb2,.247,0,12,8);
+    if(!((row===0&&(i===2||i===3))||(row===1&&(i===7||i===8))))
+    {
+      bulge('lower',x,-4.78,z,.767,.585,1.03,0xd3e7ae,.26,0,12,8);
+      // The thinner lower cuticle stops at each opening.
+      bulge('cuticle',x,-5.352,z,.769,.048,1.035,0xbbd876,.155,0,12,6);
+    }
+  }
+  function chloro(x,y,z,angle,sz=1){
+    bulge('chloroplasts',x,y,z,.132*sz,.245*sz,.11*sz,0x16773a,.9,angle,8,5);
+  }
+  for(let row=0;row<4;row++)for(let i=0;i<13;i++){
+    const x=(i-6)*1.284,z=2.3-row*1.53;
+    const top=4.116;
+    const bottom=.39+.141*sin(3.87*i+row)+.51*max(0,1-((x-2.5)/2.2)**2);
+    const h=(top-bottom)/2,y=(top+bottom)/2,r=.028*sin(i*3.9);
+    bulge('palisade',x,y,z,.65,h,.772,0x70b349,.41,r,12,8);
+    if(row===0){
+      // A cut front face exposes chloroplasts around the edge of each cell.
+      bulge('palisade',x,y,2.991,.578,h-.13,.12,0xc5e47e,.5,r,12,8);
+      for(let side of [-1,1])for(let j=0;j<4;j++){
+        const sx=x+side*.392+.062*sin(i*8+j);
+        const sy=y+(j-1.5)*(h-.48)/1.5+.118*sin(4*i+j*3+side);
+        chloro(sx,sy,3.088,.48*sin(i+2*j)+.12*side,.986+.11*sin(i+side*j));
+        if(i===8&&j===2&&side===1)anchors.chloroplasts=[sx,sy,3.19];
+      }
+      for(let s of [-1,1])chloro(x+.092*cos(6*i+s),y+s*(h-.29),3.065,1.55+.222*sin(i),.82);
+    }
+  }
+  // The irregular cells below have larger air spaces and fewer chloroplasts.
+  const layer=[
+    [-7.17,-.48,1.09,.96,.22],[-5.22,-.38,1.02,.7,-.36],[-3.1,-.53,1.23,.91,.36],[-.93,-.56,.97,.824,-.17],
+    [5.28,-.26,1,.76,-.2],[7.17,-.43,1.16,.87,.36],
+    [-6.51,-2.08,1.31,.84,.65],[-4.37,-1.81,1,.69,-.22],[-1.66,-2.23,1.19,.96,-.63],
+    [5.48,-2.13,1,.9,.37],[7.64,-2.13,.68,1,-.02],
+    [-7.37,-3.65,.92,.68,.03],[-5.65,-3.46,.92,.73,-.2],[-1.04,-3.62,.97,.74,.14],
+    [.94,-3.69,1.01,.62,-.04],[2.86,-3.62,1.11,.74,.09],[4.85,-3.61,1.1,.71,-.18],[6.87,-3.53,1.15,.7,.22]
+  ];
+  for(let row=0;row<3;row++)layer.forEach(([x,y,w,h,a],i)=>{
+    const z=2.04-row*2.04,sh=.16*sin(i*12+row);
+    bulge('spongy',x,y,z,w,h,1.02,[0x9ccf68,0x80c45d,0x9fcd55][(i+row)%3],.82,a+sh,12,8,
+      (X,Y,Z)=>[X*(1-.11*Y)+.13*Y,Y+.16*cos(X*4+i)+.11*sin(5*Z+i),Z+.09*sin(4*X+i)]);
+    if(!row){
+      for(let s of [-1,1])chloro(x+s*w*.47,y+s*h*.32*sin(i),2.962,.47*i+s,.83);
+    }
+  });
+  // Staggered cells at depth leave connected air spaces under the pores.
+  bulge('spongy',-3.22,-2.59,.11,1.13,.82,1.13,0x65aa4c,.75,.31,14,8);
+  bulge('spongy',-4.36,-3.48,-1.24,.96,.76,1.05,0x68ab49,.78,.25,14,8);
+  bulge('spongy',-7.42,-1.62,-.16,.76,.67,1.11,0x75bc4a,.79,-.4,14,8);
+  // A vein runs through the section. Larger hollow water vessels are on top.
+  function vessel(id,x,y,r,exterior,wall,lumen,isOpen){
+    const path=[[r,-3.025,exterior],[r,2.99,exterior],[r*.91,3.08,wall],[r*.69,3.08,wall],
+      [r*.65,3.02,lumen],[r*.65,-2.98,lumen],[r*.72,-3.045,wall],[r,-3.025,wall]];
+    grid(id,20,path.length-1,(u,v)=>{
+      const [rad,z,c]=path[Math.round(v*(path.length-1))];
+      return [x+rad*cos(u*2*PI),y+rad*sin(u*2*PI),z,C(c)];
+    });
+    if(!isOpen)bulge(id,x,y,2.994,.686*r,.686*r,.046,lumen,.94,0,12,6);
+  }
+  for(const [x,y,r] of [[1.29,-.48,.58],[2.46,-.22,.685],[3.63,-.48,.58],[1.9,-.95,.34],[3.02,-.95,.34]]){
+    vessel('xylem',x,y,r,0x268cb9,0x75dbed,0x266ea1,true);
+  }
+  for(const [x,y,r] of [[.92,-1.46,.43],[1.75,-1.69,.45],[2.51,-1.58,.425],[3.26,-1.69,.45],[4.01,-1.46,.43],
+    [1.47,-2.34,.36],[2.15,-2.39,.35],[2.86,-2.39,.36],[3.55,-2.34,.36]])
+    vessel('phloem',x,y,r,0xcd8040,0xffcc72,0xe79846,false);
+  // The small cells around the bundle form a continuous surround.
+  for(let j=0;j<15;j++){
+    const a=j*2*PI/15;
+    bulge('surround',2.46+2.11*cos(a),-1.21+1.72*sin(a),0,.47,.365,3.04,0xd3e185,.47,a+1.57,12,8);
+  }
+  // A pore bisected by the section, and a complete pore on the underside.
+  function aperture(cx,cz,half){
+    const depth=half?2.04:1.02;
+    for(let side of [-1,1]){
+      function contour(v,inner){
+        const f=half?v-1:2*v-1;
+        const w=max(0,1-f*f);
+        const gap=.388*pow(w,.73);
+        return inner?gap:1.258*pow(w,.4)+.08;
+      }
+      const zAt=v=>cz+(half?v-1:2*v-1)*depth;
+      function guardPoint(u,v){
+        const low=contour(v,true),high=contour(v,false);
+        const width=(high-low)/2,mid=(low+high)/2;
+        const angle=u*2*PI;
+        const x=cx+side*(mid+width*cos(angle));
+        const y=-4.85+.58*sin(angle)*min(1,.6+width);
+        const col=C(0x3ea25d).lerp(C(0xa6d852),.5+.4*cos(angle));
+        return [x,y,zAt(v),col];
+      }
+      grid('guard',16,22,guardPoint);
+      grid('lower',10,22,(u,v)=>{
+        const low=contour(v,false)-.036,high=1.526,a=2*PI*u;
+        return [cx+side*((low+high)/2+(high-low)*.5*powS(cos(a),.31)),
+          -4.78+.58*powS(sin(a),.31),zAt(v),C(0xc4dda3)];
+      });
+      grid('cuticle',8,20,(u,v)=>{
+        const inner=contour(v,false)-.044,outer=1.537,a=2*PI*u;
+        return [cx+side*((inner+outer)/2+(outer-inner)*.5*powS(cos(a),.28)),
+          -5.352+.047*powS(sin(a),.32),zAt(v),C(0xbbd876)];
+      });
+      if(half){
+        bulge('guard',cx+side*.858,-4.85,cz,.478,.584,.053,0x9cd459,.92,0,14,8);
+        for(let j=0;j<3;j++)chloro(cx+side*(.8+.178*sin(j*2.5)),-4.85+.295*(j-1),cz+.05,1.58-.4*j,.65);
+        bulge('lower',cx+side*1.422,-4.78,cz,.126,.58,.058,0xc4dda3,.35,0,10,6);
+      }
+      for(let i=0;i<5;i++){
+        const k=.14+i*.165;
+        chloro(cx+side*(contour(k,true)+contour(k,false))*.5,-5.366,zAt(k),.35*i,.68);
+      }
+    }
+    // Invisible pick volumes let pupils select the air itself, without adding a solid plug.
+    bulge('stomata',cx,-4.84,cz-(half?.9:0),.379,.525,half?.94:1.005,0xffffff,.82);
+  }
+  aperture(gx,front,true);aperture(3.8,0,false);
+  bulge('spaces',-3.69,-3.28,2.15,.77,.69,.74,0xffffff);
+  bulge('spaces',-3.04,-1.95,1.88,.41,.57,.66,0xffffff);
+  for(const [id,{p,i,c}] of batches){
+    const g=new T.BufferGeometry();
+    g.setAttribute('position',new T.Float32BufferAttribute(p,3));
+    g.setAttribute('color',new T.Float32BufferAttribute(c,3));
+    g.setIndex(i);g.computeVertexNormals();
+    const m=new T.MeshPhongMaterial({color:0xffffff,vertexColors:true,side:T.DoubleSide,
+      shininess:id==='cuticle'?60:29,specular:id==='cuticle'?0x445538:0x25331f});
+    if(id==='stomata'||id==='spaces'){m.colorWrite=false;m.depthWrite=false;}
+    const obj=new T.Mesh(g,m);
+    if(id!=='surround')obj.userData.part=id;else obj.raycast=()=>{};
+    group.add(obj);
+  }
+  return {group,anchors,update(){}};
+}
+
+function chloroplastModel(T){
+  const group=new T.Group(),{sin,cos,PI}=Math,C=c=>new T.Color(c);
+  const anchors={chloroplast:[-6.82,1.87,1.16],chlorophyll:[2.67,.37,.75]};
+  const batches=new Map();
+  function grid(id,n,m,fn){
+    if(!batches.has(id))batches.set(id,{p:[],i:[],c:[]});
+    const {p,i,c}=batches.get(id),offset=p.length/3;
+    for(let b=0;b<=m;b++)for(let a=0;a<=n;a++){
+      const [x,y,z,col]=fn(a/n,b/m,b);
+      p.push(x,y,z);c.push(col.r,col.g,col.b);
+      if(a<n&&b<m){
+        const k=offset+b*(n+1)+a;
+        i.push(k,k+1,k+n+1,k+1,k+n+2,k+n+1);
+      }
+    }
+  }
+  // Concentric envelope surfaces curve forward to the cut edge of the organelle.
+  const part='chloroplast', pigment='chlorophyll';
+  const xR=7.75,yR=4.11,zR=3.56;
+  function ring(a,b,inset,c){
+    const w=cos(b);
+    const x=(xR-inset)*w*cos(a),y=(yR-inset)*w*sin(a),z=(zR-inset)*sin(b);
+    return [x,y+.228*(x/7.75)**2-.07*cos(3*a)*w,z,c];
+  }
+  const rim=.235;
+  for(let layer=0;layer<2;layer++){
+    const c0=C(layer?0x70b750:0x328752),c1=C(layer?0xe4f6ae:0x7ab934);
+    grid(part,84,38,(u,v)=>{
+      const a=u*PI*2,b=-PI/2+(PI/2+rim)*v;
+      const p=ring(a,b,layer*.365,c0.clone().lerp(c1,.99-.896*v*v+.024*cos(8*a)*v));
+      if(layer){
+        const shade=.81+.124*sin(a)*v-.138*cos(a)*v+.021*sin(4*p[0]+3*p[1])*sin(p[0]-p[1]*3);
+        p[3].multiplyScalar(shade);
+      }
+      return p;
+    });
+  }
+  const shades=[0x448f41,0x75b642,0xb2d961,0xe0ee99,0x65ae44,0x2a843a,0x72b950,0x9cd350];
+  grid(part,80,7,(u,v,j)=>{
+    const a=u*PI*2;
+    return ring(a,rim+.025*sin(PI*v),v*.365,C(shades[j]));
+  });
+  // Chlorophyll lies in the membranes of the many shallow green sacs.
+  // A broad rounded rim makes their separation legible at classroom scale.
+  const stacks=[
+    [-5.59,.12,-.06,.78,7,.05],[-3.87,1.45,-.72,.84,6,-.06],[-3.48,-1.21,.04,.95,9,.08],
+    [-1.74,.57,.02,.92,10,.01],[-1.19,-2.04,-.63,.79,6,-.06],
+    [.45,1.83,-.63,.9,8,.095],[.58,-.75,.23,1.05,10,-.05],
+    [2.76,.23,-.03,.96,11,.075],[3.11,-1.75,-.34,.79,5,-.053],
+    [4.38,1.53,-.7,.77,6,-.12],[5.28,-.24,-.03,.88,8,.04],
+    [-.03,.15,-1.74,.77,7,-.03],[-2.2,-.58,-1.58,.77,7,.04],[2.1,.42,-1.68,.77,6,-.08]
+  ];
+  for(let i=0;i<stacks.length;i++){
+    const [x,y,z,r,count,alpha]=stacks[i];
+    for(let j=0;j<count;j++){
+      const dy=(j-(count-1)*.5)*.206,sz=r*(.975+.033*sin(j*5+i));
+      const tint=.93+.09*sin(j*2+i);
+      const rows=[
+        [0,-.089,0x195d31],[.89,-.089,0x216d36],[.973,-.063,0x146d37],
+        [1,0,0x258d40],[.973,.058,0x4aaf40],[.9,.089,0x76c94e],[0,.089,0x51ae38]
+      ];
+      grid(pigment,24,6,(u,v,b)=>{
+        const [scale,h,c]=rows[b],a=u*2*PI;
+        const X=sz*scale*cos(a),Y=dy+h,Z=-sz*scale*sin(a)*.88;
+        return [x+X*cos(alpha)-Y*sin(alpha),y+Y*cos(alpha)+X*sin(alpha)-Z*(.084+.065*sin(i)),
+          z+Z,C(c).multiplyScalar(tint)];
+      });
+    }
+  }
+  // Flat, unstacked membranes link the stacks.
+  for(const [a,b,j,k] of [[0,1,5,0],[0,2,0,8],[1,3,1,8],[2,3,8,1],[2,4,2,4],
+    [3,5,8,1],[3,6,1,8],[4,6,4,1],[5,7,1,10],[6,7,7,2],[6,8,1,3],[7,9,9,1],
+    [7,10,4,5],[8,10,4,0],[9,10,0,7],[0,12,3,5],[12,11,5,2],[11,13,2,2],[13,10,3,5]]){
+    const A=stacks[a],B=stacks[b];
+    const path=(stack,q)=>stack[1]+(q-(stack[4]-1)*.5)*.206;
+    grid(pigment,10,12,(u,v)=>{
+      const angle=2*PI*u;
+      return [A[0]*(1-v)+B[0]*v,path(A,j)*(1-v)+path(B,k)*v+.056*cos(angle)+.08*sin(PI*v),
+        A[2]*(1-v)+B[2]*v+.339*sin(angle),C(0x4aaf47)];
+    });
+  }
+  for(const [id,{p,i,c}] of batches){
+    const geo=new T.BufferGeometry();geo.setIndex(i);
+    geo.setAttribute('position',new T.Float32BufferAttribute(p,3));
+    geo.setAttribute('color',new T.Float32BufferAttribute(c,3));geo.computeVertexNormals();
+    const m=new T.MeshPhongMaterial({color:0xffffff,side:T.DoubleSide,vertexColors:true,shininess:30,specular:0x2e3c23});
+    const obj=new T.Mesh(geo,m);obj.userData.part=id;group.add(obj);
+  }
+  return {group,anchors,update(){}};
+}
+
+;
+// Shared mesh construction. Smooth, open sections let pupils look through
+// the model from the front and inspect its outer surfaces by orbiting.
+function senseTools(T) {
+  const group=new T.Group()
+  const V=(x,y,z)=>new T.Vector3(x,y,z)
+  const {sin,cos,PI,max,min,pow}=Math
+  const tau=2*PI, mix=(a,b,t)=>a+(b-a)*t
+  const clamp=x=>max(0,min(1,x))
+  function add(id,col,geo,opts={}){
+    const mat=new T.MeshPhongMaterial({
+      color:col,side:opts.side??T.DoubleSide,vertexColors:!!geo.attributes.color,
+      shininess:opts.shine??31,specular:opts.gloss??0x372731,
+      transparent:opts.alpha!=null,opacity:opts.alpha??1,depthWrite:opts.alpha==null,
+      emissive:opts.glow??0
+    })
+    mat.forceSinglePass=true
+    const m=new T.Mesh(geo,mat)
+    if(id)m.userData.part=id
+    else m.raycast=()=>{}
+    m.renderOrder=opts.order||0
+    group.add(m)
+    return m
+  }
+  function patch(id,col,rows,n,fn,opts={}){
+    const p=[],c=[],index=[],stride=opts.closed?n:n+1
+    for(let k=0;k<=rows;k++)for(let j=0;j<stride;j++){
+      const [v,g=1,b=g,r=b]=fn(k/rows,j/n,k,j)
+      p.push(v.x,v.y,v.z)
+      c.push(g,b,r)
+      if(k<rows&&j<n){
+        const a=k*stride+j,d=a+stride,h=k*stride+(j+1)%stride,f=h+stride
+        index.push(a,h,d,d,h,f)
+      }
+    }
+    const geo=new T.BufferGeometry()
+    geo.setAttribute('position',new T.Float32BufferAttribute(p,3))
+    geo.setAttribute('color',new T.Float32BufferAttribute(c,3))
+    geo.setIndex(index)
+    geo.computeVertexNormals()
+    return add(id,col,geo,opts)
+  }
+  function ball(id,col,x,y,z,w,h=w,d=w,opts={}){
+    const g=new T.SphereGeometry(1,opts.n??24,opts.m??16)
+    const m=add(id,col,g,opts)
+    m.scale.set(w,h,d)
+    m.position.set(x,y,z)
+    return m
+  }
+  // Merge many tapering tubes into one draw call. Optional fifth coordinate
+  // is the local tone, useful for giving neighbouring fibres different colours.
+  function strands(id,col,lines,segments=12,edges=7,opts={}){
+    const p=[],idx=[],c=[]
+    for(const line of lines){
+      const curve=new T.CatmullRomCurve3(line.map(q=>V(q[0],q[1],q[2])))
+      const basis=curve.computeFrenetFrames(segments,false), samples=curve.getSpacedPoints(segments)
+      const at=p.length/3
+      for(let i=0;i<=segments;i++){
+        const u=i/segments*(line.length-1),k=Math.min(Math.floor(u),line.length-2),f=u-k
+        const radius=mix(line[k][3],line[k+1][3],f)
+        const shade=mix(line[k][4]??1,line[k+1][4]??1,f)
+        for(let j=0;j<edges;j++){
+          const a=tau*j/edges, v=samples[i].clone()
+          v.addScaledVector(basis.normals[i],radius*cos(a)).addScaledVector(basis.binormals[i],radius*sin(a))
+          p.push(v.x,v.y,v.z);c.push(shade,shade,shade)
+          const A=at+i*edges+j,B=at+i*edges+(j+1)%edges
+          if(i<segments)idx.push(A,B,A+edges,B,B+edges,A+edges)
+        }
+      }
+    }
+    const geom=new T.BufferGeometry()
+    geom.setAttribute('position',new T.Float32BufferAttribute(p,3))
+    geom.setAttribute('color',new T.Float32BufferAttribute(c,3))
+    geom.setIndex(idx);geom.computeVertexNormals()
+    return add(id,col,geom,opts)
+  }
+  return {group,V,tau,add,patch,ball,strands,mix,clamp}
+}
+
+function eyeModel(T){
+  const {group,V,tau,patch,ball,strands,mix,clamp}=senseTools(T)
+  const {PI,sin,cos,sqrt,abs,max,pow,asin,acos,exp}=Math
+  const anchors={
+    cornea:[-6.24,1.5,.02], iris:[-4.77,1.96,.01], pupil:[-4.79,0,.01],
+    lens:[-3.64,-1.37,.02], ciliary:[-3.92,-3.5,-.05], retina:[3.27,4.29,0],
+    optic:[7.47,-2.16,.4], focus:[5.34,0,0]
+  }
+  // A 24 mm globe is represented by 12 units. Its cut edge shows the white
+  // outer coat, the darker vascular layer and the delicate inner retina.
+  const polar=(x,r,a)=>V(x,r*cos(a),-r*sin(a))
+  const lo=.519, hi=PI
+  function shell(id,col,outer,inner,start,end){
+    for(const r of [outer,inner])patch(id,col,52,48,(u,v)=>{
+      const a=mix(start,end,u),b=PI*v
+      const p=polar(-r*cos(a),r*sin(a),b)
+      const shade=r===inner?.8+.17*sin(a)+.06*sin(b):1
+      return [p,shade]
+    })
+    for(const sign of [-1,1])patch(id,col,64,4,(u,v)=>{
+      const a=mix(start,end,u),r=mix(outer,inner,v)
+      return [V(-r*cos(a),sign*r*sin(a),.007+.018*sin(PI*v)),.97+.19*sin(PI*v)]
+    })
+    patch(id,col,3,48,(u,v)=>[polar(-mix(outer,inner,u)*cos(start),mix(outer,inner,u)*sin(start),PI*v)])
+  }
+  shell(null,0xeaf3f3,5.98,5.64,lo,hi)
+  shell(null,0x883943,5.636,5.48,.565,hi)
+  shell('retina',0xf2a173,5.475,5.35,.966,hi)
+  // Foremost structures share a half-section. The pupil is an actual opening
+  // between the inner edges of the iris. Its invisible disc is for hit testing.
+  const cornealX=r=>-2.65-sqrt(3.91*3.91-r*r)
+  patch('cornea',0x75c9e8,22,42,(u,v)=>{
+    const r=2.97*u
+    return [polar(cornealX(r),r,PI*v),1+.32*pow(cos(PI*v),4)]
+  },{alpha:.42,shine:82,gloss:0xa0ecff,order:5})
+  for(const s of [1,-1])patch('cornea',0x8bdff6,22,5,(u,v)=>{
+    const r=2.97*u
+    return [V(cornealX(r)+v*(.25+.05*u),r*s,.012+.026*sin(PI*v)),.92+.26*sin(PI*v)]
+  },{gloss:0x668fb3})
+  const irisX=(r)=>-4.77+.161*pow((r-1.1)/1.94,2)
+  patch('iris',0x249b9c,12,132,(u,v)=>{
+    const r=1.105+1.94*u,a=v*PI
+    const shade=.85+.17*cos(113*a+u*.5)+.19*sin(69*a+u)+.18*cos(26*a+.4*u)+.21*sin(PI*u)
+    return [polar(irisX(r)-.093-.026*sin(PI*u),r,a),shade]
+  },{shine:23})
+  patch('iris',0x17475a,5,48,(u,v)=>{
+    const r=1.105+1.94*u
+    return [polar(irisX(r),r,PI*v)]
+  })
+  for(const s of [-1,1])patch('iris',0x2dadae,16,4,(u,v)=>{
+    const r=1.105+1.94*u
+    return [V(irisX(r)-v*(.093+.026*sin(u*PI)),r*s,.01),.8+.26*sin(PI*v)]
+  })
+  patch('pupil',0x153142,7,50,(u,v)=>{
+    const a=tau*u
+    return [polar(-4.817+.077*sin(a),1.111+.079*cos(a),v*PI)]
+  })
+  patch('pupil',0x112843,4,36,(u,v)=>[polar(-4.822,1.08*u,PI*v)],{alpha:0})
+  // The back face of the biconvex lens is more strongly curved.
+  ball('pupil',0x112843,-4.81,0,0,.128,1.037,1.037,{alpha:0})
+  const lensX=(r,back)=>{
+    const g=sqrt(max(0,1-(r/2.32)**2))
+    return -3.847+(back?1.177:-.814)*g
+  }
+  for(const back of [true,false])patch('lens',0x78cfe5,22,36,(u,v)=>{
+    const r=2.32*sin(u*PI/2)
+    return [polar(lensX(r,back),r,v*PI)]
+  },{alpha:.65,shine:70,gloss:0x80c5e3,order:2})
+  patch('lens',0x77d7ef,44,18,(u,v)=>{
+    const r=2.32*cos(u*PI)
+    const x=mix(lensX(r,false),lensX(r,true),v)
+    return [V(x,r,.016+.032*sin(v*PI)),.85+.39*sin(v*PI)*sin(u*PI)]
+  },{alpha:.62,shine:45,order:4})
+  const contour=[]
+  for(const back of [true,false])contour.push(Array.from({length:32},(_,i)=>{
+    const r=2.32*cos(PI*i/31)
+    return [lensX(r,back),r,.012,.027]
+  }))
+  strands('lens',0x339abd,contour,34,6)
+  // A ridged ring around the lens with the delicate fibres under tension.
+  const section=[[-4.94,2.84],[-4.53,3.25],[-4.1,3.64],[-3.51,4.16],[-3.01,4.55],[-3.04,4.23],[-3.23,3.65],[-3.56,3.06],[-3.99,2.8],[-4.45,2.77],[-4.94,2.84]]
+  const guide=new T.CatmullRomCurve3(section.map(([x,y])=>V(x,y,0)))
+  patch('ciliary',0xbb485f,38,112,(u,v)=>{
+    const p=guide.getPoint(u),f=sin(v*PI*72)
+    const k=pow(max(0,sin((u-.43)*PI/.55)),2)
+    return [polar(p.x,p.y-.099*k*f,v*PI),.88+.19*k*f+.13*cos(PI*u*3)]
+  })
+  for(const s of [1,-1])patch('ciliary',0xe7766f,32,4,(u,v)=>{
+    const p=guide.getPoint(u)
+    return [V(mix(p.x,-3.93,v),s*mix(p.y,3.51,v),.008+.046*sin(v*PI)),.86+.26*sin(v*PI)]
+  })
+  const fibres=[]
+  for(let i=0;i<=30;i++){
+    const a=PI*i/30
+    for(const back of [false,true]){
+      const v=polar(back?-3.56:-4.4,back?3.03:2.805,a)
+      const b=polar(lensX(2.16,back),2.16,a)
+      fibres.push([[...v.toArray(),.022],[...b.toArray(),.013]])
+    }
+  }
+  strands('ciliary',0xe6dcac,fibres,3,5)
+  // Off-axis optic nerve, with a pale disc and fine branching retinal vessels.
+  const nerve=[[4.975,-1.415,-.865,.81],[5.88,-1.7,-.67,.94],[7.52,-2.2,-.49,.9],[9.14,-2.15,-.71,.82]]
+  strands('optic',0xf4cf86,[nerve],28,26)
+  const bundle=[]
+  for(let i=0;i<22;i++){
+    const a=tau*i/22
+    bundle.push(nerve.map(([x,y,z,r])=>[x,y+.981*r*cos(a),z+.981*r*sin(a),.047,.62+.24*(i%3)]))
+  }
+  strands('optic',0xe6ac5e,bundle,18,5)
+  const nerveEnd=ball('optic',0xeac98d,9.14,-2.15,-.71,.108,.859,.852)
+  nerveEnd.rotation.y=.14
+  ball('optic',0xf8c68d,5.026,-1.418,-.826,.105,.55,.47)
+  const vessels=[]
+  function retinalPath(points,w){
+    const line=[]
+    for(let i=0;i<points.length;i++){
+      const [a,b]=points[i],r=5.273
+      line.push([r*cos(a),r*sin(a)*cos(b),-r*sin(a)*sin(b),mix(w,.006,i/(points.length-1))])
+    }
+    vessels.push(line)
+  }
+  // Keep vessels clear of the marked focus on the back of the eye.
+  for(const s of [1,-1]){
+    const b=t=>s>0?t:PI-t
+    retinalPath([[.32,2.62],[.35,b(1.24)],[.51,b(1.06)],[.78,b(.82)],[1.1,b(.67)],[1.38,b(.56)],[1.63,b(.56)]],.042)
+    retinalPath([[.78,b(.82)],[.98,b(1.02)],[1.24,b(1.03)],[1.47,b(.98)]],.029)
+    retinalPath([[.51,b(1.06)],[.62,b(.77)],[.74,b(.49)],[.98,b(.32)],[1.23,b(.2)]],.031)
+    retinalPath([[.98,b(.32)],[1.12,b(.37)],[1.4,b(.3)]],.021)
+    retinalPath([[.35,b(1.24)],[.62,b(1.41)],[.94,b(1.49)],[1.23,b(1.31)]],.026)
+  }
+  strands('retina',0xb64b4a,vessels,31,5)
+  // Piecewise straight light paths refract first at the cornea and then
+  // through the lens. All terminate at the same point on the inner retina.
+  const rays=[],sparks=[]
+  for(const i of [-1,0,1]){
+    const y=i*1.16
+    const line=[[-9.22,y,.049],[cornealX(y),y,.049],[lensX(.809,false),.809*i,.049],[lensX(.697,true),.697*i,.049],[5.35,0,.012]]
+    rays.push(line)
+    const pieces=line.slice(1).map((p,j)=>[[...line[j],.037],[...p,.037]])
+    const beam=strands('focus',0xffb51c,pieces,2,7,{glow:0xdf6d00})
+    beam.userData.passThrough=true
+    for(let j=0;j<3;j++){
+      const m=ball('focus',0xfff8a1,0,0,0,.085,.05,.05,{n:12,m:8,glow:0xe6a800})
+      m.userData.passThrough=true
+      sparks.push({m,j,line})
+    }
+  }
+  ball('focus',0xffe672,5.324,0,.015,.128,.128,.128,{glow:0xffaa00})
+  function update(t,id,progress){
+    for(const {m,j,line} of sparks){
+      const x=mix(-9.22,5.35,(t*.335+j/3)%1)
+      let k=0
+      while(k<3&&line[k+1][0]<x)k++
+      const a=line[k],b=line[k+1],f=(x-a[0])/(b[0]-a[0])
+      m.position.set(x,mix(a[1],b[1],f),mix(a[2],b[2],f))
+    }
+  }
+  update(0,'',null)
+  return {group,anchors,update}
+}
+
+function earModel(T){
+  const {group,V,tau,patch,ball,strands,mix,clamp}=senseTools(T)
+  const {PI,sin,cos,sqrt,max,pow,abs,exp}=Math
+  const anchors={
+    pinna:[-7.68,4.25,.85], canal:[-.43,-1.31,-.64], drum:[2.61,-1.04,.65],
+    ossicles:[3.03,.91,.19], cochlea:[5.1,-.47,.84], auditory:[7.46,-.07,-.23]
+  }
+  // 0.225 units/mm throughout. The auricle is opened alongside the cut canal,
+  // so its ridges and the route into the ear can both be seen.
+  const gauss=x=>exp(-x*x)
+  const outline=[
+    [-3.46,-.52],[-2.88,.55],[-2.71,1.49],[-2.39,2.57],[-2.53,3.91],
+    [-3.18,5.38],[-4.35,6.47],[-5.74,6.87],[-7.17,6.63],[-8.32,5.59],
+    [-8.93,3.92],[-9.02,2.49],[-8.79,.98],[-8.28,-.41],[-7.55,-1.92],
+    [-6.92,-3.49],[-6.24,-5.52],[-5.22,-6.6],[-4.17,-6.83],[-3.25,-6.44],
+    [-2.92,-5.42],[-3.04,-4.25],[-3.09,-3.25],[-2.89,-2.47],[-2.86,-1.73]
+  ]
+  const rim=new T.CatmullRomCurve3(outline.map(([x,y])=>V(x,y,0)),true)
+  const concha=(x,y)=>gauss((x+4.52)/1.42)*gauss((y+.17)/1.94)
+  function relief(x,y,k){
+    const fold=gauss((k-.89)/.138)*(.22+.102*cos(y*.3))
+    const hollow=concha(x,y)
+    const lobe=gauss((y+5.31)/1.29)*gauss((x+4.58)/1.62)
+    const lip=gauss((x+6.52)/.56)*gauss((y-1.4)/3.14)
+    return .17+.14*cos(.42*y)-1.008*hollow+.72*lobe+fold+.22*lip
+  }
+  // Raised outer fold and the branching ridges of the pinna.
+  const helix=[
+    [-4.79,1.14,.29,.012],[-3.84,1.34,.54,.28],[-3.17,2.18,.75,.45],
+    [-2.99,3.32,.87,.49],[-3.45,4.88,.88,.5],[-4.53,5.99,.86,.51],
+    [-5.89,6.36,.83,.55],[-7.19,5.99,.87,.52],[-8.19,4.59,.94,.54],
+    [-8.46,2.98,.98,.52],[-8.26,1.12,.94,.51],[-7.68,-.55,.93,.43],
+    [-7.01,-2.07,.73,.37],[-6.34,-3.81,.58,.27],[-5.82,-5.07,.44,.018]
+  ]
+
+  const ridge=[
+    [-4.13,-3.37,.6,.04],[-5.46,-2.75,.64,.43],[-6.19,-1.24,.63,.43],
+    [-6.69,.87,.76,.45],[-6.42,2.27,.72,.42],[-6.54,3.59,.66,.34],
+    [-6.75,4.8,.69,.025]
+  ]
+
+  const branches=[
+    [[-6.47,2.13,.75,.32],[-5.75,2.8,.62,.37],[-4.53,3.04,.45,.26],[-3.59,3.65,.51,.013]],
+    [[-6.54,.84,.69,.22],[-5.83,1.47,.46,.28],[-4.81,1.53,.24,.11],[-4.55,1.34,.09,.02]],
+    [[-4.96,-2.91,.65,.32],[-4.48,-2.53,.62,.42],[-4.16,-2.48,.51,.29],[-3.67,-2.74,.38,.025]]
+  ]
+  // Blend each fold into the continuous cartilage surface.
+  branches.push([[-2.95,-2.63,.61,.24],[-3.21,-2.12,.61,.43],[-3.53,-1.61,.6,.29],[-3.64,-1.42,.6,.05]])
+  const contours=[helix,ridge,...branches].map(line=>{
+    const path=new T.CatmullRomCurve3(line.map(([x,y,z,r])=>V(x,y,r)))
+    const out=[]
+    for(let i=0;i<line.length*5;i++)out.push(path.getPoint(i/(line.length*5-1)))
+    return out
+  })
+  function raised(x,y){
+    let h=0
+    for(const line of contours){
+      let top=0
+      for(let i=1;i<line.length;i++){
+        const p=line[i-1],q=line[i]
+        const dx=x-p.x,dy=y-p.y
+        if(dx*dx+dy*dy>3.5)continue
+        const a=q.x-p.x,b=q.y-p.y,k=clamp((dx*a+dy*b)/(a*a+b*b))
+        const s=(dx-k*a)**2+(dy-k*b)**2
+        const r=mix(p.z,q.z,k),w=.168+.853*r
+        top=max(top,r*1.81*exp(-s/(w*w)))
+      }
+      h+=top
+    }
+    return h/(1+.18*h)
+  }
+  patch('pinna',0xf49d7c,94,167,(u,v)=>{
+    const q=rim.getPoint(v),t=sin(PI*u), x=mix(-5.3,q.x,t),y=mix(-.33,q.y,t)
+    const elevation=u<.5?raised(x,y):0
+    const depth=relief(x,y,t)+elevation,edge=mix(-.65,depth,.42)
+    const z=mix(edge,u<.5?depth:-1.02-.26*concha(x,y),clamp(4.3*abs(cos(PI*u))))
+    const shade=1-.39*concha(x,y)-.135*gauss((t-.64)/.18)+.217*elevation
+    return [V(x,y,z),shade,shade*shade,shade*shade]
+  },{closed:true,shine:21})
+  // The open S-shaped tube narrows after the entrance, then meets a tilted,
+  // shallow conical drum. Its two edges terminate on the membrane rim.
+  function canal(t,a,k){
+    const y=cos(a),z=-sin(a)
+    const f=pow(t,5), r=.859+.265*exp(-t*9)-.14*gauss((t-.31)/.13)+.054*cos(t*PI*3)
+    return V(
+      mix(-3.41,2.42,t)-.54*f*y-.81*gauss(t/.13)*(1-y*y),
+      -.58+.33*sin(1.94*PI*t)*sin(PI*t)+mix(r,.93,f)*y+k*y,
+      -.11+.28*sin(2*t*PI)+mix(r,.875,f)*z+k*z-.72*gauss(t/.096)
+    )
+  }
+  for(const k of [0,.273])patch('canal',k?0xf7b08b:0xc76656,44,26,(t,v)=>{
+    const a=v*PI
+    const shade=.79+.21*pow(cos(a),2)+.07*sin(t*PI*6)
+    return [canal(t,a,k),shade]
+  })
+  for(const a of [0,PI])patch('canal',0xfbc19a,44,6,(t,v)=>{
+    const p=canal(t,a,v*.273)
+    p.z+=.074*sin(v*PI)
+    return [p,.88+.16*sin(v*PI)]
+  })
+  for(const t of [0,1])patch('canal',0xf6aa80,5,24,(u,v)=>[canal(t,v*PI,.273*u)])
+  const center=V(2.716,-.58,-.11)
+  function membrane(u,v){
+    const a=v*tau
+    return V(2.42-.54*u*cos(a)+.296*(1-u),-.58+.93*u*cos(a),-.11+.875*u*sin(a))
+  }
+  const drum=patch('drum',0xaacbdf,14,44,(t,v)=>{
+    const q=membrane(t,v)
+    return [q,.91+.073*cos(42*tau*v)+.13*sin(t*PI)]
+  },{closed:true,shine:54,alpha:.84,order:2,gloss:0x66839b})
+  const drumBase=drum.geometry.attributes.position
+  const drumOffsets=new T.Float32BufferAttribute(drumBase.array.slice(),3)
+  for(let i=0;i<drumBase.count;i++){
+    drumOffsets.setX(i,drumOffsets.getX(i)+.049*(1-(i/44|0)/14))
+  }
+  drum.geometry.morphAttributes.position=[drumOffsets]
+  drum.updateMorphTargets()
+  const ring=Array.from({length:40},(_,j)=>[...membrane(1,j/39).toArray(),.07])
+  strands('drum',0x6c96b0,[ring],42,9)
+  // Three linked ossicles. The handle of the malleus meets the centre of
+  // the drum, the incus connects to the stirrup-shaped stapes and its oval base.
+  const hammer=new T.Group(),anvil=new T.Group(),stirrup=new T.Group()
+  group.add(hammer,anvil,stirrup)
+  function bone(part,col,line,n=16){
+    const b=strands('ossicles',col,[line],n,11)
+    part.add(b)
+    return b
+  }
+  function joint(part,col,x,y,z,a,b,c){
+    const q=ball('ossicles',col,x,y,z,a,b,c,{shine:25})
+    part.add(q)
+    return q
+  }
+  const ivory=0xffebbd,pale=0xeac78e,cream=0xffe0ac
+  bone(hammer,ivory,[
+    [2.63,1.039,.012,.172],[2.444,.702,-.052,.209],[2.142,.316,-.09,.146],
+    [2.146,.155,-.101,.159],[2.416,-.24,-.11,.106],[2.73,-.58,-.11,.077]
+  ],24)
+  joint(hammer,ivory,2.602,.994,.012,.327,.356,.316).rotation.z=-.32
+  joint(hammer,ivory,2.728,-.579,-.11,.094,.086,.09)
+  bone(hammer,ivory,[[2.14,.2,-.083,.134],[1.997,.267,-.1,.044]],5)
+  joint(anvil,pale,3.121,.893,.028,.343,.306,.26).rotation.z=.44
+  bone(anvil,pale,[
+    [3.201,.99,.07,.156],[3.322,.75,.112,.18],[3.306,.41,.146,.112],
+    [3.266,-.029,.17,.085],[3.28,-.217,.183,.074],[3.411,-.247,.18,.063]
+  ],20)
+  bone(anvil,pale,[[3.176,1.014,-.062,.186],[3.47,1.133,-.337,.14],[3.739,1.086,-.62,.054]],12)
+  joint(anvil,pale,3.416,-.237,.182,.081,.091,.103)
+  joint(stirrup,cream,3.517,-.245,.179,.12,.122,.13)
+  for(const s of [-1,1])bone(stirrup,cream,[
+    [3.514,-.24,.183,.072],[3.679,-.237+.107*s,.185+.055*s,.045],
+    [3.925,-.24+.187*s,.191+.104*s,.04],[4.131,-.248+.24*s,.2+.137*s,.054]
+  ])
+  joint(stirrup,cream,4.13,-.251,.197,.056,.337,.155).rotation.x=.49
+  // A narrowing, rising spiral with two and a half turns, in a slightly
+  // oblique plane. The nerve leaves the centre from its far side.
+  const spiral=[]
+  for(let i=0;i<=148;i++){
+    const t=i/148,a=PI-.325-t*5*PI
+    const r=.911*pow(1-t,.83)
+    const x=5.173+cos(a)*r-.19*t
+    const y=-.501+sin(a)*r*.872
+    const z=.163+.794*t-.104*cos(a)*r
+    const rad=mix(.236,.134,t)*mix(.62,1,clamp((1-t)/.034))
+    spiral.push([x,y,z,rad,.93+.081*sin(a*.89)])
+  }
+  strands('cochlea',0x31b3b4,[spiral],172,18,{shine:45,gloss:0x3e6b6b})
+  const first=spiral[0]
+  ball('cochlea',0x43bcbb,first[0],first[1],first[2],.194,.249,.245)
+  ball('cochlea',0x479f9d,5.104,-.506,.184,.751,.613,.351)
+  ball('cochlea',0x38afaf,4.982,-.499,.957,.086,.083,.085)
+  const cord=[[5.104,-.488,.192,.297],[5.348,-.322,-.219,.343],[6.023,-.236,-.431,.295],
+    [6.982,-.112,-.43,.288],[8.18,.022,-.5,.303],[9.04,.214,-.63,.31]]
+  strands('auditory',0xf5c455,[cord],38,18)
+  const fibres=[]
+  for(let i=0;i<12;i++){
+    const a=i*tau/12
+    fibres.push(cord.map(([x,y,z,r],j)=>[x,y+cos(a)*r*.969,z+sin(a)*r*.969,.034,.85+.21*(i%3)]))
+  }
+  strands('auditory',0xffdc8c,fibres,32,6)
+  ball('auditory',0xfce3a9,9.04,.214,-.63,.084,.316,.314)
+  // Small, slowed movements. The membrane flexes while the first two bones
+  // pivot and the stapes transmits the movement towards the inner ear.
+  function update(t,id,progress){
+    const active=id==='drum'||id==='ossicles'||id==='cochlea'
+    const amount=(active?1:.46)*sin(t*11)
+    drum.morphTargetInfluences[0]=amount
+    const theta=.032*amount,c=cos(theta),s=sin(theta)
+    for(const q of [hammer,anvil]){
+      const x=q===hammer?2.616:3.13, y=q===hammer?.941:.883
+      q.rotation.z=theta
+      q.position.set(x-x*c+y*s,y-y*c-x*s,0)
+    }
+    stirrup.position.x=.0357*amount
+  }
+  update(0,'',null)
+  return {group,anchors,update}
+}
+
+;
+// Ray diagrams use the actual XY plane at z = 0. Object and image rays share
+// the same point of origin. No advance of the light into the back of a mirror.
+function rayBench(T){
+  const group=new T.Group(),anchors={},D=Math.PI/180
+  const solid=c=>new T.MeshPhongMaterial({color:c,shininess:38,specular:0x365465})
+  const ink=(c,opacity=1)=>new T.MeshBasicMaterial({color:c,transparent:opacity<1,opacity,depthWrite:opacity===1,side:T.DoubleSide})
+  const rod=new T.CylinderGeometry(1,1,1,12),point=new T.ConeGeometry(1,1,13),sphere=new T.SphereGeometry(1,24,16)
+  function part(id,g,m,x=0,y=0,z=0,host=group){
+    const o=new T.Mesh(g,m);o.userData.part=id;o.position.set(x,y,z)
+    host.add(o)
+    if(m.transparent&&['block','prism'].includes(id))o.userData.passThrough=true
+    return o
+  }
+  function anchor(id,x,y,z=0){
+    if(!anchors[id])anchors[id]=[x,y,z]
+    else anchors[id].splice(0,3,x,y,z)
+  }
+  function link(o,x,y,X,Y,r,z=0){
+    o.position.set((x+X)/2,(y+Y)/2,z)
+    o.rotation.z=Math.atan2(Y-y,X-x)-Math.PI/2
+    o.scale.set(r,Math.hypot(X-x,Y-y),r)
+  }
+  function beam(id,c,r=.075,at=.58,size=.65,z=0){
+    const m=ink(c),shaft=part(id,rod,m),tip=size?part(id,point,m):null
+    return (x,y,X,Y)=>{
+      link(shaft,x,y,X,Y,r,z)
+      if(tip){
+        const delta=.5*size/Math.hypot(X-x,Y-y)
+        link(tip,x+(X-x)*(at-delta),y+(Y-y)*(at-delta),x+(X-x)*(at+delta),y+(Y-y)*(at+delta),size*.36,z)
+      }
+    }
+  }
+  function dashes(id,c,n,r=.036){
+    const mat=ink(c),segs=Array.from({length:n},()=>part(id,rod,mat))
+    return (x,y,X,Y)=>segs.forEach((o,k)=>{
+      const a=k/n,b=(k+.62)/n
+      link(o,x+(X-x)*a,y+(Y-y)*a,x+(X-x)*b,y+(Y-y)*b,r,-.012)
+    })
+  }
+  function angleMark(id,c,radius,start,sign){
+    const edge=part(id,new T.RingGeometry(radius-.046,radius+.046,360),ink(c))
+    const fill=part(id,new T.CircleGeometry(radius,360),ink(c,.14))
+    return (x,y,rad)=>{
+      for(const o of [fill,edge]){
+        o.rotation.z=start+(sign<0?-rad:0)
+        o.position.set(x,y,-.023)
+        o.geometry.setDrawRange(0,Math.round(rad/D)*(o===edge?6:3))
+      }
+    }
+  }
+  function glass(id,pts,depth){
+    const shape=new T.Shape(pts.map(([x,y])=>new T.Vector2(x,y)))
+    const geo=new T.ExtrudeGeometry(shape,{depth,bevelEnabled:false})
+    geo.translate(0,0,-depth/2)
+    const face=part(id,geo,ink(0x53bfdf,.19));face.renderOrder=-3
+    const e=ink(0x3285ae),f=ink(0x9bcadf)
+    pts.forEach(([x,y],i)=>{
+      const [X,Y]=pts[(i+1)%pts.length]
+      for(const side of [-1,1])link(part(id,rod,side>0?e:f),x,y,X,Y,.048,side*depth/2)
+      const corner=part(id,rod,f,x,y)
+      corner.rotation.x=Math.PI/2;corner.scale.set(.047,depth,.047)
+    })
+  }
+  function controlled(fn){
+    let prev
+    function update(t,id,progress,breath,settings){
+      const a=Math.max(15,Math.min(60,Number(settings?.angle)||40))
+      if(a===prev)return
+      prev=a;fn(a*D)
+    }
+    update()
+    return {group,anchors,update}
+  }
+  return {group,anchors,D,part,solid,ink,sphere,rod,link,beam,dashes,angleMark,glass,anchor,controlled}
+}
+
+function mirrorModel(T){
+  const {group,part,solid,ink,sphere,link,rod,beam,dashes,angleMark,anchor,controlled}=rayBench(T)
+  const red=0xde374c,blue=0x195ec2,metal=solid(0x39657e)
+  // The reflective face lies on y = 0, the housing lies entirely behind it.
+  part('mirror',new T.BoxGeometry(17.4,.32,2.5),metal,0,-.245,0)
+  part('mirror',new T.BoxGeometry(17.6,.085,2.6),solid(0xa2def1),0,-.0425,0)
+  for(let x=-8.5;x<8.65;x+=.54)link(part('mirror',rod,ink(0x88acbe)),x,-.38,x+.22,-.116,.023,1.255)
+  dashes('normal',0x244560,14,.045)(0,0,0,6.46)
+  anchor('mirror',6.72,-.23,1.25);anchor('normal',0,5.84)
+  const incidence=angleMark('incident',red,1.67,Math.PI/2,1)
+  const reflection=angleMark('reflected',blue,1.67,Math.PI/2,-1)
+  const incoming=beam('incident',red),outgoing=beam('reflected',blue)
+  const secondIn=beam('incident',0xe67980,.045,.57,.45),secondOut=beam('reflected',0x689ade,.045,.58,.45)
+  const back=dashes('image',0x526aaa,13,.046),back2=dashes('image',0x657faf,13,.041)
+  function light(id){
+    const image=id==='image',lamp=new T.Group()
+    group.add(lamp)
+    const tint=c=>image?ink(c,.43):solid(c)
+    const base=tint(0x2a465e),silver=tint(0x98b7c4)
+    const bulb=part(id,sphere,image?ink(0xffad21,.52):ink(0xffb22e),0,0,0,lamp)
+    bulb.scale.set(.59,.6,.59)
+    part(id,new T.CylinderGeometry(.48,.3,.46,20),tint(0xffb423),0,-.52,0,lamp)
+    for(let i=0;i<4;i++)part(id,new T.CylinderGeometry(.3,.31,.11,16),i%2?silver:base,0,-.79-i*.105,0,lamp)
+    if(!image){
+      const glint=part(id,sphere,ink(0xffefac),-.21,.28,.46,lamp)
+      glint.scale.set(.10,.155,.042);glint.rotation.z=-.54
+    }
+    if(image)lamp.rotation.z=Math.PI
+    return lamp
+  }
+  const object=light('object'),image=light('image')
+  return controlled(a=>{
+    const x=-5.49*Math.sin(a),y=5.49*Math.cos(a),q=x-2.05
+    object.position.set(x,y,0);image.position.set(x,-y,0)
+    incoming(x,y,0,0);outgoing(0,0,-1.15*x,1.15*y);back(0,0,x,-y)
+    secondIn(x,y,q,0);secondOut(q,0,q-2.05,y);back2(q,0,x,-y)
+    incidence(0,0,a);reflection(0,0,a)
+    anchor('incident',x*.74,y*.74);anchor('reflected',-x*.92,y*.92)
+    anchor('object',x,y,.59);anchor('image',x,-y,.59)
+  })
+}
+
+function blockModel(T){
+  const {beam,dashes,angleMark,glass,anchor,controlled}=rayBench(T)
+  const red=0xd8394b,inside=0x7639b5,blue=0x155fc8
+  glass('block',[[-7.1,-2],[7.1,-2],[7.1,2],[-7.1,2]],1.48)
+  anchor('block',-6.13,.73,.74)
+  const incoming=beam('incident',red),middle=beam('refracted',inside),outgoing=beam('emerging',blue)
+  const first=dashes('normal',0x244560,15,.039),second=dashes('normal',0x244560,15,.039)
+  const up=Math.PI/2
+  const i=angleMark('incident',red,1.7,up,1),r=angleMark('refracted',inside,1.47,-up,1)
+  const i2=angleMark('refracted',inside,1.47,up,1),r2=angleMark('emerging',blue,1.7,-up,1)
+  return controlled(a=>{
+    const b=Math.asin(Math.sin(a)/1.5),x=2*Math.tan(b)
+    const height=Math.min(4.45,(9.17-x)/Math.tan(a)),X=x+height*Math.tan(a),Y=2+height
+    incoming(-X,Y,-x,2);middle(-x,2,x,-2);outgoing(x,-2,X,-Y)
+    first(-x,6.72,-x,-.68);second(x,-6.72,x,.68)
+    i(-x,2,a);r(-x,2,b);i2(x,-2,b);r2(x,-2,a)
+    anchor('incident',-.71*X-.29*x,.71*Y+.58);anchor('emerging',.78*X+.22*x,-.78*Y-.44)
+    anchor('normal',-x,5.35);anchor('refracted',-x*.36,.72)
+  })
+}
+
+function prismModel(T){
+  const {part,solid,group,anchors,D,beam,glass,anchor}=rayBench(T)
+  // Equilateral cross section. Dispersion is widened for legibility on small
+  // screens. Each of the seven representative rays refracts at both faces.
+  const cx=-2,top=5.35,base=-4.3,w=(top-base)/Math.sqrt(3),y=2.15,x=cx-(top-y)/Math.sqrt(3)
+  glass('prism',[[cx-w,base],[cx+w,base],[cx,top]],2.45)
+  anchor('prism',cx-1.88,-2.25,1.225)
+  const i=44*D,phi=i-30*D,u=Math.cos(phi),v=Math.sin(phi),X=x-4.38*u,Y=y-4.38*v
+  beam('white',0x37536f,.166,.55,.93,0)(X,Y,x,y)
+  beam('white',0xffffff,.114,.55,.65,.096)(X,Y,x,y)
+  for(const [s,r,l,c] of [[.68,.57,1.12,0x304c68],[.2,.68,.34,0x466a86],[.03,.6,.12,0xbfeafe]]){
+    const o=part('white',new T.CylinderGeometry(r,r,l,18),solid(c),X-s*u,Y-s*v)
+    o.rotation.z=phi-Math.PI/2
+  }
+  anchor('white',x-3.24*u,y-3.24*v,.18)
+  const colors=[0xf22c42,0xff851b,0xf3c509,0x07a76d,0x1c84ef,0x453ccd,0x932bd8]
+  ;[1.46,1.514,1.56,1.6,1.634,1.662,1.684].forEach((n,k)=>{
+    const b=Math.asin(Math.sin(i)/n)-30*D
+    const out=30*D-Math.asin(n*Math.sin(30*D-b))
+    const len=2*(cx-x)/(Math.cos(b)+Math.sin(b)/Math.sqrt(3))
+    const ex=x+len*Math.cos(b),ey=y+len*Math.sin(b)
+    const fx=ex+10*Math.cos(out),fy=ey+10*Math.sin(out)
+    beam('spectrum',colors[k],.035,.5,0)(x,y,ex,ey)
+    beam('spectrum',colors[k],.078,.79,.58)(ex,ey,fx,fy)
+    if(k===3)anchor('spectrum',.93*fx+.07*ex,.93*fy+.07*ey)
+  })
+  return {group,anchors,update(){}}
+}
+
+;
+function soundKit(T){
+  const group=new T.Group(),anchors={}
+  const mat=(color,shininess=34)=>new T.MeshPhongMaterial({color,shininess,specular:0x454858})
+  const ink=c=>new T.MeshBasicMaterial({color:c})
+  const navy=mat(0x21364e),steel=mat(0x7999ac),brass=mat(0xffbc44),dark=mat(0x111d32)
+  function part(id,geo,material,x=0,y=0,z=0,host=group){
+    const o=new T.Mesh(geo,material)
+    o.userData.part=id;o.position.set(x,y,z);host.add(o);return o
+  }
+  function lathe(id,rows,m,x,y,z,host){
+    const g=new T.LatheGeometry(rows.map(p=>new T.Vector2(...p)),56)
+    return part(id,g,m,x,y,z,host)
+  }
+  function tube(id,path,r,m,host){
+    const c=new T.CatmullRomCurve3(path.map(p=>new T.Vector3(...p)))
+    return part(id,new T.TubeGeometry(c,32,r,10),m,0,0,0,host)
+  }
+  function cyl(id,r,l,m,x,y,z,host){
+    return part(id,new T.CylinderGeometry(r,r,l,40),m,x,y,z,host)
+  }
+  function sphere(id,r,m,x,y,z,host){
+    return part(id,new T.SphereGeometry(r,22,14),m,x,y,z,host)
+  }
+  function cloud(id,n,r,c){
+    const o=new T.InstancedMesh(new T.SphereGeometry(r,8,5),ink(c),n)
+    o.instanceMatrix.setUsage(T.DynamicDrawUsage)
+    o.userData.part=id;o.frustumCulled=false;group.add(o)
+    o.boundingSphere=new T.Sphere(new T.Vector3(),12)
+    return o
+  }
+  return {group,anchors,mat,ink,navy,steel,brass,dark,part,lathe,tube,cyl,sphere,cloud}
+}
+
+function speakerModel(T){
+  const {group,anchors,mat,ink,navy,steel,brass,dark,part,lathe,cyl,sphere,cloud}=soundKit(T)
+  const body=new T.Group(),cone=new T.Group()
+  group.add(body);body.add(cone)
+  body.position.x=-6.45;body.rotation.z=-Math.PI/2
+  // Open basket and moving diaphragm. Local +Y of the assembly is world +X.
+  cyl('speaker',1.65,.96,navy,0,-2.25,0,body)
+  cyl('speaker',1.58,.17,steel,0,-2.79,0,body)
+  cyl('speaker',1.85,.16,steel,0,-1.79,0,body)
+  for(let j=0;j<8;j++){
+    const a=j*Math.PI/4
+    const rib=part('speaker',new T.BoxGeometry(.17,2.14,.32),navy,2.29*Math.cos(a),-1.12,2.29*Math.sin(a),body)
+    rib.rotation.order='YXZ';rib.rotation.y=-a;rib.rotation.z=-.718
+  }
+  const frame=lathe('speaker',[[2.91,-.18],[3.21,-.3],[3.41,-.28],[3.51,-.16],[3.51,.03],[3.43,.16],[3.11,.16],[2.91,-.18]],navy,0,-.12,0,body)
+  frame.material.side=T.DoubleSide
+  const teal=mat(0x128d95,20);teal.side=T.DoubleSide
+  lathe('speaker',[[.05,-1.25],[.83,-1.25],[1.24,-1.01],[1.87,-.59],[2.49,-.2],[2.91,0],[3.04,0]],teal,0,0,0,cone)
+  const cap=sphere('speaker',1.02,brass,0,-1.09,0,cone)
+  cap.scale.y=.72
+  const rim=part('speaker',new T.TorusGeometry(2.94,.13,12,60),brass,0,0,0,cone);rim.rotation.x=Math.PI/2
+  const flex=mat(0x46536b);flex.side=T.DoubleSide
+  const surround=lathe('speaker',[[2.91,0],[3.03,.14],[3.15,.15],[3.25,.07],[3.29,-.03]],flex,0,0,0,body)
+  const pos=surround.geometry.attributes.position,orig=pos.array.slice()
+  const count=43,rows=11,capacity=count*rows
+  const dense=cloud('compression',capacity,.096,0xffffff),thin=cloud('rarefaction',capacity,.096,0xffffff)
+  const pale=new T.Color(0x62b8ca),deep=new T.Color(0x064574),colour=new T.Color(),matrix=new T.Matrix4()
+  const travel=10,source=body.position.x,rest=source+8.06,markerY=-.6
+  const marker=sphere('particle',.221,ink(0xf67816),rest,markerY,1.07)
+  const track=ink(0x9c401c),guide=cyl('particle',.036,1.36,track,rest,markerY,1.02)
+  guide.rotation.z=Math.PI/2
+  for(const s of [-1,1])cyl('particle',.034,.31,track,rest+s*.68,markerY,1.02)
+  const halo=part('particle',new T.TorusGeometry(.254,.032,8,32),ink(0xfff8dc),rest,markerY,1.1)
+  anchors.speaker=[source,1.5,2.53];anchors.compression=[0,2.99,.32];anchors.rarefaction=[0,-2.99,.32]
+  anchors.particle=[rest,markerY,1.27]
+  const tau=2*Math.PI
+  function update(t,id,progress,breath,settings={}){
+    const f=Math.min(4,Math.max(1,Number(settings.frequency)||2))
+    const A=.32*Math.min(1,Math.max(.2,Number(settings.amplitude)||.8))
+    const cycles=settings.cycles??t*f
+    const phase=x=>tau*(cycles-f*(x-source)/travel)
+    const move=x=>x+A*Math.sin(phase(x))
+    const dx=move(source)-source
+    cone.position.y=dx
+    for(let i=0;i<pos.count;i++)pos.setY(i,orig[i*3+1]+dx*(1-(i%5)/4))
+    pos.needsUpdate=true
+    marker.position.x=halo.position.x=anchors.particle[0]=move(rest)
+    dense.count=thin.count=0
+    for(let j=0;j<rows;j++){
+      const y=(j-5)*.6
+      for(let i=0;i<count;i++){
+        const x=source+.71+.354*i+(j%2)*.125
+        if(j===4&&Math.abs(x-rest)<.91)continue
+        const compression=Math.cos(phase(x)),o=compression>=0?dense:thin
+        const z=((i*7+j*11)%15-7)*.064
+        matrix.makeTranslation(move(x),y,z)
+        o.setMatrixAt(o.count,matrix)
+        colour.copy(pale).lerp(deep,.5+.5*compression)
+        o.setColorAt(o.count++,colour)
+      }
+    }
+    for(const o of [dense,thin]){o.instanceMatrix.needsUpdate=true;o.instanceColor.needsUpdate=true}
+    const wavelength=travel/f,crest=source+wavelength*cycles
+    // Pick the nearest compression and rarefaction to stable label positions.
+    const nearest=(x,target)=>x+wavelength*Math.round((target-x)/wavelength)
+    anchors.compression[0]=nearest(crest,.24)
+    anchors.rarefaction[0]=nearest(crest-wavelength/2,3.55)
+  }
+  update(0)
+  return {group,anchors,update}
+}
+
+function bellModel(T){
+  const {group,anchors,mat,ink,navy,steel,brass,dark,part,lathe,tube,cyl,sphere,cloud}=soundKit(T)
+  const glass=new T.MeshPhongMaterial({color:0x69c9e8,transparent:true,opacity:.135,depthWrite:false,side:T.DoubleSide,shininess:42,specular:0x93d5ec})
+  const dome=lathe('jar',[[4.24,-4.84],[4.33,-4.75],[4.32,-4.56],[4.12,-4.42],[4.1,1.14],[4.04,1.92],[3.81,2.76],[3.42,3.47],[2.87,4.05],[2.19,4.48],[1.37,4.8],[.6,4.91],[0,4.94]],glass)
+  dome.userData.passThrough=true;dome.renderOrder=2
+  const edge=new T.MeshPhongMaterial({color:0x67b9d9,transparent:true,opacity:.66,depthWrite:false,shininess:65})
+  cyl('jar',.7,.41,edge,0,5,0);sphere('jar',.66,edge,0,5.43,0)
+  for(const s of [-1,1])tube('jar',[[4.1*s,-4.6,0],[4.1*s,1.14,0],[4.04*s,1.92,0],[3.81*s,2.76,0],[3.42*s,3.47,0],[2.87*s,4.05,0],[2.19*s,4.48,0],[1.37*s,4.8,0],[.6*s,4.91,0]],.044,edge)
+  const glaze=new T.MeshBasicMaterial({transparent:true,opacity:.73,color:0xffffff,depthWrite:false})
+  for(const s of [-1,1]){
+    tube('jar',[[3.43*s,-3.21,2.24],[3.43*s,.8,2.24],[3.25*s,2.2,2.24],[2.92*s,2.96,2.23],[2.48*s,3.42,2.23]],.062,glaze)
+  }
+  cyl('jar',4.68,.58,navy,0,-5.26,0)
+  cyl('jar',4.61,.14,steel,0,-4.95,0)
+  cyl('jar',4.36,.12,dark,0,-4.81,0)
+  for(const x of [-3,3])for(const z of [-2.17,2.17])cyl('jar',.49,.47,dark,x,-5.74,z)
+  const hose=cyl('jar',.245,1.35,steel,5,-5.23,0);hose.rotation.z=Math.PI/2
+  for(const x of [4.82,5.1,5.38])cyl('jar',.305,.11,brass,x,-5.23,0).rotation.z=Math.PI/2
+  // A suspended electric gong and a striker moving into and away from its rim.
+  const gong=new T.Group();group.add(gong);gong.position.set(-.27,1.12,.26)
+  for(const s of [-1,1])tube('bell',[[s*.41,4.85,0],[s*.49,4.29,-.05],[s*.61,3.65,-.32],[s*.66,2.97,-.56]],.047,dark)
+  part('bell',new T.BoxGeometry(2.42,5.48,.54),navy,0,.28,-.62)
+  const scarlet=mat(0xe13435,48);scarlet.side=T.DoubleSide
+  const shell=lathe('bell',[[2.02,-.29],[2.1,-.21],[2.11,.02],[2.05,.29],[1.91,.53],[1.65,.73],[1.17,.87],[.45,.97],[0,.98]],scarlet,0,0,0,gong)
+  shell.rotation.x=Math.PI/2
+  part('bell',new T.TorusGeometry(2.06,.069,12,56),mat(0x902038),0,0,-.22,gong)
+  cyl('bell',.29,.18,brass,0,0,1.02,gong).rotation.x=Math.PI/2
+  part('bell',new T.BoxGeometry(.34,.056,.055),navy,0,0,1.105,gong).rotation.z=.46
+  part('bell',new T.BoxGeometry(2.52,1.02,1.15),steel,0,-1.98,-.08)
+  part('bell',new T.BoxGeometry(2.19,.75,.11),navy,0,-1.98,.52)
+  for(const s of [-1,1])sphere('bell',.12,brass,s*.85,-1.98,.58)
+  const striker=new T.Group();group.add(striker);striker.position.set(1.05,-1.9,.1)
+  tube('bell',[[0,0,0],[1.25,.06,0],[1.53,.38,0],[1.57,1.57,.02],[1.4,2.64,.05]],.089,steel,striker)
+  sphere('bell',.315,brass,1.4,2.64,.05,striker)
+  let seed=37291
+  const rnd=()=>{seed=seed*16807%2147483647;return seed/2147483647}
+  const points=[]
+  while(points.length<151){
+    const x=(rnd()-.5)*7.49,y=rnd()*8.75-4.34,z=(rnd()-.5)*7.49
+    if(x*x+z*z>13.8||x*x+z*z+Math.max(0,y-1)**2>13.4)continue
+    if(Math.abs(x)<2.48&&y>-2.78&&y<3.42&&Math.abs(z)<1.74)continue
+    points.push([x,y,z,rnd()*Math.PI*2])
+  }
+  points[0]=[-3,-2.65,1.65,0]
+  const particles=cloud('air',points.length,.082,0x208abc),matrix=new T.Matrix4()
+  anchors.bell=[-.83,1.63,1.09];anchors.jar=[4.1,1.33,.12];anchors.air=[-3,-2.65,1.65]
+  function update(t,id,progress,breath,settings={}){
+    const air=Math.min(1,Math.max(0,settings.air??1))
+    const s=2*Math.PI*t
+    striker.rotation.z=.015+.118*Math.sin(2*s)
+    gong.position.x=-.27+.041*Math.sin(s*6)
+    gong.rotation.y=.025*Math.sin(s*6)
+    particles.count=Math.round(points.length*air);particles.visible=particles.count>0
+    for(let i=0;i<particles.count;i++){
+      const [x,y,z,a]=points[i],u=x+.115*Math.sin(s*(1.4+.14*a)+a),v=y+.084*Math.cos(s*.61+a)
+      particles.setMatrixAt(i,matrix.makeTranslation(u,v,z+.08*Math.sin(s+a)))
+      if(i===0)anchors.air.splice(0,3,u,v,z+.08*Math.sin(s+a))
+    }
+    particles.instanceMatrix.needsUpdate=true
+  }
+  update(0)
+  return {group,anchors,update}
+}
+
+;
+// Two decolourised specimens are treated with the same iodine solution.
+function iodineModel(T){
+  const group=new T.Group(), tray=new T.Group()
+  tray.position.y=-2.08;tray.rotation.x=-.79;group.add(tray)
+  const V=(...a)=>new T.Vector3(...a), C=c=>new T.Color(c)
+  const {sin,cos,PI,max,min,pow,abs}=Math
+  const material=(color,extra={})=>new T.MeshPhongMaterial({color,specular:0x263747,shininess:40,...extra})
+  const add=(parent,part,g,m,x=0,y=0,z=0)=>{
+    const o=new T.Mesh(g,m);o.userData.part=part;o.position.set(x,y,z);parent.add(o);return o
+  }
+  const tile=new T.Shape()
+  tile.moveTo(-7.3,-4.23)
+  for(const [x1,y1,x2,y2,x3,y3] of [[7.3,-4.23,8.02,-4.23,8.02,-3.51],[8.02,3.51,8.02,4.23,7.3,4.23],[-7.3,4.23,-8.02,4.23,-8.02,3.51],[-8.02,-3.51,-8.02,-4.23,-7.3,-4.23]]){
+    tile.lineTo(x1,y1);tile.quadraticCurveTo(x2,y2,x3,y3)
+  }
+  const base=add(tray,null,new T.ExtrudeGeometry(tile,{depth:.23,bevelThickness:.12,bevelSize:.12,bevelSegments:4,curveSegments:7}),material(0xf9fcff),0,0,-.35)
+  base.userData.passThrough=true
+  const rubber=material(0x134661),trim=material(0x2a7782),metal=material(0xb1cbdb),
+    glass=material(0x98d5ef,{transparent:true,opacity:.35,depthWrite:false,shininess:56,specular:0xffffff}),
+    fluid=material(0xa34a08,{shininess:54,specular:0xe0a369})
+  const anchors={iodine:[4.42,1.197,3.38],starch:[-3.77,-2.04,.26],noStarch:[3.77,-2.04,.26]}
+  const parts=[]
+  for(const sign of [-1,1]){
+    const id=sign===-1?'starch':'noStarch',x=sign*3.77
+    const pipette=new T.Group()
+    tray.add(pipette);pipette.position.set(x,0,3.04)
+    pipette.rotation.order='XYZ';pipette.rotation.x=PI/2;pipette.rotation.z=-sign*.39
+    const lathe=(profile,m)=>{
+      const g=new T.LatheGeometry(profile.map(([r,y])=>new T.Vector2(r,y)),24)
+      return add(pipette,'iodine',g,m)
+    }
+    lathe([[.09,0],[.168,0],[.182,.12],[.329,.88],[.344,1.09],[.344,3.69],[.4,3.84]],glass)
+    lathe([[0,.012],[.105,.012],[.125,.15],[.26,.92],[.275,1.04],[.275,2.79],[.253,2.83],[0,2.79]],fluid)
+    lathe([[0,3.68],[.46,3.68],[.495,3.72],[.495,4.31],[.45,4.35],[0,4.35]],metal)
+    lathe([[.43,4.18],[.53,4.28],[.548,4.42],[.50,4.54],[.44,4.61],[.56,5.12],[.58,5.45],[.55,5.73],[.46,5.95],[.28,6.12],[0,6.18]],rubber)
+    lathe([[.48,3.82],[.518,3.86],[.518,4.11],[.48,4.15]],trim)
+    const berry=new T.SphereGeometry(1,14,12),coords=berry.attributes.position
+    for(let j=0;j<coords.count;j++){
+      const f=1-.4*coords.getZ(j);coords.setX(j,f*coords.getX(j));coords.setY(j,f*coords.getY(j))
+    }
+    berry.computeVertexNormals()
+    const drop=add(tray,'iodine',berry,fluid,x,0,2.8)
+    // A single continuous blade. The stain advances outwards from the impact.
+    const leaf=new T.Group();leaf.position.x=x;leaf.rotation.z=-sign*.38;tray.add(leaf)
+    const pale=C(0xeadea9), black=C(0x111849), brown=C(0xb96516)
+    const final=sign===-1?black:brown
+    const shape=(v,u,d=0)=>{
+      const w=2.26*pow(max(0,sin(v*PI)),.78)*(1.22-.58*v)
+      const q=w*u*(1+.027*sin(72*v+sign*u)*pow(abs(u),4))
+      return V(q+.13*sin(v*PI*2),-2.77+6.29*v,.095+.14*sin(PI*v)*(1-u*u)+.04*cos(23*v+u)*u*u+d)
+    }
+    const pos=[],rgb=[],index=[],rr=[],shade=[]
+    const nx=26,ny=42
+    for(let j=0;j<=ny;j++)for(let i=0;i<=nx;i++){
+      const v=j/ny,u=i/nx*2-1,p=shape(v,u)
+      pos.push(...p.toArray());rr.push(p.length()*.255+.018*cos(30*p.y+sign*p.x)+.012*sin(30*p.x))
+      rgb.push(0,0,0);shade.push(.91+.05*sin(v*55-u*11)+.05*cos(30*u)*sin(2*v)+.04*u)
+      const h=j*(nx+1)+i
+      if(j<ny&&i<nx)index.push(h,h+1,h+nx+1,h+nx+1,h+1,h+nx+2)
+    }
+    const blade=new T.BufferGeometry()
+    blade.setAttribute('position',new T.Float32BufferAttribute(pos,3))
+    blade.setAttribute('color',new T.Float32BufferAttribute(rgb,3))
+    blade.setIndex(index);blade.computeVertexNormals()
+    add(leaf,id,blade,material(0xffffff,{side:T.DoubleSide,vertexColors:true,specular:0x181718}))
+    const shadow=add(leaf,id,blade,material(0x5e7680,{transparent:true,opacity:.17,depthWrite:false}),.063,-.05,.01)
+    shadow.scale.z=.07
+    const vein=material(0xb69e6a,{specular:0x17100d}), paths=[]
+    const line=(points,r)=>{
+      const g=new T.TubeGeometry(new T.CatmullRomCurve3(points),12,r,5,false).toNonIndexed()
+      paths.push(...g.attributes.position.array);g.dispose()
+    }
+    line([V(.03,-3.89,.1),V(.04,-3.4,.1),...Array.from({length:18},(_,i)=>shape(i*.056,0,.025))],.052)
+    for(let k=0;k<6;k++)for(const edge of [-1,1]){
+      const start=.065+.119*k+(edge===1?.029:0)
+      line(Array.from({length:10},(_,i)=>{const v=i/9;return shape(start+.163*v+.053*v*v,edge*v*.939,.023)}),.024)
+    }
+    const veins=new T.BufferGeometry()
+    veins.setAttribute('position',new T.Float32BufferAttribute(paths,3));veins.computeVertexNormals();add(leaf,id,veins,vein)
+    const col=blade.attributes.color,colour=C(0),before=C(0xb49b5b),after=sign===-1?C(0x46548b):C(0xe19936)
+    const smooth=x=>{x=min(1,max(0,x));return x*x*(3-2*x)}
+    parts.push(t=>{
+      const f=min(1,t/.34)
+      drop.position.z=2.82-2.58*f*f
+      drop.scale.set(.21,.21,.32+.084*f)
+      drop.visible=t<.34
+      const radius=(t-.339)*1.78
+      for(let j=0;j<rr.length;j++){
+        const d=radius-rr[j]
+        colour.copy(pale).lerp(brown,smooth(d*12)).lerp(final,smooth((d-.062)*7)).multiplyScalar(shade[j])
+        col.setXYZ(j,colour.r,colour.g,colour.b)
+      }
+      col.needsUpdate=true
+      vein.color.copy(before).lerp(after,smooth((t-.42)*1.84))
+    })
+  }
+  let last
+  function update(t,id,progress,breath,settings={}){
+    const f=min(1,max(0,settings.test??0))
+    if(f===last)return
+    last=f;for(const apply of parts)apply(f)
+  }
+  update(0);return {group,anchors,update}
+}
+
+// A single wavefront and its reflection are shown in slow motion.
+// All longitudinal positions are measured from the open end of the horn.
+function echoModel(T){
+  const group=new T.Group(), object=new T.Group()
+  group.add(object);object.rotation.order='XYZ';object.rotation.x=.13;object.rotation.y=.315
+  const {sin,cos,PI,pow,min,max,sqrt,abs}=Math
+  const V=(...p)=>new T.Vector3(...p)
+  const mat=(color,opts={})=>new T.MeshPhongMaterial({color,shininess:28,specular:0x292933,...opts})
+  const mesh=(id,g,m,x=0,y=0,z=0)=>{
+    const o=new T.Mesh(g,m);o.position.set(x,y,z);o.userData.part=id;object.add(o);return o
+  }
+  const position=(...a)=>V(...a).applyEuler(object.rotation).toArray()
+  const source=-4.54, wall=6.32, d=wall-source
+  const anchors={source:position(-6.31,.71,1.1),wall:position(wall,1.9,2.34),echo:position(source,0,0)}
+  const navy=mat(0x174663),teal=mat(0x159b9a),white=mat(0xe8f7f9),yellow=mat(0xffb126)
+  // Loudspeaker on a short stand, opening facing the wall.
+  mesh('source',new T.CylinderGeometry(.222,.26,2.84,20),navy,-7.31,-2.42,0)
+  mesh('source',new T.CylinderGeometry(1.42,1.65,.25,32),navy,-7.31,-3.91,0)
+  mesh('source',new T.CylinderGeometry(1.15,1.32,.13,32),teal,-7.31,-3.73,0)
+  mesh('source',new T.CylinderGeometry(.37,.33,1.42,20),teal,-7.31,-1.55,0)
+  const shell=(points,m)=>{
+    const g=new T.LatheGeometry(points.map(([x,r])=>new T.Vector2(r,x)),36)
+    const o=mesh('source',g,m);o.rotation.z=-PI/2;return o
+  }
+  shell([[-8.72,0],[-8.72,.68],[-8.6,.85],[-8.4,.91],[-6.82,.91],[-6.72,.81],[-6.72,0]],navy)
+  shell([[-8.26,.89],[-8.19,.955],[-7.78,.955],[-7.72,.89]],teal)
+  shell([[-7.06,.89],[-6.99,1],[-6.74,1],[-6.62,.88]],yellow)
+  shell([[-6.76,.83],[-6.45,.92],[-5.84,1.19],[-5.35,1.55],[-4.84,2.09],[-4.71,2.17],[-4.68,1.96],[-5.3,1.37],[-5.8,1.02],[-6.45,.74],[-6.76,.66],[-6.76,.83]],white)
+  shell([[-4.98,1.93],[-4.93,2.15],[-4.8,2.22],[-4.63,2.18],[-4.55,2.07],[-4.56,1.91],[-4.75,1.87]],teal)
+  shell([[-6.75,.65],[-6,.34],[-5.84,.16],[-5.8,0]],navy)
+  // Staggered brick courses across one planar reflecting face.
+  const height=8.6,depth=7.8,thick=1.36
+  mesh('wall',new T.BoxGeometry(thick-.12,height-.1,depth-.12),mat(0xffddbd),wall+thick/2,.27,0)
+  const places=[]
+  for(let j=0;j<10;j++){
+    const n=j%2?5:4
+    let at=-depth/2
+    for(let i=0;i<n;i++){
+      const width=n===5&&(i===0||i===4)?depth/8:depth/4
+      places.push([wall+thick/2,.27-height/2+(j+.5)*height/10,at+width*.5,width-.058,j,i])
+      at+=width
+    }
+  }
+  const bricks=new T.InstancedMesh(new T.BoxGeometry(1,1,1),mat(0xffffff,{specular:0x0f0f14}),places.length)
+  bricks.userData.part='wall';object.add(bricks)
+  places.forEach(([x,y,z,w,j,i],k)=>{
+    bricks.setMatrixAt(k,new T.Matrix4().makeScale(thick,height/10-.06,w).setPosition(x,y,z))
+    bricks.setColorAt(k,new T.Color([0xd67756,0xe48b67,0xcd6651,0xe18860,0xdf795b][(j*j*3+i*2+j)%5]))
+  })
+  mesh('wall',new T.BoxGeometry(thick+.18,.22,depth+.18),mat(0xb35645),wall+thick/2,4.65,0)
+  // A small patch of the curved front is shown. Mirror the path through
+  // the wall so no part of the front ever appears beyond it.
+  const out=new T.Color(0x048a9c),back=new T.Color(0xb25bc5)
+  const surface=new T.BufferGeometry(),n=64,m=18,indices=[]
+  const coord=new T.BufferAttribute(new Float32Array(3*(m+1)*n),3)
+  for(let j=0;j<m;j++)for(let i=0;i<n;i++){
+    const a=j*n+i,b=j*n+(i+1)%n
+    indices.push(a,a+n,b,b,b+n,a+n)
+  }
+  surface.setAttribute('position',coord);surface.setIndex(indices)
+  const field=mesh('echo',surface,new T.MeshBasicMaterial({transparent:true,opacity:.29,side:T.DoubleSide,depthWrite:false}))
+  field.frustumCulled=false
+  const rings=[0,.5,1].map((_,i)=>{
+    const o=mesh('echo',new T.TorusGeometry(1,.039,7,52),new T.MeshBasicMaterial())
+    o.rotation.y=PI/2;return o
+  })
+  const bead=mesh('echo',new T.SphereGeometry(.22,16,10),mat(0x0b8ea5))
+  let last=-1
+  function update(t,id,progress,breath,settings={}){
+    const seconds=max(0,settings.echoTime??0)%5
+    if(seconds===last)return
+    last=seconds
+    const s=min(seconds,4),distance=d*s/2,radius=distance+2.3
+    const x=wall-abs(d-distance)
+    const width=1.68+1.35*(1-Math.exp(-distance*.29))
+    const mix=max(0,min(1,(seconds-2)*5))
+    const colour=out.clone().lerp(back,mix)
+    const fade=min(1,max(0,1-(seconds-4)*4))
+    for(let j=0;j<=m;j++){
+      const r=j/m*width,travel=sqrt(radius*radius-r*r)-2.3
+      const here=wall-.014-abs(d-max(0,travel))
+      for(let i=0;i<n;i++)coord.setXYZ(j*n+i,here,cos(i*2*PI/n)*r,sin(i*2*PI/n)*r)
+    }
+    coord.needsUpdate=true;surface.computeBoundingSphere()
+    field.material.color.copy(colour);field.material.opacity=.29*fade
+    field.visible=fade>0
+    rings.forEach((o,i)=>{
+      const r=width*[.27,.61,1][i],travel=sqrt(radius*radius-r*r)-2.3
+      o.position.x=wall-.04-abs(d-max(0,travel))
+      o.material.color.copy(colour);o.scale.set(r,r,2.43);o.visible=fade>0
+    })
+    bead.position.x=x-.1;bead.material.color.copy(colour);bead.scale.setScalar(fade)
+    bead.visible=fade>0
+    const rim=width*.82
+    const travel=max(0,sqrt(radius*radius-rim*rim)-2.3)
+    anchors.echo.splice(0,3,...position(wall-.02-abs(d-travel),0,rim))
+  }
+  update(0)
+  return {group,anchors,update}
+}
+
+;
+// Particle diagrams use constant-radius spheres. A common local builder keeps
+// all four scenes self-contained and gives each demonstration its own clock.
+function statesModel(T, toolsOnly=false){
+  const group=new T.Group(),anchors={},matrix=new T.Matrix4()
+  let seed=51683
+  const rnd=()=>((seed=Math.imul(1664525,seed)+1013904223>>>0)/4294967296)
+  const range=(a,b)=>a+(b-a)*rnd()
+  const cap=(x,a=0,b=1)=>Math.min(b,Math.max(a,x))
+  const silk=(color,extra={})=>new T.MeshPhongMaterial({color,shininess:35,specular:0x46464f,...extra})
+  function add(obj,key,x=0,y=0,z=0){
+    obj.userData.part=key;obj.position.set(x,y,z);group.add(obj);return obj
+  }
+  function batch(key,n,r,tint,x,props={}){
+    const obj=add(new T.InstancedMesh(new T.SphereGeometry(r,12,8),silk(tint,props),n),key,x)
+    obj.frustumCulled=false
+    obj.instanceMatrix.setUsage(T.DynamicDrawUsage)
+    return obj
+  }
+  function tank(key,cx,w,h,d,colour){
+    const reg=group.children.length,lo=-h/2,hi=h/2,half=w/2,depth=d/2
+    const slab=(a,b,c,y,mat)=>add(new T.Mesh(new T.BoxGeometry(a,b,c),mat),key,cx,y)
+    // Opaque plinth, transparent inner faces and polished edges.
+    slab(w+.28,.22,d+.28,lo-.16,silk(0x6a91a8))
+    slab(w+.19,.11,d+.19,lo-.045,silk(colour))
+    const walls=slab(w,h,d,0,silk(0x97d6eb,{transparent:true,opacity:.082,depthWrite:false,side:T.DoubleSide}))
+    walls.userData.passThrough=true;walls.material.forceSinglePass=true
+    const bars=add(new T.InstancedMesh(new T.BoxGeometry(1,1,1),silk(0x8fc0d1),12),key,cx)
+    let j=0
+    const bar=(a,b,c,x,y,z)=>bars.setMatrixAt(j++,matrix.makeScale(a,b,c).setPosition(x,y,z))
+    for(const s of [-1,1])for(const q of [-1,1]){
+      bar(.06,h,.06,s*half,0,q*depth)
+      bar(w+.05,.07,.07,0,s*hi,q*depth)
+      bar(.07,.07,d+.05,q*half,s*hi,0)
+    }
+    return group.children.slice(reg)
+  }
+  function randomMotion(p,speed){
+    const a=range(0,Math.PI*2),z=range(-1,1),k=Math.sqrt(1-z*z)*speed
+    p.u=k*Math.cos(a);p.v=k*Math.sin(a);p.w=z*speed
+  }
+  // Equal masses exchange the normal component of velocity at contact.
+  // Fixed solid particles oscillate about fixed sites. Liquid neighbours
+  // can exchange places, with a small random thermal motion under gravity.
+  function chamber(key,cx,W,H,D,n,r,cols,depth,tint=0x119c9b,base=0x65d4c9){
+    const objects=tank(key,cx,W,H,D,base)
+    const mesh=batch(key,n,r,tint,cx)
+    objects.push(mesh)
+    const R=r*2, dx=W/2-r,dy=H/2-r,dz=D/2-r,spacing=R*1.1
+    const sites=[],pts=[]
+    for(let i=0;i<n;i++){
+      const x=(i%cols-(cols-1)/2)*spacing, y=-dy+.038+Math.floor(i/(cols*depth))*spacing
+      const z=(Math.floor(i/cols)%depth-(depth-1)/2)*spacing
+      const site={x,y,z,phase:range(0,6.28)}
+      sites.push(site)
+      pts.push({x,y,z,u:0,v:0,w:0,site,k:0,rise:false})
+    }
+    let liquidCount=0,solidCount=n,gasCount=0
+    function gasFill(split=false){
+      solidCount=liquidCount=0;gasCount=n
+      for(let i=0;i<n;i++){
+        const p=pts[i]
+        p.site=null;p.k=2;p.rise=false;p.falling=false
+        for(let j=0;j<500;j++){
+          p.x=split?(i<n/2?-1:1)*range(r,dx):range(-dx,dx)
+          p.y=range(-dy,dy);p.z=range(-dz,dz)
+          let clear=true
+          for(let k=0;k<i;k++){
+            const b=pts[k]
+            if((b.x-p.x)**2+(b.y-p.y)**2+(b.z-p.z)**2<(R*1.12)**2){clear=false;break}
+          }
+          if(clear)break
+        }
+        randomMotion(p,range(2.9,4.2))
+      }
+    }
+    const level=()=>Math.min(dy-.4,-dy+liquidCount*R**3*.98/(W*D))
+    function convert(solid,gas,route){
+      let diff=Math.abs(solidCount-solid)+Math.abs(gasCount-gas)
+      if(!diff)return 0
+      // Release exposed sites first. Sublimation skips liquid altogether.
+      while(solidCount>solid){
+        const site=sites[--solidCount],p=pts.find(p=>p.site===site)
+        p.site=null;p.rise=false
+        if(route==='sublimation'){p.k=2;gasCount++}else{p.k=1;liquidCount++}
+        randomMotion(p,p.k===2?3.3:1.2)
+        if(p.k===2)p.v=Math.abs(p.v)
+      }
+      // Reverse by selecting the vapour particles closest to the material.
+      while(gasCount>gas&&route!=='sublimation'){
+        let p
+        for(const b of pts)if(b.k===2&&(!p||b.y<p.y))p=b
+        p.k=1;p.rise=false;p.v=-2;p.u*=.4;p.w*=.4;p.falling=p.y>level()+.6
+        liquidCount++;gasCount--
+      }
+      const growing=solidCount<solid
+      while(solidCount<solid){
+        const site=sites[solidCount++]
+        let p,best=Infinity
+        for(const q of pts)if(q.k===(route==='sublimation'?2:1)){
+          const d=(q.x-site.x)**2+(q.y-site.y)**2+(q.z-site.z)**2
+          if(d<best){p=q;best=d}
+        }
+        if(p.k===2)gasCount--;else liquidCount--
+        p.site=site;p.k=0;p.u=p.v=p.w=0;p.rise=false
+      }
+      if(growing){
+        // Keep mobile particles out of enclosed gaps when a large slider
+        // change populates many crystal sites at once.
+        for(const p of pts)if(p.k){
+          for(let j=0;j<solidCount;j++){
+            const q=sites[j]
+            if((p.x-q.x)**2+(p.z-q.z)**2<(R*.97)**2&&p.y<q.y+R*.93)
+              p.y=q.y+R
+          }
+        }
+      }
+      while(gasCount<gas){
+        let p
+        if(route==='evaporation'){
+          for(const q of pts)if(q.k===1&&(!p||q.y>p.y))p=q
+        }else{
+          // Boiling can start inside the liquid, away from its surface.
+          let j=Math.floor(rnd()*liquidCount)
+          for(const q of pts)if(q.k===1&&j--===0){p=q;break}
+        }
+        p.k=2;p.rise=route==='normal'&&p.y<level()-.04
+        randomMotion(p,3.1);p.v=Math.max(2.6,Math.abs(p.v))
+        gasCount++;liquidCount--
+      }
+      return diff
+    }
+    function reset(){
+      liquidCount=gasCount=0;solidCount=n
+      for(let i=0;i<n;i++)Object.assign(pts[i],sites[i],{u:0,v:0,w:0,site:sites[i],k:0,rise:false,falling:false})
+    }
+    function step(dt,time,warm=.45){
+      const surf=level(),amp=.022+.012*cap(warm*3.5)
+      const drag=Math.exp(-4.8*dt),kick=(1.08+warm*.76)*Math.sqrt(1-drag*drag)*1.732
+      const gasSpeed=3.1+warm*1.85
+      for(const p of pts){
+        if(!p.k){
+          const a=p.site,b=time*(12+8*warm)+a.phase
+          p.x=a.x+amp*Math.cos(b)
+          p.y=a.y+amp*Math.sin(1.41*b)
+          p.z=a.z+amp*Math.sin(b*1.8)
+          continue
+        }
+        if(p.k===1){
+          if(p.falling&&p.y>surf+.36){p.v=Math.min(-3,p.v-dt*12)}else p.falling=false
+          p.u=p.u*drag+kick*(rnd()*2-1)
+          if(!p.falling)p.v=p.v*drag+kick*(rnd()*2-1)-dt*15
+          p.w=p.w*drag+kick*(rnd()*2-1)
+        }else if(p.rise){
+          if(p.y>surf+.14||liquidCount<2){p.rise=false;randomMotion(p,gasSpeed);p.v=Math.abs(p.v)}
+          else {p.v=2.25;p.u*=.76;p.w*=.76}
+        }else{
+          const v2=p.u*p.u+p.v*p.v+p.w*p.w
+          if(v2<.05)randomMotion(p,gasSpeed)
+          else{
+            const k=1+clampSpeed(dt)*(gasSpeed/Math.sqrt(v2)-1)
+            p.u*=k;p.v*=k;p.w*=k
+          }
+        }
+        p.x+=dt*p.u;p.y+=dt*p.v;p.z+=dt*p.w
+      }
+      if(!liquidCount&&!gasCount)return
+      for(let pass=0;pass<(liquidCount?3:1);pass++){
+        for(let i=0;i<n;i++){
+          const a=pts[i]
+          for(let j=i+1;j<n;j++){
+            const b=pts[j]
+            if(!a.k&&!b.k)continue
+            const x=b.x-a.x
+            if(x>R*1.4||x< -R*1.4)continue
+            const y=b.y-a.y,z=b.z-a.z,dist=x*x+y*y+z*z
+            const limit=R*(a.rise||b.rise?1.28:1)
+            if(dist>=limit*limit||dist<1e-14)continue
+            const L=Math.sqrt(dist),sx=x/L,sy=y/L,sz=z/L,distFix=limit-L
+            const shareA=(!a.k||a.rise&&!b.rise)?0:(!b.k||b.rise&&!a.rise)?1:.5
+            const shareB=1-shareA
+            const v=(b.u-a.u)*sx+(b.v-a.v)*sy+(b.w-a.w)*sz
+            const impulse=Math.min(v,0)*(a.k===2&&b.k===2?2:1.3)
+            if(shareA){
+              a.x-=distFix*sx*shareA;a.y-=distFix*sy*shareA;a.z-=distFix*sz*shareA
+              a.u+=impulse*sx*shareA;a.v+=impulse*sy*shareA;a.w+=impulse*sz*shareA
+            }
+            if(shareB){
+              b.x+=distFix*sx*shareB;b.y+=distFix*sy*shareB;b.z+=distFix*sz*shareB
+              b.u-=impulse*sx*shareB;b.v-=impulse*sy*shareB;b.w-=impulse*sz*shareB
+            }
+          }
+        }
+        for(const p of pts)if(p.k){
+          const floor=p.k===2&&!p.rise&&liquidCount?surf:-dy
+          if(p.x< -dx||p.x>dx){p.x=cap(p.x,-dx,dx);p.u=(p.x>0?-1:1)*Math.abs(p.u)}
+          if(p.z< -dz||p.z>dz){p.z=cap(p.z,-dz,dz);p.w=(p.z>0?-1:1)*Math.abs(p.w)}
+          if(p.y<floor||p.y>dy){p.y=cap(p.y,floor,dy);p.v=(p.y>floor?-1:1)*Math.abs(p.v)*(p.k===1?.44:1)}
+        }
+      }
+    }
+    function clampSpeed(dt){return Math.min(1,1.75*dt)}
+    function draw(){
+      for(let i=0;i<n;i++){const p=pts[i];mesh.setMatrixAt(i,matrix.makeTranslation(p.x,p.y,p.z))}
+      mesh.instanceMatrix.needsUpdate=true
+      mesh.boundingSphere=null
+    }
+    function advance(dt,t,warm){
+      const steps=Math.ceil(dt*60)
+      for(let k=1;k<=steps;k++)step(dt/steps,t-dt+k*dt/steps,warm)
+      draw()
+    }
+    return {objects,mesh,pts,gasFill,convert,advance,reset}
+  }
+  if(toolsOnly)return {group,anchors,batch,tank,chamber,cap,matrix}
+  const chambers=['solid','liquid','gas'].map((key,i)=>chamber(key,(i-1)*6.47,5.66,8.9,3.14,60,.34,5,3,0x199d9f,[0x5896cd,0x50c6b7,0xf4ad64][i]))
+  chambers[1].convert(0,0,'normal')
+  chambers[2].gasFill()
+  chambers[1].advance(1.55,0,.43)
+  let last=0
+  function update(t){
+    const dt=cap(t-last,0,.12);last=t
+    for(let i=0;i<3;i++)chambers[i].advance(dt,t,[.04,.43,.91][i])
+  }
+  Object.assign(anchors,{solid:[-6.47,-2.91,.76],liquid:[0,-3.45,.8],gas:[6.47,.54,.9]})
+  update(0)
+  return {group,anchors,update}
+}
+
+function heatModel(T){
+  const {group,anchors,batch,chamber,cap,matrix}=statesModel(T,true)
+  const n=80, r=.387
+  const vessel=chamber('heating',0,8.1,10.4,3.56,n,r,5,4)
+  const bubbles=batch('boiling',n,r*1.53,0x9abff2,0,{transparent:true,opacity:.46,depthWrite:false,side:T.DoubleSide})
+  bubbles.material.forceSinglePass=true
+  bubbles.raycast=()=>{}
+  Object.assign(anchors,{heating:[0,-3.55,1.25],melting:[0,-3.55,1.25],freezing:[0,-3.55,1.25],
+    evaporation:[0,-3.5,1.25],boiling:[0,-4.02,1.25],condensing:[0,-3.77,1.25],sublimation:[0,-3.4,1.25]})
+  let last=0,prior='',prevHeat=0
+  function update(t,id,progress,breath,settings={}){
+    const route=settings.route||'normal',heat=cap(settings.heat??10,0,100)
+    const dt=cap(t-last,0,.13);last=t
+    const changed=route!==prior
+    if(changed){
+      vessel.reset()
+      if(route!=='sublimation'&&(route==='evaporation'||heat>=40)){
+        vessel.convert(0,0,route)
+        vessel.advance(1.6,t,.45)
+      }
+      prior=route
+    }
+    const gas=Math.round(n*cap(route==='normal'?(heat-60)/20:heat/100))
+    const solid=route==='sublimation'?n-gas:route==='evaporation'?0:Math.round(n*cap((40-heat)/20))
+    const moved=vessel.convert(solid,gas,route)
+    const part=Object.hasOwn(anchors,id)?id:'heating'
+    for(const mesh of vessel.objects)mesh.userData.part=part
+    // A fixed heat setting during melting or boiling changes phase fraction
+    // without making neighbouring particles grow or shrink.
+    const thermal=route==='normal' ? .08+.18*cap(heat/20)+.27*cap((heat-40)/20)+.47*cap((heat-80)/20) : route==='evaporation' ? .46 : .36
+    let settle=0
+    if(changed||Math.abs(heat-prevHeat)>26){
+      if(gas===n){vessel.gasFill();settle=.16}
+      else if(moved>12)settle=1.55
+    }
+    vessel.advance(dt+settle,t,thermal)
+    let k=0
+    for(const p of vessel.pts)if(p.rise){
+      bubbles.setMatrixAt(k++,matrix.makeTranslation(p.x,p.y,p.z))
+    }
+    bubbles.count=k;bubbles.instanceMatrix.needsUpdate=true
+    prevHeat=heat
+  }
+  update(0,'heating',null,0,{heat:0})
+  return {group,anchors,update}
+}
+
+function diffuseModel(T){
+  const {group,anchors,chamber}=statesModel(T,true)
+  const n=130
+  const vessel=chamber('diffusion',0,16.3,8.12,3.55,n,.236,13,5,0xffffff)
+  vessel.gasFill(true)
+  for(let i=0;i<n;i++)vessel.mesh.setColorAt(i,new T.Color(i<n/2?0x039e99:0xef664b))
+  const initial=vessel.pts.map(p=>({...p}))
+  anchors.diffusion=[0,.05,.33]
+  let last=0
+  function update(t,id,progress,breath,settings={}){
+    const s=Math.max(0,settings.diffusionTime??t)
+    if(s<last){
+      vessel.pts.forEach((p,i)=>Object.assign(p,initial[i]))
+      last=0
+    }
+    const delta=Math.min(20,s-last)
+    vessel.advance(delta,s,.48)
+    last=s
+  }
+  update(0)
+  return {group,anchors,update}
+}
+
+function typesModel(T){
+  const {group,anchors,batch,tank,matrix}=statesModel(T,true)
+  const span=6.47
+  const aqua=0x159f9c,orange=0xff9750,violet=0x7b64c8
+  const parts={atom:[],molecule:[],element:[],compound:[],mixture:[]}
+  function pair(key,x,y,z,a){
+    const dx=.475*Math.cos(a),dy=.475*Math.sin(a)
+    parts[key].push([x-dx,y-dy,z,orange],[x+dx,y+dy,z,violet])
+  }
+  const slots=[[-1.18,2.66,-.24,.55],[1.22,2.74,.24,-.8],[-1.15,-.06,.18,-1.1],[1.22,.16,-.14,.45],[-1.2,-2.7,-.24,-.38],[1.2,-2.58,.23,1.1]]
+  for(const [i,[x,y,z,a]] of slots.entries()){
+    parts[i===2?'atom':'element'].push([x-span,y,z,aqua])
+    pair(i===3?'molecule':'compound',x,y,z,a)
+    if([0,3,4].includes(i))pair('mixture',x+span,y,z,a)
+    else parts.mixture.push([x+span,y,z,aqua])
+  }
+  for(const [i,key] of ['element','compound','mixture'].entries())tank(key,(i-1)*span,5.67,8.65,2.21,[aqua,violet,orange][i])
+  for(const [key,rows] of Object.entries(parts)){
+    const obj=batch(key,rows.length,.48,0xffffff,0)
+    rows.forEach(([x,y,z,c],i)=>{
+      obj.setMatrixAt(i,matrix.makeTranslation(x,y,z));obj.setColorAt(i,new T.Color(c))
+    })
+  }
+  Object.assign(anchors,{atom:[-span-1.15,-.06,.64],molecule:[1.22,.16,-.12],element:[-span+1.22,2.74,.68],compound:[-1.18,2.66,-.23],mixture:[span+1.22,2.74,.69]})
+  return {group,anchors,update(){}}
+}
+
+;
 const $=q=>document.querySelector(q), canvas=$('#viewport'), stage=$('#scene')
 let which=0,mod=modules[0],selected='',mode='explore',step=0,labels=true,sound=true,paused=false
 let elapsed=0,duration=1,phase=0,now=0,showing='',breath=0
@@ -1601,7 +3561,7 @@ for (const [colour,intensity,x,y,z] of [[0xfff8ef,2.14,-4,6,6],[0xd6ecff,.66,4,0
 }
 function use(key){
   if(!sets[key]){
-    let pieces=key==='gut'?[gut(T),mouth(T)]:key==='chest'?[chest(T),upperAir(T)]:[key==='micro'?villi(T):alveolus(T)]
+    let pieces=extraModels[key]?[extraModels[key](T)]:key==='gut'?[gut(T),mouth(T)]:key==='chest'?[chest(T),upperAir(T)]:[key==='micro'?villi(T):alveolus(T)]
     const group=new T.Group(),anchors={}
     for(const p of pieces){group.add(p.group);Object.assign(anchors,p.anchors)}
     scene.add(group)
@@ -1611,12 +3571,13 @@ function use(key){
   showing=key
   if(key==='gut')sets.gut.group.children[0].visible=!teeth.includes(selected)
   skin.children[0].material.uniforms.bottom.value=which?-62:-87
-  skin.visible=!isMicro()&&!teeth.includes(selected)&&!['nose','mouth','saliva'].includes(selected)
+  skin.visible=which<2&&!isMicro()&&!teeth.includes(selected)&&!['nose','mouth','saliva'].includes(selected)
 }
 function isMicro(){return showing==='micro'||showing==='sac'}
 let W=1,H=1,dirty=true,drag=false,flight=null,pose,shown=[],updated=0,low=false
 const view=(y,size,x=0,z=0,yaw=0,pitch=0,width=size*.95)=>({x,y,z,yaw,pitch,size,width})
 function framing(){
+ if(which>=2)return newFrame()
  const id=selected
  const front=which?view(-29.5,59,0,0,0,0,41):view(-43.6,91,0,0,0,0,46)
  if(!id)return front
@@ -1650,18 +3611,19 @@ function fit(){
  if(!selected&&W>760&&H>620){padTop=18;padBottom=22}
  const usable=Math.max(170,H-padTop-padBottom)
  const hasCrowding=selected==='mouth'||selected==='saliva'||(mode==='tour'&&which&&step>=2&&step<=4)
- const usableW=selected?W-(W>620?(hasCrowding?230:155):hasCrowding?54:20):W-8
+ const usableW=which>=2?W-(W>680?Math.min(W*.28,270):W<490?50:125):selected?W-(W>620?(hasCrowding?230:155):hasCrowding?54:20):W-8
  const unit=Math.max(d.size/usable,d.width/usableW)
  return {...d,size:H*unit,y:d.y+(padTop-padBottom)*unit*.5}
 }
 function aim(animate=true){
- const key=villus.includes(selected)?'micro':sac.includes(selected)?'sac':which?'chest':'gut'
+ const key=which>=2?labKey:villus.includes(selected)?'micro':sac.includes(selected)?'sac':which?'chest':'gut'
  const changed=showing!==key
  use(key)
  const d=fit()
  if(animate&&pose&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
    const start=changed?{...d,size:d.size*1.5,yaw:d.yaw-.29}:{...pose}
    start.yaw=d.yaw+Math.atan2(Math.sin(start.yaw-d.yaw),Math.cos(start.yaw-d.yaw))
+   if(changed)pose={...start}
    flight={start,d,t:0}
  }else{pose=d;flight=null}
  makeLabels();dirty=true
@@ -1685,6 +3647,7 @@ const dots={oxygen:'#00a995',co2:'#ee9212',lacteal:'#399853'}
 const leftSide=['mouth','liver','gall','small','rectum','trachea','right','ribs','diaphragm','bronchi','capillaries','co2','capillary','incisors','premolars']
 function labelSet(){
  if(!labels||!renderer)return []
+ if(which>=2)return newLabels()
  if(isMicro())return showing==='micro'?villus:sac
  if(teeth.includes(selected))return teeth
  if(!selected&&which&&W>=680&&H>=585)return [...mainLabels[1],'pleura','alveoli']
@@ -1711,10 +3674,10 @@ function makeLabels(){
    el.innerHTML=(dots[id]?'<i class="dot" style="--colour:'+colour+'"></i>':'')+mod.parts[id][0]
    a.innerHTML='<path stroke="'+colour+'" stroke-opacity=".75" fill="none" stroke-width="1.4" stroke-linejoin="round"/><circle r="4.3" fill="'+colour+'" stroke="#fff" stroke-width="1.8"/>'
    tags.append(el);lines.append(a)
-   return {id,el,a,pt:new T.Vector3(...sets[showing].anchors[id]),left:leftSide.includes(id)}
+   return {id,el,a,pt:new T.Vector3(...sets[showing].anchors[id]),left:which>=2?leftLab.includes(id):leftSide.includes(id)}
  })
  for(const o of shown){o.w=o.el.offsetWidth;o.h=o.el.offsetHeight}
- $('#viewname').textContent=isMicro()?'Enlarged cutaway':teeth.includes(selected)?'Lower teeth':selected==='alveoli'?'Enlarged detail':''
+ $('#viewname').textContent=which>=2?labNames[labKey]:isMicro()?'Enlarged cutaway':teeth.includes(selected)?'Lower teeth':selected==='alveoli'?'Enlarged detail':''
 }
 function place(){
  if(!shown.length)return
@@ -1723,6 +3686,10 @@ function place(){
  const top=narrow||H<540?61:73,bot=H-(narrow||H<540?58:75)
  for(const o of shown){
    const point=o.pt.clone()
+   if(which>=2){
+     point.fromArray(sets[showing].anchors[o.id])
+     if(['guard','stomata'].includes(selected))point.set(...(o.id==='guard'?[2.93,-5.42,0]:[3.8,-5.05,0]))
+   }
    if(showing==='chest'){
      if(o.id==='diaphragm')point.y=-45.94-1.67*breath
      if(['bronchioles','alveoli','right','left','pleura'].includes(o.id)){
@@ -1736,7 +3703,7 @@ function place(){
    o.px=(p.x+1)*W/2;o.py=(1-p.y)*H/2
    const hide=o.px<0||o.px>W||o.py<0||o.py>H
    o.el.hidden=hide;o.a.style.display=hide?'none':''
-   o.isLeft=(!selected||isMicro()||teeth.includes(selected))&&Math.abs(o.px-W/2)>W*.055?o.px<W/2:o.left
+   o.isLeft=(which>=2?!['speaker','echo','block','bell','mirror'].includes(showing):!selected||isMicro()||teeth.includes(selected))&&Math.abs(o.px-W/2)>W*.055?o.px<W/2:o.left
  }
  for(const left of [true,false]){
    const list=shown.filter(o=>!o.el.hidden&&o.isLeft===left).sort((a,b)=>a.py-b.py)
@@ -1744,7 +3711,7 @@ function place(){
    const space=bot-top-list.reduce((s,o)=>s+o.h,0)
    const gap=Math.max(1,Math.min(narrow?12:18,space/Math.max(list.length-1,1)))
    if(space<list.length-1){
-     const omit=list.filter(o=>o.id!==selected&&['alveoli','cartilage','rectum','bronchioles','pancreas','pleura','saliva','diaphragm'].includes(o.id))
+     const omit=list.filter(o=>o.id!==selected&&(which>=2||['alveoli','cartilage','rectum','bronchioles','pancreas','pleura','saliva','diaphragm'].includes(o.id)))
      let deficit=list.length-1-space
      for(const o of omit){
        if(deficit<=0)break
@@ -1781,6 +3748,11 @@ function place(){
        const choices=[low,high,...pins.flatMap(p=>[p.py-h-13,p.py+13])].filter(t=>t>=low&&t<=high&&!blocked(t))
        choices.sort((a,b)=>Math.abs(a-y)-Math.abs(b-y))
        if(choices.length)y=choices[0]
+       else if(which>=2&&px>=x-4&&px<=x+w+4&&py>=y-5&&py<=y+h+5){
+         const fits=[py-h-10,py+10].filter(v=>v>=low&&v<=high)
+         if(fits.length)y=fits.sort((a,b)=>Math.abs(a-y)-Math.abs(b-y))[0]
+         else if(o.id!==selected){el.hidden=true;a.style.display='none';continue}
+       }
      }
      o.y=y
      el.style.left=Math.round(x)+'px';el.style.top=Math.round(y)+'px'
@@ -1798,11 +3770,12 @@ function pick(x,y){
  ray.setFromCamera(cursor,camera)
  const hits=ray.intersectObject(sets[showing].group,true).filter(h=>{
    let o=h.object
-   if(!o.userData.part||!mod.parts[o.userData.part]||o.material.opacity<.36)return false
+   if(!o.userData.part||!mod.parts[o.userData.part])return false
+   if(o.material.opacity<.36&&!(which>=2&&['pupil','block','prism','jar','echo'].includes(o.userData.part)))return false
    for(;o;o=o.parent)if(!o.visible)return false
    return true
  })
- const hit=hits.find(h=>!h.object.userData.passThrough&&(!h.object.userData.pickWhen||h.object.userData.pickWhen(h)))||hits[0]
+ const hit=hits.find(h=>!(which>=2&&h.object.material.opacity<.36&&h.object.userData.part!=='pupil')&&!h.object.userData.passThrough&&(!h.object.userData.pickWhen||h.object.userData.pickWhen(h)))||hits[0]
  if(hit)choose(hit.object.userData.part)
 }
 function zoom(f){if(!pose)return;flight=null;pose.size=clamp(pose.size*f,2.2,175);dirty=true}
@@ -1838,7 +3811,7 @@ function draw(ms){
  if(document.hidden||!pose)return
  const dt=clamp((ms-updated)*.001,0,.15)
  const playing=mode==='tour'&&!paused
- const dynamic=playing||((mode==='explore'||mode==='detail')&&which)
+ const dynamic=playing||((mode==='explore'||mode==='detail')&&!frozen&&(activeModels.includes(showing)||adding||airTarget!==null))
  if(!dirty&&(!flight||paused)&&(!dynamic||dt<.0315)){if(!dynamic)updated=ms;return}
  updated=ms
  if(playing||mode!=='tour')now+=dt
@@ -1851,11 +3824,304 @@ function draw(ms){
  }
  if(mode!=='tour')breath=.46-.43*Math.cos(now*1.42)
  else if(which)breath=step===2?.58*smooth(phase):step===3?.58+.42*smooth(phase):step===4?1-smooth(phase):.28-.23*Math.cos(now*1.25)
- sets[showing].update(now,selected,mode==='tour'?phase:null,breath)
+ if(which>=2&&['tour','explore','detail'].includes(mode))labUpdate(mode==='tour'&&paused?0:dt)
+ sets[showing].update(which>=2?labTime:now,selected,mode==='tour'?phase:null,breath,cfg)
  orient()
  renderer?.render(scene,camera)
- if(dirty||flight||playing||showing==='chest')place()
+ if(dirty||flight||playing||showing==='chest'||which>=2)place()
  dirty=false
+}
+
+;
+// Additional scenes use the same renderer, controls and picking as the two original models.
+// Each is built only on its first visit.
+const extraModels={
+ leaf:leafModel,section:leafSection,green:chloroplastModel,iodine:iodineModel,
+ eye:eyeModel,mirror:mirrorModel,block:blockModel,prism:prismModel,
+ speaker:speakerModel,ear:earModel,bell:bellModel,echo:echoModel,
+ states:statesModel,heat:heatModel,mix:diffuseModel,types:typesModel
+}
+const labIDs={
+ leaf:'leaf vein sunlight carbonIn waterIn oxygenOut',section:'cuticle upper palisade chloroplasts spongy spaces lower stomata guard xylem phloem',green:'chloroplast chlorophyll',iodine:'iodine starch noStarch',
+ eye:'cornea iris pupil lens ciliary retina optic focus',mirror:'mirror normal incident reflected object image',block:'block refracted emerging',prism:'prism spectrum white',
+ speaker:'speaker compression rarefaction particle',ear:'pinna canal drum ossicles cochlea auditory',bell:'jar bell air',echo:'source wall echo',
+ states:'solid liquid gas',heat:'heating melting evaporation freezing boiling condensing sublimation',mix:'diffusion',types:'element compound mixture atom molecule'
+}
+const pageFor=Object.fromEntries(Object.entries(labIDs).flatMap(([key,s])=>s.split(' ').map(id=>[id,key])))
+const homeKeys=['gut','chest','leaf','eye','speaker','states']
+const labNames={leaf:'Leaf',section:'Leaf cross-section',green:'Chloroplast',iodine:'Starch test',eye:'Eye cutaway',mirror:'Plane mirror',block:'Glass block',prism:'Dispersion',speaker:'Sound wave',ear:'Ear cutaway',bell:'Bell in a vacuum',echo:'Echoes',states:'Three states',heat:'Changes of state',mix:'Diffusion',types:'Particle pictures'}
+const leftLab='sunlight carbonIn vein cuticle palisade spongy spaces guard chloroplast starch cornea iris lens ciliary object image incident normal block white prism speaker particle compression pinna canal drum jar source solid liquid element atom heating'.split(' ')
+const activeModels=['chest','sac','leaf','speaker','bell','echo','states','heat','mix','eye','ear']
+const cfg={angle:40,frequency:2,amplitude:.64,air:1,heat:8,route:'normal',test:0,echoTime:0,diffusionTime:0,delay:1}
+let labKey='',labMotion=0,heatDirection=1,labTime=0,adding=false,airTarget=null,frozen=false
+function prepareLab(id,guide=false){
+ const last=labKey
+ cfg.cycles=0
+ labKey=!id?homeKeys[which]:(!guide&&last==='block'&&['incident','normal'].includes(id))?'block':pageFor[id]
+ labTime=0;labMotion=0;adding=false;airTarget=null;frozen=false
+ if(guide||!id||last!==labKey){
+   if(['mirror','block'].includes(labKey))cfg.angle=40
+   if(labKey==='speaker'){cfg.amplitude=.64;cfg.frequency=2}
+   if(labKey==='echo')cfg.echoTime=0
+   if(labKey==='mix')cfg.diffusionTime=0
+   if(labKey==='bell')cfg.air=1
+ }
+ if(id==='air'&&cfg.air===0)cfg.air=1
+ if(labKey==='iodine')cfg.test=id==='iodine'?0:1
+ if(labKey==='heat'){
+   cfg.route=['sublimation','evaporation'].includes(id)?id:'normal'
+   const starts={melting:[12,1],boiling:[50,1],evaporation:[0,1],sublimation:[0,1],freezing:[47,-1],condensing:[91,-1],heating:[8,0]}
+   const [v,dir]=starts[id]
+   cfg.heat=v;labMotion=guide?0:dir;heatDirection=dir||1
+ }
+}
+function newFrame(){
+ const id=selected, k=labKey,guide=mode==='tour'
+ const standard={
+   leaf:[0,17.7,0,0,0,.035,20],section:[0,14,0,0,.145,.155,20],green:[0,13,0,0,.02,.16,18],
+   iodine:[0,13,0,0,0,0,20],eye:[0,14,0,0,0,0,20],ear:[0,15.8,0,0,0,0,20],
+   speaker:[0,10.8,0,0,.25,.06,21.5],bell:[0,13.6,0,0,.16,.06,13.5],echo:[0,13,0,0,0,0,20],
+   states:[0,11,0,0,-.14,.17,21.3],heat:[0,13,0,0,-.14,.17,12],mix:[0,11,0,0,-.11,.12,19],types:[0,11,0,0,-.045,.095,21],
+   mirror:[0,14.6,0,0,0,0,20.8],block:[0,14.6,0,0,0,0,20.8],prism:[0,14.6,0,0,0,0,20.8]
+ }
+ let framing=standard[k]
+ if(['guard','stomata'].includes(id))framing=[-4.8,6,3.8,0,0,-1.12,7]
+ if(['xylem','phloem'].includes(id))framing=[-.9,7.8,2.35,2.5,.03,.1,9]
+ if(id==='spaces'||id==='spongy')framing=[-2.5,9.2,-3,2.45,.11,.01,13]
+ if(id==='chloroplasts')framing=[2.3,7,2,2.4,0,.04,10]
+ if(id==='chlorophyll')framing=[.35,11,0,0,-.04,.27,17]
+ if(id==='vein')framing=[-.7,15,0,0,.21,.1,16]
+ if(['cornea','iris','pupil'].includes(id))framing=[0,7.9,-4.7,0,-.58,.05,9.5]
+ if(['lens','ciliary'].includes(id))framing=[0,10,-3.6,0,-.16,.03,11]
+ if(id==='retina')framing=[0,12,2.2,0,-.12,0,13]
+ if(id==='optic')framing=guide?[0,13,3,0,0,0,16]:[-1.2,7,6,0,0,0,9]
+ if(id==='pinna'&&!guide)framing=[0,15,-5.4,0,0,0,12]
+ if(id==='canal'&&!guide)framing=[-.55,6,0,0,0,0,10]
+ if(id==='drum'||id==='ossicles')framing=guide?[0,5,4,0,-.035,.06,7.4]:[0,4.2,3.1,0,-.12,.04,5.6]
+ if(id==='cochlea')framing=[-.25,4.6,5.05,0,.04,0,6.5]
+ if(id==='auditory')framing=[-.4,5,6.5,0,.18,.04,7.5]
+ if(k==='states'&&id)framing=guide?[0,11,({solid:-1,liquid:0,gas:1})[id],0,-.07,.16,22.7]:[0,11,({solid:-6.47,liquid:0,gas:6.47})[id],0,-.14,.17,10.5]
+ if(k==='types'&&['atom','molecule'].includes(id))framing=[0,10,id==='atom'?-6.47:0,0,-.07,.12,10]
+ return view(...framing)
+}
+function newLabels(){
+ const id=selected,k=labKey,small=W<635||H<480
+ let ids=labIDs[k].split(' ')
+ if(k==='section'){
+   if(['guard','stomata'].includes(id))ids=['guard','stomata']
+   else if(['xylem','phloem'].includes(id))ids=['xylem','phloem']
+   else if(['spongy','spaces'].includes(id))ids=['spongy','spaces','lower']
+   else if(id==='chloroplasts')ids=['chloroplasts','upper']
+   else if(small)ids=['palisade','upper','lower','spongy','xylem','stomata']
+ }
+ if(k==='eye'){
+   if(['cornea','iris','pupil'].includes(id))ids=['iris','pupil','cornea']
+   else if(['lens','ciliary'].includes(id))ids=['lens','ciliary','pupil']
+   else if(['optic','retina'].includes(id))ids=mode==='tour'?['optic','retina']: [id]
+   else if(small)ids=['cornea','pupil','lens','retina','optic']
+ }
+ if(k==='ear'&&id){
+   if(['pinna','canal'].includes(id)&&mode!=='tour')ids=id==='pinna'?['pinna']:['canal','drum']
+   if(['drum','ossicles'].includes(id))ids=mode==='tour'?['drum','ossicles','cochlea']:['drum','ossicles']
+   if(['cochlea','auditory'].includes(id))ids=['cochlea','auditory']
+ }
+ if(k==='block')ids=['block','normal','incident','refracted','emerging']
+ if(k==='speaker'&&small)ids=['speaker','compression','rarefaction']
+ if(k==='heat')ids=[id]
+ if(k==='states'&&mode==='detail')ids=[id]
+ if(k==='types')ids=['atom','molecule'].includes(id)?(id==='atom'?['atom','element']:['molecule','compound']):['element','compound','mixture']
+ if(k==='leaf'&&id==='vein'&&small)ids=['vein','waterIn','leaf']
+ if(k==='section'&&small&&H<450&&ids.length>4)ids=['palisade','spongy','xylem','stomata']
+ if(k==='ear'&&small&&mode==='tour'&&id==='canal')ids=['pinna','canal','drum']
+ if(k==='eye'&&small&&id==='focus')ids=['cornea','focus','retina']
+ if(k==='bell'&&cfg.air===0&&id!=='air')ids=['bell','jar']
+ if(k==='iodine'&&cfg.test<.37&&id==='iodine')ids=['iodine']
+ if(id&&!ids.includes(id))ids.unshift(id)
+ if((H<340&&W<600||H<400&&W<355)&&ids.length>3){
+   const keep={leaf:['sunlight','carbonIn','oxygenOut'],section:['palisade','spongy','xylem'],eye:['cornea','lens','retina'],mirror:['normal','incident','reflected'],block:['normal','refracted','emerging'],ear:['pinna','canal','cochlea']}
+   ids=[...new Set([id,...(keep[k]||ids)].filter(Boolean))].slice(0,3)
+ }
+ if(W<385&&H<295&&id&&['section','block','prism','echo'].includes(k))ids=[id]
+ return [...new Set(ids)]
+}
+function labUpdate(dt){
+ const k=labKey,p=phase,s=cfg
+ const guide=mode==='tour',m=guide?step:-1
+ const wasEmpty=s.air===0,wasClear=s.test<.37
+ if(!frozen)labTime+=dt
+ if(guide){
+   if(k==='iodine')s.test=clamp(p*1.45)
+   if(k==='bell')s.air=1-smooth(clamp(p*1.65))
+   if(k==='echo')s.echoTime=labTime
+   if(k==='mix')s.diffusionTime=labTime*1.85
+   if(k==='mirror'&&selected==='reflected')s.angle=Math.round(40+17*Math.sin(p*2*Math.PI))
+   if(k==='block'&&selected==='emerging')s.angle=Math.round(40+14*Math.sin(p*2*Math.PI))
+   if(k==='speaker'&&m===3){
+     s.amplitude=p<.5?.2+.8*smooth(2*p):1
+     s.frequency=p<.5?1:1+3*smooth(p*2-1)
+   }
+   if(k==='heat'){
+     const range={melting:[5,48],evaporation:[0,65],sublimation:[0,100],boiling:[50,86],condensing:[96,6]}[selected]
+     if(range){s.heat=range[0]+(range[1]-range[0])*smooth(p);heatDirection=Math.sign(range[1]-range[0])}
+   }
+ }else if(!frozen){
+   if(adding){s.test=clamp(s.test+dt*.56);if(s.test>=1){adding=false;drawPanel()}}
+   if(airTarget!==null){s.air=clamp(s.air+Math.sign(airTarget-s.air)*dt*.62);if(s.air===airTarget){airTarget=null;drawPanel()}}
+   if(k==='echo')s.echoTime+=dt/Math.max(.35,s.delay)
+   if(k==='mix')s.diffusionTime+=dt
+   if(k==='heat'&&labMotion){
+     const stop=({melting:47,boiling:91,freezing:8,condensing:51})[selected]??(labMotion===1?100:0)
+     const next=s.heat+labMotion*dt*(s.route==='normal'?8:10)
+     if((labMotion>0&&next>=stop)||(labMotion<0&&next<=stop)){s.heat=stop;labMotion=0;drawPanel()}
+     else s.heat=next
+   }
+ }
+ if(k==='speaker'&&!frozen)s.cycles+=dt*s.frequency
+ if(k==='bell'&&wasEmpty!==(s.air===0)||k==='iodine'&&wasClear!==(s.test<.37))makeLabels()
+ updateReadouts()
+}
+
+;
+const topics=['gut','lungs','leafIcon','eye','wave','atomsIcon']
+Object.assign(paths,{
+ leafIcon:'<path d="M21 3C17 5 5 3 4 12a7 7 0 0 0 9 8c7-2 8-10 8-17ZM3 22 16 9M9 16l.5-5M13 12h4"/>',
+ wave:'<path d="M3 10v4M6 7v10M9 3v18M12 8v8M15 5v14M18 9v6M21 11v2"/>',
+ atomsIcon:'<circle cx="7" cy="7" r="3.6"/><circle cx="17" cy="7" r="3.6"/><circle cx="7" cy="17" r="3.6"/><circle cx="17" cy="17" r="3.6"/>'
+})
+const vectorArt={
+ layers:['#e7f7d9','<path d="M3 12 20 5l17 7v16l-17 7-17-7Z" fill="#75b94a"/><path d="M3 12 20 5l17 7-17 7Z" fill="#a9d85a"/><path d="m3 16 17 7 17-7v7l-17 7-17-7Z" fill="#e4ed96"/><g fill="#3a9454"><circle cx="9" cy="22" r="2"/><circle cx="17" cy="25" r="2"/><circle cx="26" cy="24" r="2"/><circle cx="32" cy="21" r="2"/></g>'],
+ green:['#e1f8ee','<g transform="rotate(-28 20 20)"><ellipse cx="20" cy="20" rx="17" ry="10.5" fill="#b3df67" stroke="#61ad43" stroke-width="2"/><path d="M9 18h6m-6 3h6m-6 3h6m2-9h6m-6 3h6m-6 3h6m2-3h6m-6 3h6m-6 3h6" stroke="#29894d" stroke-width="2"/></g>'],
+ drop:['#f0edfc','<ellipse cx="20" cy="30" rx="15" ry="5.8" fill="#bdb2ee"/><ellipse cx="20" cy="28" rx="15" ry="5.8" fill="#e5e1fc" stroke="#8c75d5"/><ellipse cx="20" cy="28" rx="9" ry="3.3" fill="#30296b"/><path d="M20 3Q8 19 20 20 32 19 20 3" fill="#d38d31"/>'],
+ reflect:['#e0f5ff','<path d="M3 29H37" stroke="#326783" stroke-width="4"/><path d="m4 8 16 19" stroke="#e34853" stroke-width="2.8"/><path d="m20 27 16-19" stroke="#3879c5" stroke-width="2.8"/><path d="M20 4v24" stroke="#2e5077" stroke-width="1.5" stroke-dasharray="3 2"/>'],
+ glass:['#e1f4fb','<rect x="4" y="11" width="32" height="18" rx="2" fill="#a8ddf9" stroke="#68b1d0"/><path d="m5 3 10 8 8 18 10 8" stroke="#c44650" stroke-width="2.3" fill="none"/>'],
+ rainbow:['#eaf0fc','<path d="m16 4 13 27H3Z" fill="#b7d6fc" stroke="#4285c9" stroke-width="1.5"/><path d="m0 19 20-4" stroke="white" stroke-width="3"/>'+['#f34d4e','#ff8c14','#f7c122','#1fbb75','#0e8cdc','#5b55ba','#9240c4'].map((c,i)=>'<path d="M18 16 39 '+(15+i*2.8)+'" stroke="'+c+'" stroke-width="2" fill="none"/>').join('')],
+ ear:['#ffefe6','<path d="M9 17C6 3 29 0 31 15c1 8-7 10-9 16-2 7-11 5-11-1" stroke="#e68f69" stroke-width="3.8" fill="#ffd3ad"/><path d="M14 18c-2-9 11-11 11-3 0 7-7 5-7 12m-4-10 4 4" fill="none" stroke="#bf614b" stroke-width="2.3" stroke-linecap="round"/>'],
+ bell:['#fff1d3','<circle cx="20" cy="31" r="4" fill="#9e6326"/><path d="M7 29C13 23 6 10 20 8c14 2 7 15 13 21Z" fill="#f5b538" stroke="#db8e28" stroke-width="2"/><circle cx="20" cy="7" r="3" fill="#db8e28"/>'],
+ pulse:['#e0f4f3','<path stroke="#007d7a" stroke-width="2.8" stroke-linecap="round" fill="none" d="M11 13q6 7 0 14m6-19q11 12 0 24m6-28q14 16 0 32"/><circle cx="7" cy="20" r="3" fill="#11938e"/><path d="M35 4v32" stroke="#6992ac" stroke-width="3.5"/>'],
+ heat:['#ffede5','<rect x="15" y="4" width="10" height="27" rx="5" fill="white" stroke="#ca6d5a" stroke-width="2"/><circle cx="20" cy="29" r="7.5" fill="#f06451"/><path d="M20 29V13" stroke-width="4" stroke-linecap="round" stroke="#f06451"/>'],
+ mix:['#f0f2fe',Array.from({length:14},(_,j)=>'<circle cx="'+(7+(j*13%27))+'" cy="'+(6+(j*9%29))+'" fill="'+(j%2?'#f36e54':'#139c99')+'" r="3"/>').join('')],
+ atoms:['#efeafe','<path stroke="#8a84a5" stroke-width="3" d="m10 28 9-17 12 15"/><circle cx="19" cy="11" r="7.2" fill="#9767d9"/><circle cx="10" cy="28" r="6" fill="#f19953"/><circle cx="31" cy="26" r="6" fill="#2eb4a5"/>']
+}
+Object.assign(thumbnails,vectorArt)
+function labArt(i){
+ const [a,b]=[['layers','green'],['rainbow','reflect'],['ear','pulse'],['atoms','heat']][i-2]
+ return '<svg viewBox="0 0 286 144" aria-hidden="true"><path d="M27 76C16 27 75 3 120 15s62 41 98 30c52-15 70 44 28 65-80 40-79-4-131 15-36 13-81-5-88-49Z" fill="#e2f6ef"/><path d="M12 106C47 133 36 39 9 61c-16 13 18 35 49 23M151 87c39 2 60 16 49 29-9 10-22-10-2-22l30-22" fill="none" stroke-dasharray="3 6" stroke-width="2.5" stroke-linecap="round" stroke="#57b3a7"/><g transform="translate(37 5) scale(3.2)">'+vectorArt[a][1]+'</g><g transform="translate(191 26) rotate(7 20 20) scale(1.9)">'+vectorArt[b][1]+'</g><path d="m45 12 3 9 9 3-9 3-3 9-3-9-9-3 9-3zm122 85 3 9 9 3-9 3-3 9-3-9-9-3 9-3Z" fill="#edaf28"/><circle cx="185" cy="41" r="5" fill="#54c0b2"/></svg>'
+}
+function labUI(){
+ const k=labKey,s=cfg,guide=mode==='tour',n=mod.notes
+ if(which<2||!n||mode==='quiz'||mode==='score')return ''
+ const range=(name,key,min,max,step)=>'<label class="knob"><span>'+name+'</span><input type="range" data-knob="'+key+'" min="'+min+'" max="'+max+'" step="'+step+'" value="'+s[key]+'" aria-label="'+name+'"><output id="out-'+key+'"></output></label>'
+ const act=(k,title,on=false)=>'<button class="lab-btn" data-practical="'+k+'" '+(on?'aria-pressed="true"':'')+'>'+title+'</button>'
+ const row=(...items)=>'<div class="lab-row">'+items.join('')+'</div>'
+ const wrap=html=>'<section class="lab-box">'+html+'</section>'
+ const stop=()=>act('freeze',icon(frozen?'play':'pause')+(frozen?'Resume':'Pause'))
+ const formula=(line,desc)=>wrap('<div class="formula">'+line+'</div><small>'+desc+'</small>')
+ if(k==='leaf'||k==='green')return formula(n[0],n[1])
+ if(k==='iodine')return wrap('<strong>'+n[2]+'</strong><small id="testResult"></small>'+(guide?'':row(act('iodine',s.test>=1?n[4]:n[3]))))
+ if(k==='mirror'||k==='block'){
+   const out=k==='mirror'?'<div class="measure">'+n[1]+' <b id="reflection"></b></div>':''
+   return wrap((guide?'<div class="measure">'+n[0]+' <b id="theta"></b></div>':range(n[0],'angle',15,60,1))+out+'<small>'+n[2]+(k==='mirror'?' '+n[3]:'')+'</small>')
+ }
+ if(k==='prism')return wrap('<strong>'+n[4]+'</strong><div class="spectrumBar"></div><small>'+n[5]+'</small>')
+ if(k==='speaker')return wrap('<div class="measure"><strong>'+n[0]+'</strong>'+(guide?'<small>'+n[5]+'</small>':stop())+'</div><svg class="scope" viewBox="0 0 300 72" preserveAspectRatio="none" role="img" aria-label="Slowed-down oscilloscope trace"><defs><pattern id="grid" width="15" height="12" patternUnits="userSpaceOnUse"><path d="M0 12V0H15" fill="none" stroke="#336475"/></pattern></defs><rect width="300" height="72" fill="url(#grid)"/><path d="M0 36h300" stroke="#7393a0"/><path id="trace" stroke="#77f6c5" stroke-width="2.4" fill="none"/></svg>'+(guide?'':range(n[1],'amplitude',.2,1,.04)+range(n[2],'frequency',1,4,.1)+'<small>'+n[5]+' · '+n[3]+' '+n[4]+'</small>'))
+ if(k==='ear'&&selected==='auditory')return formula(n[14],n[15])
+ if(k==='bell')return wrap('<div class="measure"><strong>'+n[6]+'</strong><b id="airValue"></b></div><small id="bellStatus"></small>'+(guide?'':row(act('empty',n[7]),act('fill',n[8]))))
+ if(k==='echo')return wrap('<div class="formula">'+n[12]+'</div><small>'+n[13]+'</small>'+(guide?'':range(n[11],'delay',.1,2,.1))+'<div class="formula" id="distance"></div>'+(guide?'<small>'+n[15]+'</small>':row(act('restart','Replay echo'),stop())))
+ if(k==='mix'&&!guide)return wrap(row(act('restart',n[9]),stop()))
+ if(k==='types')return wrap('<small>'+n[10]+'</small>'+(guide?'<small>'+['element','compound','mixture'].map(id=>mod.parts[id][1]).join(' ')+'</small>':row(...['atom','molecule'].map(id=>'<button class="lab-btn" data-part="'+id+'">'+mod.parts[id][0]+'</button>'))))
+ if(k==='heat'){
+   if(guide)return wrap('<div id="changeName" class="formula"></div><progress id="heatMeter" max="100" value="'+s.heat+'" aria-label="Heating level"></progress>')
+   return wrap('<div class="measure"><strong>Changes of state</strong><b id="changeName"></b></div>'+
+   row(act('normal','Heating & cooling',s.route==='normal'),act('evaporation','Evaporation',s.route==='evaporation'),act('sublimation','Sublimation',s.route==='sublimation'))+
+   range('Heating slider','heat',0,100,1)+row(...(s.route==='normal'?[act('cool',n[4]),act('heat',n[3])]:[act('routeReset','Restart')]),act('toggleHeat',labMotion?'Pause':'Play')))
+ }
+ return ''
+}
+function put(q,v){const el=$(q);if(el&&el.textContent!==v)el.textContent=v}
+function changeLabel(){
+ const h=cfg.heat
+ if(cfg.route==='sublimation')return h>=100?'Gas':h<=0?'Solid':'Sublimation'
+ if(cfg.route==='evaporation')return h>=100?'Gas':h<=0?'Liquid':'Evaporation'
+ return h<=20?'Solid':h<40?(heatDirection<0?'Freezing':'Melting'):h<=60?'Liquid':h<80?(heatDirection<0?'Condensing':'Boiling'):'Gas'
+}
+function updateReadouts(){
+ const k=labKey,s=cfg,n=mod.notes
+ if(!n||mode==='quiz'||mode==='score')return
+ if(k==='speaker'){
+   const el=$('#trace')
+   if(el){
+     let d=''
+     for(let j=0;j<=150;j++)d+=(j?'L':'M')+(j*2)+' '+(36-30*s.amplitude*Math.sin(2*Math.PI*(s.cycles+s.frequency*(j/150-1)))).toFixed(1)
+     el.setAttribute('d',d)
+     put('#out-amplitude',s.amplitude>.7?'Louder':s.amplitude<.46?'Quieter':'Medium')
+     put('#out-frequency',s.frequency>2.8?'Higher':s.frequency<1.85?'Lower':'Medium')
+   }
+ }
+ if(k==='block'||k==='mirror'){put('#out-angle',s.angle+'°');put('#theta',s.angle+'°');put('#reflection',s.angle+'°')}
+ if(k==='echo'){
+  put('#out-delay',s.delay.toFixed(1)+' s')
+  put('#distance','340 × '+s.delay.toFixed(1)+' ÷ 2 = '+Math.round(s.delay*170)+' m')
+ }
+ if(k==='bell'){
+  put('#airValue',s.air===0?'Vacuum':s.air===1?'Full':Math.round(100*s.air)+'%')
+  put('#bellStatus',s.air===0?n[10]+'.':'The bell vibrates and the air carries sound.')
+ }
+ if(k==='iodine')put('#testResult',s.test>.85?n[6]:s.test===0?n[5]:'Adding iodine…')
+ if(k==='heat'){
+   const slider=$('[data-knob=heat]'),meter=$('#heatMeter')
+   if(slider&&Number(slider.value)!==Math.round(s.heat))slider.value=String(Math.round(s.heat))
+   if(meter)meter.value=s.heat
+   const change=changeLabel()
+   put('#changeName',change);put('#out-heat','')
+   if(mode==='tour'||selected==='heating'){
+     const o=shown[0]
+     if(o&&o.el.textContent!==change&&showing==='heat'){
+       o.el.textContent=change;o.w=o.el.offsetWidth;o.h=o.el.offsetHeight
+     }
+   }
+ }
+}
+document.addEventListener('input',e=>{
+ const key=e.target.dataset?.knob
+ if(!key||mode==='tour')return
+ const v=Number(e.target.value)
+ if(key==='delay')cfg.echoTime=0
+ if(key==='heat'){
+   if(cfg.heat!==v)heatDirection=Math.sign(v-cfg.heat)
+   labMotion=0
+   if(cfg.route==='normal'&&selected!=='heating')setHeatFocus()
+   put('[data-practical=toggleHeat]','Play')
+ }
+ cfg[key]=v;dirty=true;updateReadouts()
+})
+function setHeatFocus(){
+ selected='heating';makeLabels()
+ $('#panel h2').textContent=mod.parts.heating[0]
+ $('#panel .caption').textContent=mod.parts.heating[1]
+}
+function doPractical(act){
+ if(act==='freeze')frozen=!frozen
+ if(act==='iodine'){cfg.test=0;adding=true;selected='iodine';makeLabels()}
+ if(act==='empty'||act==='fill'){
+   airTarget=act==='empty'?0:1
+   if(selected==='air'){selected='bell';makeLabels()}
+ }
+ if(act==='restart'){frozen=false;cfg.echoTime=0;cfg.diffusionTime=0}
+ if(['normal','evaporation','sublimation'].includes(act)){choose(act==='normal'?'heating':act);return}
+ if(['cool','heat','toggleHeat','routeReset'].includes(act)){
+   if(cfg.route==='normal'&&selected!=='heating')setHeatFocus()
+   if(act==='routeReset'){cfg.heat=0;labMotion=1}
+   else if(act==='toggleHeat'){
+     if(labMotion)labMotion=0
+     else if(cfg.route!=='normal'){if(cfg.heat>=100)cfg.heat=0;heatDirection=labMotion=1}
+     else heatDirection=labMotion=cfg.heat===0?1:cfg.heat===100?-1:heatDirection
+   }else{
+     heatDirection=labMotion=act==='heat'?1:-1
+     if(labMotion<0&&cfg.heat===0)labMotion=0
+     if(labMotion>0&&cfg.heat===100)labMotion=0
+   }
+ }
+ drawPanel();dirty=true
 }
 
 ;
@@ -1872,8 +4138,9 @@ function narrate(from=0){
     if(synth.paused)synth.resume()
     const u=utter=new SpeechSynthesisUtterance(text.slice(from))
     const voices=synth.getVoices().filter(v=>v.lang.replace('_','-').toLowerCase()==='en-gb')
-    const v=voices.find(v=>v.localService)||voices[0]
-    if(v)u.voice=v
+    const v=voices.find(v=>v.localService)
+    if(!v){utter=null;started=true;if(step===0)notice('No offline UK voice is available. Follow the captions.');return}
+    u.voice=v
     u.lang='en-GB';u.rate=.94;u.pitch=1
     u.onstart=()=>{if(token===ticket)started=true}
     u.onboundary=e=>{
@@ -1917,25 +4184,32 @@ function tour(n){
  if(n<0)return
  closeParts();hush();paused=false;step=n;mode='tour'
  selected=mod.tour[n][0];elapsed=phase=0
+ if(which>=2)prepareLab(selected,true)
  duration=mod.tour[n][2].split(/\s+/).length/2.33+.65
  drawPanel();aim();narrate()
 }
 function choose(id){
  closeParts()
+ if(mode==='tour'&&labKey==='heat'&&labIDs.heat.split(' ').includes(id)){
+   const shownPart=changeLabel().toLowerCase()
+   if(mod.parts[shownPart])id=shownPart
+ }
  if(mode==='tour'){pause();notice(mod.parts[id].join(' — '),6500);return}
  if(mode==='quiz'||mode==='score')return
  hush();selected=id;mode=id?'detail':'explore';paused=false
+ if(which>=2)prepareLab(id)
  drawPanel();aim()
 }
 function home(animate=true){
  closeParts();hush();selected='';mode='explore';paused=false
  $('#alert').hidden=true
+ if(which>=2)prepareLab('');else{labKey='';frozen=false;adding=false;airTarget=null}
  drawPanel();aim(animate)
  if(!renderer)notice('3D needs WebGL. Use Parts to read the labels or start a tour for the captions.',0)
 }
 function goTab(i){
  which=i;mod=modules[i]
- $('nav').innerHTML=modules.map((m,j)=>'<button id="tab'+j+'" class="tab" role="tab" aria-controls="explorer" aria-selected="'+(j===i)+'" tabindex="'+(j===i?0:-1)+'" data-tab="'+j+'">'+icon(j?'lungs':'gut')+m.name+'</button>').join('')
+ $('nav').innerHTML=modules.map((m,j)=>'<button id="tab'+j+'" class="tab" role="tab" aria-controls="explorer" aria-selected="'+(j===i)+'" tabindex="'+(j===i?0:-1)+'" data-tab="'+j+'">'+icon(topics[j])+'<span>'+m.name+'</span></button>').join('')
  $('#explorer').setAttribute('aria-labelledby','tab'+i)
  home(false)
 }
@@ -1972,21 +4246,23 @@ function bar(label,img='head'){
 }
 function drawPanel(){
  document.body.dataset.mode=mode
+ document.body.dataset.extra=which>=2?'yes':'no';document.body.dataset.lab=labKey
  const panel=$('#panel')
  let html=''
  if(mode==='explore'){
-   html='<div id="hero">'+art(which)+'</div><section id="summary">'+cap('Guided tour')+'<h2>'+mod.title+'</h2><p class="intro">'+mod.intro+'</p>'+start()+'<div class="meta">'+mod.tour.length+' stops <i></i> 2 questions</div></section>'+closer()
+   html='<div id="hero">'+(which>=2?labArt(which):art(which))+'</div><section id="summary">'+cap('Guided tour')+'<h2>'+mod.title+'</h2><p class="intro">'+mod.intro+'</p>'+start()+'<div class="meta">'+mod.tour.length+' stops <i></i> 2 questions</div></section>'+labUI()+closer()
  }else if(mode==='detail'){
    const [name,txt]=mod.parts[selected]
    html=bar('Explore a part','pin')+'<div aria-live="polite"><h2>'+name+'</h2><p class="caption">'+txt+'</p></div>'
    const related=selected==='mouth'?['incisors','View teeth']:selected==='small'?['villi','View villi']:selected==='alveoli'?['alveolus','View one alveolus']:null
    if(related)html+='<button class="textbtn" data-part="'+related[0]+'">'+icon('zoom')+related[1]+'</button>'
-   html+='<div class="row cta"><button class="soft" data-action="home">Whole model</button><button data-action="start" class="solid">'+icon('play')+'Start tour</button></div>'+closer()
+   html+='<div class="row cta"><button class="soft" data-action="home">Whole model</button><button data-action="start" class="solid">'+icon('play')+'Start tour</button></div>'+labUI()+closer()
  }else if(mode==='tour'){
    const [,title,line]=mod.tour[step],num=mod.tour.length
    html=bar('Stop '+(step+1)+' of '+num)+'<div class="row progress">'+mod.tour.map((_,j)=>'<span class="segment '+(j<step?'filled':'')+'">'+(j===step?'<b style="transform:scaleX('+phase+')"></b>':'')+'</span>').join('')+'</div><div aria-live="polite"><h2>'+title+'</h2><p class="caption">'+line+'</p></div>'
    html+='<div class="row navrow"><button class="soft" data-action="back" '+(!step?'disabled':'')+'>Back</button><button class="solid" data-action="pause">'+icon(paused?'play':'pause')+(paused?'Resume':'Pause')+'</button><button class="soft" data-action="next">'+(step===num-1?'Quiz':'Next')+'</button></div>'
    html+='<div class="row replay" style="margin-top:14px;justify-content:space-between"><button data-action="repeat" class="textbtn">'+icon('reset')+'Replay stop</button>'+audioControl()+'</div>'
+   html+=labUI()
  }else if(mode==='quiz'){
    const [question,options,key,why]=mod.quiz[q],a=answers[q],done=a!==undefined
    html=bar('Question '+(q+1)+' of 2','check')+'<section class="quiz"><h2>'+question+'</h2><div class="answers">'+options.map((x,i)=>'<button class="'+(done&&i===key?'correct':a===i?'wrong':'')+'" data-answer="'+i+'" '+(done?'disabled':'')+'><span>'+'ABC'[i]+'</span>'+x+'</button>').join('')+'</div><div role="status" aria-live="polite">'
@@ -1997,6 +4273,7 @@ function drawPanel(){
    html=bar('Tour complete','tick')+'<h2>'+score+' out of 2 correct</h2><div class="row cta"><button class="soft" data-action="retry">Try again</button><button class="solid" data-action="home">Explore model</button></div>'+start('Replay tour')
  }
  panel.innerHTML=html;$('#side').scrollTop=0
+ if(which>=2)updateReadouts()
  if(mode==='quiz'||mode==='score')closeParts()
  if(matchMedia('(max-width:740px)').matches&&mode==='quiz')window.scrollTo(0,0)
  dirty=true
@@ -2008,7 +4285,12 @@ document.addEventListener('click',e=>{
  if(action!=='find')closeParts()
  if(tab!==undefined){goTab(+tab);return}
  if(answer!==undefined&&mode==='quiz'&&answers[q]===undefined){answers[q]=+answer;drawPanel();$('[data-action=question]').focus({preventScroll:true});return}
- if(part!==undefined){choose(part);return}
+ if(part!==undefined){
+   if(part==='heating'&&labKey==='heat'&&el.closest('#tags'))choose(changeLabel().toLowerCase())
+   else choose(part)
+   return
+ }
+ if(el.dataset.practical){doPractical(el.dataset.practical);return}
  switch(action){
    case 'labels': labels=!labels;controls();makeLabels();dirty=true;break
    case 'find':openParts();break
@@ -2032,7 +4314,7 @@ document.addEventListener('click',e=>{
 })
 document.addEventListener('keydown',e=>{
  if(e.key==='Escape'){if(!$('#parts').hidden)closeParts();else home()}
- if(e.target.getAttribute('role')==='tab'&&['ArrowRight','ArrowLeft'].includes(e.key)){goTab(1-which);$('#tab'+which).focus();e.preventDefault()}
+ if(e.target.getAttribute('role')==='tab'&&['ArrowRight','ArrowLeft'].includes(e.key)){goTab((which+(e.key==='ArrowRight'?1:modules.length-1))%modules.length);$('#tab'+which).focus();e.preventDefault()}
 })
 document.addEventListener('visibilitychange',()=>{if(document.hidden)pause();else dirty=true})
 window.addEventListener('pagehide',hush)

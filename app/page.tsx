@@ -149,8 +149,8 @@ export default function Home() {
             <p className="text-xs font-bold uppercase tracking-wide text-teal-100">🧊 New · 3D</p>
             <h2 className="mt-1 text-2xl font-extrabold">3D Explorer</h2>
             <p className="mt-1 text-teal-100">
-              Spin, zoom and tap real 3D models of the digestive system and the lungs, with a narrated guided tour
-              and a quick check at the end.
+              Spin, zoom and tap 3D models across six topics: Digestion, Breathing, Photosynthesis, Light &amp; the
+              eye, Sound &amp; the ear, and Particles &amp; states. Each has a narrated guided tour and a quick check.
             </p>
           </div>
           <div className="flex shrink-0 flex-wrap gap-2.5">
