@@ -136,7 +136,7 @@ export const breathingExtraMcqPapers: Paper<MCQ>[] = [
       {
         id: "breathing-mcq-p5-q9",
         question:
-          "A resting human takes roughly 20,000 breaths every day. Which statement accurately compares oxygen use during ventilation and during cellular respiration?",
+          "A resting human takes roughly 22,000 breaths every day. Which statement accurately compares oxygen use during ventilation and during cellular respiration?",
         options: [
           "Ventilation uses up oxygen inside the trachea, while respiration only moves air into the ribcage.",
           "Both ventilation and respiration are chemical reactions that break down glucose inside the alveoli.",
@@ -414,7 +414,7 @@ export const breathingExtraMcqPapers: Paper<MCQ>[] = [
       {
         id: "breathing-mcq-p6-q6",
         question:
-          "Your ribcage rises and falls roughly 20,000 times a day, yet your delicate spongy lungs expand and shrink smoothly alongside it without rubbing raw against the bones. Which structure prevents this friction and helps each lung move with the chest wall?",
+          "Your ribcage rises and falls roughly 22,000 times a day, yet your delicate spongy lungs expand and shrink smoothly alongside it without rubbing raw against the bones. Which structure prevents this friction and helps each lung move with the chest wall?",
         options: [
           "C-shaped rings of cartilage wrapping around the outer surface of each lung.",
           "The pleural membranes, two thin slippery layers around each lung with fluid between them.",

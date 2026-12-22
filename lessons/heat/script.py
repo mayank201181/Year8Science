@@ -46,8 +46,8 @@ CHAPTERS = [
             {"id": "rule", "cap": "Now the golden rule: thermal energy always flows from **hotter** to **colder**. Never the other way.", "pause": 0.3},
             {"id": "equal", "cap": "It keeps flowing until both are at the **same temperature**. That's called **thermal equilibrium**."},
             {"id": "ice", "cap": "So when you hold an ice cube, cold doesn't flow into your hand. **Thermal energy** flows **out** of your hand, into the ice."},
-            {"id": "zero", "cap": "Cold just means less thermal energy. The coldest possible temperature is **absolute zero**, about **−273 °C**, where particles barely move.",
-             "say": "Cold just means less thermal energy. The coldest possible temperature is absolute zero, about minus two hundred and seventy-three degrees Celsius, where particles barely move."},
+            {"id": "zero", "cap": "Cold just means a lower temperature. The coldest possible temperature is **absolute zero**, about **−273 °C**, where particles barely move.",
+             "say": "Cold just means a lower temperature. The coldest possible temperature is absolute zero, about minus two hundred and seventy-three degrees Celsius, where particles barely move."},
         ],
     },
     {

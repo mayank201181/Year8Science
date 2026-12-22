@@ -268,7 +268,7 @@ export const photosynthesisExtraMcqPapers: Paper<MCQ>[] = [
         options: [
           "Oxygen must be placed on the left side of the arrow as a reactant alongside water.",
           "It is unbalanced: there are far fewer carbon, hydrogen and oxygen atoms on the left than on the right.",
-          "Glucose should be written as C12H6O6 because water doubles the carbon atoms.",
+          "Glucose should be written as C₁₂H₆O₆ because water doubles the carbon atoms.",
           "The word 'sunlight' must be added with a plus sign on the left as a third chemical reactant.",
         ],
         answerIndex: 1,

@@ -26,7 +26,7 @@ export const soundExtras: TopicExtras = {
       steps: [
         "Stretch the cling film tightly over the top of the bowl so it makes a flat drum skin.",
         "Sprinkle a few grains of rice on top of the cling film.",
-        "Hold the baking tray close to the bowl (but not touching it) and bang it with the wooden spoon.",
+        "Hold the baking tray close to the bowl (not touching it, and not near anyone's ears) and bang it a few times with the wooden spoon.",
         "Watch the rice jump and dance without anything touching it.",
       ],
       science:

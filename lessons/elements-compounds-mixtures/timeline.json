@@ -532,7 +532,7 @@
    "short": "Distillation & inks",
    "card": true,
    "start": 569.388,
-   "end": 661.725,
+   "end": 661.598,
    "lines": [
     {
      "id": "want",
@@ -603,13 +603,13 @@
     {
      "id": "forensic",
      "start": 648.379,
-     "end": 652.901,
-     "cap": "That's how **forensic scientists** can match the ink on a note to a particular pen."
+     "end": 652.774,
+     "cap": "That's how **forensic scientists** can match the ink on a note to a **type of pen**."
     },
     {
      "id": "felt",
-     "start": 653.401,
-     "end": 660.825,
+     "start": 653.274,
+     "end": 660.698,
      "cap": "Try it with a felt-tip pen, a strip of kitchen paper and a little water. One black ink can split into several colours!"
     }
    ]
@@ -619,73 +619,73 @@
    "title": "Separating funnels and magnets",
    "short": "Funnels & magnets",
    "card": true,
-   "start": 661.725,
-   "end": 744.057,
+   "start": 661.598,
+   "end": 743.93,
    "lines": [
     {
      "id": "two",
-     "start": 663.525,
-     "end": 665.531,
+     "start": 663.398,
+     "end": 665.404,
      "cap": "Two more methods complete your toolkit."
     },
     {
      "id": "layers",
-     "start": 666.031,
-     "end": 674.201,
+     "start": 665.904,
+     "end": 674.074,
      "cap": "Some liquids, like **oil and water**, don't mix. These **immiscible** liquids settle into two **layers**, with the less dense oil on top."
     },
     {
      "id": "funnel",
-     "start": 674.701,
-     "end": 679.203,
+     "start": 674.574,
+     "end": 679.076,
      "cap": "Pour them into a **separating funnel**: a glass funnel with a **tap** at the bottom."
     },
     {
      "id": "tap",
-     "start": 679.703,
-     "end": 688.343,
+     "start": 679.576,
+     "end": 688.216,
      "cap": "Open the tap, and the **lower layer**, the water, drains out first. Close it just as the boundary reaches the tap, and the oil stays behind."
     },
     {
      "id": "magnet",
-     "start": 689.243,
-     "end": 696.88,
+     "start": 689.116,
+     "end": 696.753,
      "cap": "**Magnetic separation** is for mixtures where one solid is **magnetic**, like **iron filings** mixed with sand or sulfur."
     },
     {
      "id": "lift",
-     "start": 697.38,
-     "end": 702.351,
+     "start": 697.253,
+     "end": 702.224,
      "cap": "Hold a **magnet** over the mixture. It pulls out the iron, and leaves the rest behind."
     },
     {
      "id": "only",
-     "start": 702.851,
-     "end": 707.8,
+     "start": 702.724,
+     "end": 707.673,
      "cap": "But it only works for magnetic metals, such as **iron**, **steel**, **nickel** and **cobalt**."
     },
     {
      "id": "ask",
-     "start": 708.3,
-     "end": 715.724,
+     "start": 708.173,
+     "end": 715.597,
      "cap": "So, to choose a method, ask: are the substances solids, liquids or dissolved? Do they mix? Is anything magnetic?"
     },
     {
      "id": "fecd",
-     "start": 716.224,
-     "end": 725.803,
+     "start": 716.097,
+     "end": 725.676,
      "cap": "And remember **FECD**: **Filter** an insoluble solid, **Evaporate** or **Crystallise** a dissolved one, and **Distil** to get the liquid back."
     },
     {
      "id": "puzzle",
-     "start": 726.303,
-     "end": 732.703,
+     "start": 726.176,
+     "end": 732.576,
      "cap": "Now a puzzle: sand, iron filings and salt, all jumbled together. How would you get all three back?"
     },
     {
      "id": "solve",
-     "start": 736.203,
-     "end": 743.157,
+     "start": 736.076,
+     "end": 743.03,
      "cap": "Use a **magnet** for the iron. Then add water to dissolve the salt, **filter** out the sand, and **crystallise** the salt."
     }
    ]
@@ -695,73 +695,73 @@
    "title": "Recap: memory hooks and exam traps",
    "short": "Recap",
    "card": true,
-   "start": 744.057,
-   "end": 804.6,
+   "start": 743.93,
+   "end": 804.473,
    "lines": [
     {
      "id": "lock",
-     "start": 745.857,
-     "end": 747.201,
+     "start": 745.73,
+     "end": 747.074,
      "cap": "Let's lock it all in."
     },
     {
      "id": "sbf",
-     "start": 747.701,
-     "end": 756.0,
+     "start": 747.574,
+     "end": 755.873,
      "cap": "**Same, Bonded, Free**: an element has the same atoms; a compound has different atoms, bonded; a mixture's particles are free."
     },
     {
      "id": "big",
-     "start": 756.5,
-     "end": 762.943,
+     "start": 756.373,
+     "end": 762.816,
      "cap": "**Big then small**: a capital first letter, and a lower-case second letter, as in **Na** and **Mg**."
     },
     {
      "id": "solute",
-     "start": 763.443,
-     "end": 767.283,
+     "start": 763.316,
+     "end": 767.156,
      "cap": "The **solute** is what dissolves; the **solvent** is the liquid it's **in**."
     },
     {
      "id": "fecd",
-     "start": 767.783,
-     "end": 771.708,
+     "start": 767.656,
+     "end": 771.581,
      "cap": "**FECD**: Filter, Evaporate, Crystallise, Distil."
     },
     {
      "id": "traps",
-     "start": 772.208,
-     "end": 774.469,
+     "start": 772.081,
+     "end": 774.342,
      "cap": "Now, five exam traps to avoid."
     },
     {
      "id": "t1",
-     "start": 774.969,
-     "end": 783.46,
+     "start": 774.842,
+     "end": 783.333,
      "cap": "One: two capitals mean two elements. Cobalt is **Co**, but **CO** is carbon monoxide."
     },
     {
      "id": "t2",
-     "start": 783.96,
-     "end": 788.504,
+     "start": 783.833,
+     "end": 788.377,
      "cap": "Two: you **can't filter** salt out of salt water. Evaporate it, or distil it."
     },
     {
      "id": "t3",
-     "start": 789.004,
-     "end": 793.1,
+     "start": 788.877,
+     "end": 792.973,
      "cap": "Three: **evaporation** keeps the solid; **distillation** keeps the liquid."
     },
     {
      "id": "t4",
-     "start": 793.6,
-     "end": 797.61,
+     "start": 793.473,
+     "end": 797.483,
      "cap": "Four: impurities **lower** the melting point, and spread it over a range."
     },
     {
      "id": "t5",
-     "start": 798.11,
-     "end": 803.7,
+     "start": 797.983,
+     "end": 803.573,
      "cap": "Five: a dissolved solute isn't destroyed. It's still there, and its mass is **conserved**."
     }
    ]
@@ -771,83 +771,83 @@
    "title": "Quick-fire quiz",
    "short": "Quiz",
    "card": true,
-   "start": 804.6,
-   "end": 873.953,
+   "start": 804.473,
+   "end": 873.826,
    "lines": [
     {
      "id": "intro",
-     "start": 806.4,
-     "end": 810.048,
+     "start": 806.273,
+     "end": 809.921,
      "cap": "Quick-fire quiz! Say each answer out loud before it appears."
     },
     {
      "id": "q1",
-     "start": 810.548,
-     "end": 812.638,
+     "start": 810.421,
+     "end": 812.511,
      "cap": "What's the chemical formula for water?"
     },
     {
      "id": "a1",
-     "start": 817.138,
-     "end": 821.341,
+     "start": 817.011,
+     "end": 821.214,
      "cap": "**H₂O**: two hydrogen atoms bonded to one oxygen atom."
     },
     {
      "id": "q2",
-     "start": 821.841,
-     "end": 824.764,
+     "start": 821.714,
+     "end": 824.637,
      "cap": "Air: is it an element, a compound or a mixture?"
     },
     {
      "id": "a2",
-     "start": 829.264,
-     "end": 832.357,
+     "start": 829.137,
+     "end": 832.23,
      "cap": "A **mixture**. Its gases are mixed, but not bonded."
     },
     {
      "id": "q3",
-     "start": 832.857,
-     "end": 836.121,
+     "start": 832.73,
+     "end": 835.994,
      "cap": "How does an impurity change a substance's melting point?"
     },
     {
      "id": "a3",
-     "start": 840.621,
-     "end": 842.989,
+     "start": 840.494,
+     "end": 842.862,
      "cap": "It **lowers** it, and spreads it over a **range**."
     },
     {
      "id": "q4",
-     "start": 843.489,
-     "end": 846.177,
+     "start": 843.362,
+     "end": 846.05,
      "cap": "Which method separates the different dyes in an ink?"
     },
     {
      "id": "a4",
-     "start": 850.677,
-     "end": 851.872,
+     "start": 850.55,
+     "end": 851.745,
      "cap": "**Chromatography.**"
     },
     {
      "id": "q5",
-     "start": 852.372,
-     "end": 856.318,
+     "start": 852.245,
+     "end": 856.191,
      "cap": "True or false: when sugar dissolves in water, it's destroyed."
     },
     {
      "id": "a5",
-     "start": 860.818,
-     "end": 865.853,
+     "start": 860.691,
+     "end": 865.726,
      "cap": "**False.** Its particles spread out among the water particles, and the mass stays the same."
     },
     {
      "id": "outro",
-     "start": 866.353,
-     "end": 872.753,
+     "start": 866.226,
+     "end": 872.626,
      "cap": "Brilliant work. Now try the Elements, Compounds and Mixtures quiz in your Science Lab, to lock it in."
     }
    ]
   }
  ],
- "total": 873.953
+ "total": 873.826
 }

@@ -349,7 +349,7 @@ export const forces: Topic = {
         id: "forces-q-qa-2",
         question: "Explain, using the idea of a resultant force, what happens to the motion of an object when the forces on it are unbalanced.",
         marks: 2,
-        hint: "Think about the resultant force.",
+        hint: "If the forces do not cancel out, what can happen to the speed and the direction?",
         modelAnswer:
           "When forces are unbalanced there is a resultant force. This resultant force changes the object's motion: it can speed the object up, slow it down, or change its direction.",
         markScheme: [

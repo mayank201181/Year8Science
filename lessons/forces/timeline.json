@@ -42,7 +42,7 @@
    "short": "What is a force?",
    "card": true,
    "start": 28.685,
-   "end": 98.956,
+   "end": 99.02,
    "lines": [
     {
      "id": "push",
@@ -53,61 +53,61 @@
     {
      "id": "see",
      "start": 33.033,
-     "end": 36.361,
-     "cap": "You can't see a force itself, but you can always see what it **does**."
+     "end": 36.425,
+     "cap": "You can't see a force itself, but you can often see what it **does**."
     },
     {
      "id": "does",
-     "start": 36.861,
-     "end": 42.579,
+     "start": 36.925,
+     "end": 42.643,
      "cap": "A force can make something **start** moving, **speed up**, **slow down**, change **direction**, or change **shape**."
     },
     {
      "id": "sssds",
-     "start": 43.079,
-     "end": 48.945,
+     "start": 43.143,
+     "end": 49.009,
      "cap": "Remember those five as **S, S, S, D, S**: Start, Speed up, Slow down, Direction, Shape."
     },
     {
      "id": "newtons",
-     "start": 49.445,
-     "end": 55.141,
+     "start": 49.509,
+     "end": 55.205,
      "cap": "Forces are measured in **newtons**, written **N**, after the scientist **Isaac Newton**."
     },
     {
      "id": "meter",
-     "start": 55.641,
-     "end": 59.204,
+     "start": 55.705,
+     "end": 59.268,
      "cap": "We measure them with a **newtonmeter**, also called a spring balance."
     },
     {
      "id": "apple",
-     "start": 59.704,
-     "end": 66.275,
+     "start": 59.768,
+     "end": 66.339,
      "cap": "A small apple weighs about **1 N**, and a **1 kg** bag of sugar about **10 N**, here on Earth."
     },
     {
      "id": "arrow",
-     "start": 66.775,
-     "end": 72.577,
+     "start": 66.839,
+     "end": 72.641,
      "cap": "A force has a **size** and a **direction**, so we draw it as an **arrow**, pointing the way the force acts."
     },
     {
      "id": "longer",
-     "start": 73.077,
-     "end": 79.221,
+     "start": 73.141,
+     "end": 79.285,
      "cap": "A **longer** arrow means a **bigger** force: a 10 N arrow is twice as long as a 5 N one."
     },
     {
      "id": "contact",
-     "start": 79.721,
-     "end": 89.641,
+     "start": 79.785,
+     "end": 89.705,
      "cap": "Forces come in two families. **Contact forces** act only when objects touch: friction, air resistance, tension, and the normal force from a surface."
     },
     {
      "id": "noncontact",
-     "start": 90.141,
-     "end": 98.056,
+     "start": 90.205,
+     "end": 98.12,
      "cap": "**Non-contact forces** act at a distance: **gravity**, **magnetism**, and **electrostatic** forces, from static electricity."
     }
    ]
@@ -117,61 +117,61 @@
    "title": "Types of force",
    "short": "Types of force",
    "card": true,
-   "start": 98.956,
-   "end": 172.579,
+   "start": 99.02,
+   "end": 172.643,
    "lines": [
     {
      "id": "names",
-     "start": 100.756,
-     "end": 105.193,
+     "start": 100.82,
+     "end": 105.257,
      "cap": "There are lots of named forces, but each one is still just a push or a pull."
     },
     {
      "id": "weight",
-     "start": 105.693,
-     "end": 112.456,
+     "start": 105.757,
+     "end": 112.52,
      "cap": "**Weight** is the pull of **gravity** on an object. It acts straight **down**, towards the centre of the Earth, without touching."
     },
     {
      "id": "friction",
-     "start": 112.956,
-     "end": 119.953,
+     "start": 113.02,
+     "end": 120.017,
      "cap": "**Friction** acts between surfaces that slide, or try to slide, past each other. It always **opposes** the motion."
     },
     {
      "id": "drag",
-     "start": 120.453,
-     "end": 128.645,
+     "start": 120.517,
+     "end": 128.709,
      "cap": "**Air resistance**, or **drag**, is friction from a fluid, like air or water. It opposes motion too, and grows as you go faster."
     },
     {
      "id": "upthrust",
-     "start": 129.145,
-     "end": 137.039,
+     "start": 129.209,
+     "end": 137.103,
      "cap": "**Upthrust** is the upward push from a liquid or gas. It's what makes things **float**: a floating swimmer's weight is balanced by upthrust."
     },
     {
      "id": "tension",
-     "start": 137.539,
-     "end": 142.125,
+     "start": 137.603,
+     "end": 142.189,
      "cap": "**Tension** is the pulling force in a stretched rope, string, cable or spring."
     },
     {
      "id": "normal",
-     "start": 142.625,
-     "end": 150.988,
+     "start": 142.689,
+     "end": 151.052,
      "cap": "The **normal force** is the support push from a surface, at **right angles** to it. A table pushes up on a book; the floor pushes up on your feet."
     },
     {
      "id": "charges",
-     "start": 151.488,
-     "end": 161.429,
+     "start": 151.552,
+     "end": 161.493,
      "cap": "And two more non-contact forces: **magnetic** forces, between magnets and magnetic materials, and **electrostatic** forces, between electric charges."
     },
     {
      "id": "sort",
-     "start": 161.929,
-     "end": 171.679,
+     "start": 161.993,
+     "end": 171.743,
      "cap": "So weight, magnetic and electrostatic forces are **non-contact**, while friction, drag, tension, upthrust and the normal force are **contact** forces."
     }
    ]
@@ -181,73 +181,73 @@
    "title": "Balanced and unbalanced forces",
    "short": "Balanced or not?",
    "card": true,
-   "start": 172.579,
-   "end": 259.124,
+   "start": 172.643,
+   "end": 259.188,
    "lines": [
     {
      "id": "many",
-     "start": 174.379,
-     "end": 182.165,
+     "start": 174.443,
+     "end": 182.229,
      "cap": "Usually, several forces act on an object at once. To predict what happens, add them up, taking their directions into account."
     },
     {
      "id": "resultant",
-     "start": 182.665,
-     "end": 185.951,
+     "start": 182.729,
+     "end": 186.015,
      "cap": "The single overall force is called the **resultant force**."
     },
     {
      "id": "balanced",
-     "start": 186.451,
-     "end": 193.704,
+     "start": 186.515,
+     "end": 193.768,
      "cap": "**Balanced forces** are equal in size but opposite in direction, so they cancel out. The resultant force is **zero**."
     },
     {
      "id": "still",
-     "start": 194.204,
-     "end": 201.436,
+     "start": 194.268,
+     "end": 201.5,
      "cap": "With balanced forces, a still object **stays still**, and a moving object keeps moving at a **constant speed in a straight line**."
     },
     {
      "id": "cruise",
-     "start": 201.936,
-     "end": 212.091,
+     "start": 202.0,
+     "end": 212.155,
      "cap": "So you don't need an overall force to keep something moving, only to **change** its motion. A cruising car's driving force is exactly balanced by friction and drag."
     },
     {
      "id": "unbalanced",
-     "start": 212.591,
-     "end": 218.009,
+     "start": 212.655,
+     "end": 218.073,
      "cap": "**Unbalanced forces** don't cancel, so there's a resultant force, and it **changes the motion**."
     },
     {
      "id": "speeds",
-     "start": 218.509,
-     "end": 227.32,
+     "start": 218.573,
+     "end": 227.384,
      "cap": "Acting in the direction of motion, it **speeds the object up**; acting against the motion, it **slows it down**. It can also **change its direction**."
     },
     {
      "id": "add",
-     "start": 227.82,
-     "end": 235.009,
+     "start": 227.884,
+     "end": 235.073,
      "cap": "To find the resultant along a line, **add** forces acting the same way, and **subtract** forces acting the opposite way."
     },
     {
      "id": "example",
-     "start": 235.509,
-     "end": 243.616,
+     "start": 235.573,
+     "end": 243.68,
      "cap": "A **30 N** push against **12 N** of friction gives 30 − 12 = **18 N** forwards, so the box speeds up."
     },
     {
      "id": "skydiver",
-     "start": 244.516,
-     "end": 249.657,
+     "start": 244.58,
+     "end": 249.721,
      "cap": "A skydiver shows it all. At first, their weight is bigger than the drag, so they **speed up**."
     },
     {
      "id": "terminal",
-     "start": 250.157,
-     "end": 257.624,
+     "start": 250.221,
+     "end": 257.688,
      "cap": "But drag grows with speed, until it **balances** their weight. Then they fall at a steady speed, called **terminal velocity**."
     }
    ]
@@ -257,67 +257,67 @@
    "title": "Mass versus weight",
    "short": "Mass vs weight",
    "card": true,
-   "start": 259.124,
-   "end": 333.503,
+   "start": 259.188,
+   "end": 333.567,
    "lines": [
     {
      "id": "same",
-     "start": 260.924,
-     "end": 265.66,
+     "start": 260.988,
+     "end": 265.724,
      "cap": "In everyday talk, **mass** and **weight** mean the same thing. In physics, they're different."
     },
     {
      "id": "mass",
-     "start": 266.16,
-     "end": 273.243,
+     "start": 266.224,
+     "end": 273.307,
      "cap": "**Mass** is the **amount of matter** in an object. It's measured in **kilograms (kg)**, and it **never changes**, wherever you take it."
     },
     {
      "id": "weight",
-     "start": 273.743,
-     "end": 281.508,
+     "start": 273.807,
+     "end": 281.572,
      "cap": "**Weight** is the **force of gravity** on that mass. It's a force, so it's measured in **newtons (N)**, and it changes if gravity changes."
     },
     {
      "id": "matter",
-     "start": 282.008,
-     "end": 287.405,
+     "start": 282.072,
+     "end": 287.469,
      "cap": "Remember: **Mass is Matter**, in kilograms; **Weight is the Wrench** of gravity, in newtons."
     },
     {
      "id": "formula",
-     "start": 287.905,
-     "end": 294.924,
+     "start": 287.969,
+     "end": 294.988,
      "cap": "**weight = mass × gravitational field strength**, or **W = m × g**. Think: **We Most Go**."
     },
     {
      "id": "g",
-     "start": 295.424,
-     "end": 300.715,
+     "start": 295.488,
+     "end": 300.779,
      "cap": "On Earth, **g** is about **10 N/kg**: more precisely, 9.8."
     },
     {
      "id": "bag",
-     "start": 301.215,
-     "end": 304.969,
+     "start": 301.279,
+     "end": 305.033,
      "cap": "So a **2 kg** bag weighs 2 × 10 = **20 N**."
     },
     {
      "id": "moon",
-     "start": 305.469,
-     "end": 313.064,
+     "start": 305.533,
+     "end": 313.128,
      "cap": "On the **Moon**, g is only about **1.6 N/kg**: about **one sixth** of Earth's, or six times weaker."
     },
     {
      "id": "moonbag",
-     "start": 313.564,
-     "end": 322.353,
+     "start": 313.628,
+     "end": 322.417,
      "cap": "The bag still has a mass of **2 kg**, but it weighs only about **3.2 N**. That's why astronauts bounce around so easily."
     },
     {
      "id": "orbit",
-     "start": 322.853,
-     "end": 332.603,
+     "start": 322.917,
+     "end": 332.667,
      "cap": "And astronauts floating on the Space Station haven't lost their mass, or escaped gravity. They float because they're **falling** around the Earth, along with the station."
     }
    ]
@@ -327,74 +327,74 @@
    "title": "Friction and drag",
    "short": "Friction & drag",
    "card": true,
-   "start": 333.503,
-   "end": 422.995,
+   "start": 333.567,
+   "end": 423.677,
    "lines": [
     {
      "id": "friction",
-     "start": 335.303,
-     "end": 344.817,
+     "start": 335.367,
+     "end": 344.881,
      "cap": "**Friction** acts between two touching surfaces that slide, or try to slide, past each other. It acts **opposite** to the motion, so it slows things down."
     },
     {
      "id": "bumps",
-     "start": 345.317,
-     "end": 351.269,
+     "start": 345.381,
+     "end": 351.333,
      "cap": "Zoom right in, and even smooth-looking surfaces are **rough**. Their tiny bumps catch on each other."
     },
     {
      "id": "drag",
-     "start": 351.769,
-     "end": 361.668,
+     "start": 351.833,
+     "end": 361.732,
      "cap": "**Drag** is friction from a fluid: **air resistance** in air, **water resistance** in water. It gets **bigger the faster you go**, and the bigger the area pushing through."
     },
     {
      "id": "useful",
-     "start": 362.168,
-     "end": 368.291,
+     "start": 362.232,
+     "end": 368.355,
      "cap": "Friction can be **useful**: it lets you **walk** without slipping, lets **tyres grip** the road, and makes **brakes** work."
     },
     {
      "id": "chute",
-     "start": 368.791,
-     "end": 373.121,
+     "start": 368.855,
+     "end": 373.185,
      "cap": "And a **parachute** uses a huge area to make lots of drag, slowing a fall."
     },
     {
      "id": "waste",
-     "start": 373.621,
-     "end": 381.92,
+     "start": 373.685,
+     "end": 381.984,
      "cap": "But friction can be a **nuisance** too: in machines, it **wastes energy as heat** and wears parts out, and drag slows cars and cyclists."
     },
     {
      "id": "reduce",
-     "start": 382.42,
-     "end": 392.681,
+     "start": 382.484,
+     "end": 392.745,
      "cap": "**Reduce** friction with **lubricants** like oil, or with wheels and rollers. Reduce drag by **streamlining**: a smooth, pointed shape the air flows past easily."
     },
     {
      "id": "increase",
-     "start": 393.181,
-     "end": 399.219,
+     "start": 393.245,
+     "end": 399.283,
      "cap": "To **increase** friction, use rougher surfaces, like the **treads** on tyres, or the **studs** on football boots."
     },
     {
      "id": "feather",
-     "start": 399.719,
-     "end": 404.988,
+     "start": 399.783,
+     "end": 405.052,
      "cap": "Now, the feather. It has a big area for its tiny weight, so on Earth, drag holds it back."
     },
     {
      "id": "moon",
-     "start": 405.488,
-     "end": 414.725,
+     "start": 405.552,
+     "end": 414.789,
      "cap": "On the Moon, with no air, there's **no drag**. When the astronaut David Scott dropped the hammer and feather there in 1971, they landed **together**."
     },
     {
      "id": "fall",
-     "start": 415.225,
-     "end": 422.095,
-     "cap": "So without air resistance, **all objects fall at the same rate**. It's drag, not weight, that makes the difference."
+     "start": 415.289,
+     "end": 422.777,
+     "cap": "So without air resistance, **all objects fall at the same rate**. In air, what counts is the drag compared with the weight."
     }
    ]
   },
@@ -403,73 +403,73 @@
    "title": "Speed and distance-time graphs",
    "short": "Speed",
    "card": true,
-   "start": 422.995,
-   "end": 491.473,
+   "start": 423.677,
+   "end": 492.155,
    "lines": [
     {
      "id": "speed",
-     "start": 424.795,
-     "end": 429.189,
+     "start": 425.477,
+     "end": 429.871,
      "cap": "**Speed** tells you how fast something moves: how far it goes in a certain time."
     },
     {
      "id": "formula",
-     "start": 429.689,
-     "end": 432.335,
+     "start": 430.371,
+     "end": 433.017,
      "cap": "**speed = distance ÷ time**"
     },
     {
      "id": "units",
-     "start": 432.835,
-     "end": 441.24,
+     "start": 433.517,
+     "end": 441.922,
      "cap": "With distance in **metres** and time in **seconds**, speed is in **metres per second (m/s)**. You'll also see kilometres per hour, and miles per hour."
     },
     {
      "id": "runner",
-     "start": 441.74,
-     "end": 449.505,
+     "start": 442.422,
+     "end": 450.187,
      "cap": "A runner covers **100 m** in **20 s**. Their speed is 100 ÷ 20 = **5 m/s**."
     },
     {
      "id": "average",
-     "start": 450.005,
-     "end": 457.536,
+     "start": 450.687,
+     "end": 458.218,
      "cap": "Few journeys go at one steady speed, so we often use **average speed**: the **total distance ÷ total time**."
     },
     {
      "id": "car",
-     "start": 458.036,
-     "end": 464.372,
+     "start": 458.718,
+     "end": 465.054,
      "cap": "A car speeds up, slows down and stops at traffic lights, but its average speed sums up the whole trip."
     },
     {
      "id": "graph",
-     "start": 464.872,
-     "end": 470.269,
+     "start": 465.554,
+     "end": 470.951,
      "cap": "A **distance-time graph** pictures a journey: time along the bottom, and distance up the side."
     },
     {
      "id": "flat",
-     "start": 470.769,
-     "end": 477.639,
+     "start": 471.451,
+     "end": 478.321,
      "cap": "A **flat** line means the distance isn't changing: the object is **stationary**. It's not going backwards, just stopped."
     },
     {
      "id": "slope",
-     "start": 478.139,
-     "end": 480.677,
+     "start": 478.821,
+     "end": 481.359,
      "cap": "A straight **sloping** line means a **steady speed**."
     },
     {
      "id": "steep",
-     "start": 481.177,
-     "end": 487.236,
+     "start": 481.859,
+     "end": 487.918,
      "cap": "And the **steeper** the line, the **faster** the speed. In fact, the **gradient**, or steepness, **equals the speed**."
     },
     {
      "id": "frozen",
-     "start": 487.736,
-     "end": 490.573,
+     "start": 488.418,
+     "end": 491.255,
      "cap": "Remember: **Steeper is Speedier, Flat is Frozen**."
     }
    ]
@@ -479,67 +479,67 @@
    "title": "Hooke's law and springs",
    "short": "Springs",
    "card": true,
-   "start": 491.473,
-   "end": 561.089,
+   "start": 492.155,
+   "end": 561.771,
    "lines": [
     {
      "id": "stretch",
-     "start": 493.273,
-     "end": 497.049,
+     "start": 493.955,
+     "end": 497.731,
      "cap": "Pull on a spring, and it stretches. Let go, and it springs back."
     },
     {
      "id": "extension",
-     "start": 497.549,
-     "end": 502.669,
+     "start": 498.231,
+     "end": 503.351,
      "cap": "The amount it gets longer is its **extension**: the **new length minus the original length**."
     },
     {
      "id": "example",
-     "start": 503.169,
-     "end": 508.801,
+     "start": 503.851,
+     "end": 509.483,
      "cap": "A **10 cm** spring stretched to **13 cm** has an extension of **3 cm**."
     },
     {
      "id": "law",
-     "start": 509.301,
-     "end": 514.123,
+     "start": 509.983,
+     "end": 514.805,
      "cap": "**Hooke's law** says that the **extension** of a spring is **proportional** to the **force** stretching it."
     },
     {
      "id": "double",
-     "start": 514.623,
-     "end": 520.831,
+     "start": 515.305,
+     "end": 521.513,
      "cap": "Proportional means **double the force, double the extension**. Treble the force, and the extension trebles."
     },
     {
      "id": "graph",
-     "start": 521.331,
-     "end": 525.853,
+     "start": 522.013,
+     "end": 526.535,
      "cap": "So a graph of force against extension is a **straight line** through the origin."
     },
     {
      "id": "limit",
-     "start": 526.353,
-     "end": 533.777,
+     "start": 527.035,
+     "end": 534.459,
      "cap": "But only up to the **elastic limit**. Below it, the spring is elastic: it goes back to its original length when you let go."
     },
     {
      "id": "past",
-     "start": 534.277,
-     "end": 541.723,
+     "start": 534.959,
+     "end": 542.405,
      "cap": "Stretch it **past the elastic limit**, and the line curves away. The spring is **permanently stretched**, and won't go back to its shape."
     },
     {
      "id": "meter",
-     "start": 542.623,
-     "end": 549.791,
+     "start": 543.305,
+     "end": 550.473,
      "cap": "That's how a **newtonmeter** works: each newton stretches its spring by the same amount, so its scale has **evenly spaced** marks."
     },
     {
      "id": "home",
-     "start": 550.291,
-     "end": 560.189,
+     "start": 550.973,
+     "end": 560.871,
      "cap": "Make your own: hang a cup from a soft spring or a rubber band, add coins one at a time, and measure the stretch. Equal coins should add roughly equal stretches."
     }
    ]
@@ -549,67 +549,67 @@
    "title": "Moments: the turning effect",
    "short": "Moments",
    "card": true,
-   "start": 561.089,
-   "end": 632.711,
+   "start": 561.771,
+   "end": 633.393,
    "lines": [
     {
      "id": "turn",
-     "start": 562.889,
-     "end": 568.415,
+     "start": 563.571,
+     "end": 569.097,
      "cap": "Forces can also make things **turn** around a **pivot**, like a door on its hinges, or a seesaw."
     },
     {
      "id": "moment",
-     "start": 568.915,
-     "end": 574.397,
+     "start": 569.597,
+     "end": 575.079,
      "cap": "This turning effect is called a **moment**: **moment = force × distance from the pivot**."
     },
     {
      "id": "right",
-     "start": 574.897,
-     "end": 581.276,
+     "start": 575.579,
+     "end": 581.958,
      "cap": "The distance is measured from the pivot, at **right angles** to the force. Moments are measured in **newton metres (N m)**."
     },
     {
      "id": "bigger",
-     "start": 581.776,
-     "end": 585.787,
+     "start": 582.458,
+     "end": 586.469,
      "cap": "So a force turns more if it's **bigger**, or if it acts **further from the pivot**."
     },
     {
      "id": "spanner",
-     "start": 586.287,
-     "end": 592.964,
+     "start": 586.969,
+     "end": 593.646,
      "cap": "That's why a **long spanner** loosens a tight bolt more easily, and why door handles are placed far from the hinges."
     },
     {
      "id": "door",
-     "start": 593.464,
-     "end": 599.501,
+     "start": 594.146,
+     "end": 600.183,
      "cap": "Try it: push a door open near its hinges, then near the handle. Near the hinges, it's much harder!"
     },
     {
      "id": "levers",
-     "start": 600.001,
-     "end": 605.612,
+     "start": 600.683,
+     "end": 606.294,
      "cap": "**Levers**, like crowbars, seesaws and wheelbarrows, use this idea to make jobs easier."
     },
     {
      "id": "balance",
-     "start": 606.112,
-     "end": 613.707,
+     "start": 606.794,
+     "end": 614.389,
      "cap": "A seesaw **balances** when the moments are equal: **force × distance** on one side equals **force × distance** on the other."
     },
     {
      "id": "kids",
-     "start": 614.207,
-     "end": 624.297,
+     "start": 614.889,
+     "end": 624.979,
      "cap": "So a lighter child sitting further out can balance a heavier one near the middle: **300 N** at **2 m** balances **600 N** at **1 m**."
     },
     {
      "id": "myth",
-     "start": 625.197,
-     "end": 631.811,
+     "start": 625.879,
+     "end": 632.493,
      "cap": "A bigger force doesn't always win: a small force far from the pivot can turn more than a big force close to it."
     }
    ]
@@ -619,73 +619,73 @@
    "title": "Pressure",
    "short": "Pressure",
    "card": true,
-   "start": 632.711,
-   "end": 715.867,
+   "start": 633.393,
+   "end": 716.549,
    "lines": [
     {
      "id": "what",
-     "start": 634.511,
-     "end": 638.223,
+     "start": 635.193,
+     "end": 638.905,
      "cap": "**Pressure** tells you how concentrated a force is on a surface."
     },
     {
      "id": "formula",
-     "start": 638.723,
-     "end": 641.219,
+     "start": 639.405,
+     "end": 641.901,
      "cap": "**pressure = force ÷ area**"
     },
     {
      "id": "units",
-     "start": 641.719,
-     "end": 648.993,
+     "start": 642.401,
+     "end": 649.675,
      "cap": "Force is in newtons and area in square metres, so pressure is in **newtons per square metre (N/m²)**, also called **pascals (Pa)**."
     },
     {
      "id": "example",
-     "start": 649.493,
-     "end": 656.832,
+     "start": 650.175,
+     "end": 657.514,
      "cap": "So **100 N** pressing on **2 m²** gives 100 ÷ 2 = **50 N/m²**."
     },
     {
      "id": "same",
-     "start": 657.332,
-     "end": 663.049,
+     "start": 658.014,
+     "end": 663.731,
      "cap": "The **same force** gives a **bigger pressure** on a **smaller area**, and a smaller pressure on a larger area."
     },
     {
      "id": "sharp",
-     "start": 663.549,
-     "end": 672.317,
+     "start": 664.231,
+     "end": 672.999,
      "cap": "That's why **sharp** knives, pins and nails work: a tiny area turns an ordinary force into a huge pressure, which cuts or pierces."
     },
     {
      "id": "myth",
-     "start": 672.817,
-     "end": 680.007,
+     "start": 673.499,
+     "end": 680.689,
      "cap": "So a sharp knife doesn't cut better because you push harder. The same force on a smaller area gives a much higher pressure."
     },
     {
      "id": "wide",
-     "start": 680.507,
-     "end": 688.272,
+     "start": 681.189,
+     "end": 688.954,
      "cap": "And it's why **wide** snowshoes, skis and tractor tyres stop you sinking: a large area spreads the force into a small pressure."
     },
     {
      "id": "camel",
-     "start": 688.772,
-     "end": 697.156,
+     "start": 689.454,
+     "end": 697.838,
      "cap": "A camel weighs far more than a person, yet its wide, flat feet barely sink into soft sand, while a stiletto heel sinks into a lawn."
     },
     {
      "id": "pin",
-     "start": 697.656,
-     "end": 707.64,
+     "start": 698.338,
+     "end": 708.322,
      "cap": "Try it, with an adult's help: one drawing pin pops a balloon with a gentle push, but spread the same push over lots of pins, and the balloon often survives."
     },
     {
      "id": "pares",
-     "start": 708.14,
-     "end": 714.967,
+     "start": 708.822,
+     "end": 715.649,
      "cap": "Remember: **Moments multiply, Pressure pares down**: force × distance, but force ÷ area."
     }
    ]
@@ -695,73 +695,73 @@
    "title": "Recap: memory hooks and exam traps",
    "short": "Recap",
    "card": true,
-   "start": 715.867,
-   "end": 772.868,
+   "start": 716.549,
+   "end": 773.55,
    "lines": [
     {
      "id": "lock",
-     "start": 717.667,
-     "end": 719.011,
+     "start": 718.349,
+     "end": 719.693,
      "cap": "Let's lock it all in."
     },
     {
      "id": "sssds",
-     "start": 719.511,
-     "end": 723.415,
+     "start": 720.193,
+     "end": 724.097,
      "cap": "**Start, Speed up, Slow down, Direction, Shape**: what a force can do."
     },
     {
      "id": "matter",
-     "start": 723.915,
-     "end": 731.893,
+     "start": 724.597,
+     "end": 732.575,
      "cap": "**Mass is Matter**, in kilograms; **Weight is the Wrench** of gravity, in newtons. And **We Most Go**: W = m × g."
     },
     {
      "id": "steeper",
-     "start": 732.393,
-     "end": 736.255,
+     "start": 733.075,
+     "end": 736.937,
      "cap": "**Steeper is Speedier, Flat is Frozen**, on a distance-time graph."
     },
     {
      "id": "moments",
-     "start": 736.755,
-     "end": 739.187,
+     "start": 737.437,
+     "end": 739.869,
      "cap": "**Moments multiply, Pressure pares down.**"
     },
     {
      "id": "traps",
-     "start": 739.687,
-     "end": 741.948,
+     "start": 740.369,
+     "end": 742.63,
      "cap": "Now, five exam traps to avoid."
     },
     {
      "id": "t1",
-     "start": 742.448,
-     "end": 746.373,
+     "start": 743.13,
+     "end": 747.055,
      "cap": "One: mass is in **kilograms**, but weight is a force, in **newtons**."
     },
     {
      "id": "t2",
-     "start": 746.873,
-     "end": 753.935,
+     "start": 747.555,
+     "end": 754.617,
      "cap": "Two: with **balanced** forces, a moving object keeps a **steady speed**. It doesn't need an overall forward force."
     },
     {
      "id": "t3",
-     "start": 754.435,
-     "end": 759.213,
+     "start": 755.117,
+     "end": 759.895,
      "cap": "Three: friction and drag always **oppose** motion, and drag **grows** with speed."
     },
     {
      "id": "t4",
-     "start": 759.713,
-     "end": 767.735,
+     "start": 760.395,
+     "end": 768.417,
      "cap": "Four: speed = distance **÷** time, and pressure = force **÷** area. Divide, don't multiply!"
     },
     {
      "id": "t5",
-     "start": 768.235,
-     "end": 771.968,
+     "start": 768.917,
+     "end": 772.65,
      "cap": "Five: a spring only obeys Hooke's law up to its **elastic limit**."
     }
    ]
@@ -771,83 +771,83 @@
    "title": "Quick-fire quiz",
    "short": "Quiz",
    "card": true,
-   "start": 772.868,
-   "end": 841.581,
+   "start": 773.55,
+   "end": 842.263,
    "lines": [
     {
      "id": "intro",
-     "start": 774.668,
-     "end": 778.316,
+     "start": 775.35,
+     "end": 778.998,
      "cap": "Quick-fire quiz! Say each answer out loud before it appears."
     },
     {
      "id": "q1",
-     "start": 778.816,
-     "end": 780.373,
+     "start": 779.498,
+     "end": 781.055,
      "cap": "What is the unit of force?"
     },
     {
      "id": "a1",
-     "start": 784.873,
-     "end": 785.769,
+     "start": 785.555,
+     "end": 786.451,
      "cap": "The **newton**, N."
     },
     {
      "id": "q2",
-     "start": 786.269,
-     "end": 791.389,
+     "start": 786.951,
+     "end": 792.071,
      "cap": "A box slides at a steady speed in a straight line. What can you say about the forces on it?"
     },
     {
      "id": "a2",
-     "start": 795.889,
-     "end": 798.513,
+     "start": 796.571,
+     "end": 799.195,
      "cap": "They're **balanced**: the resultant force is **zero**."
     },
     {
      "id": "q3",
-     "start": 799.013,
-     "end": 802.725,
+     "start": 799.695,
+     "end": 803.407,
      "cap": "A bag has a mass of 3 kg. What is its weight on Earth?"
     },
     {
      "id": "a3",
-     "start": 807.225,
-     "end": 809.359,
+     "start": 807.907,
+     "end": 810.041,
      "cap": "**30 N**: 3 × 10."
     },
     {
      "id": "q4",
-     "start": 809.859,
-     "end": 815.128,
+     "start": 810.541,
+     "end": 815.81,
      "cap": "A cyclist rides 200 m in 25 s. What is their average speed?"
     },
     {
      "id": "a4",
-     "start": 819.628,
-     "end": 823.361,
+     "start": 820.31,
+     "end": 824.043,
      "cap": "**8 m/s**: 200 ÷ 25."
     },
     {
      "id": "q5",
-     "start": 823.861,
-     "end": 826.528,
+     "start": 824.543,
+     "end": 827.21,
      "cap": "Why does a sharp knife cut better than a blunt one?"
     },
     {
      "id": "a5",
-     "start": 831.028,
-     "end": 834.569,
+     "start": 831.71,
+     "end": 835.251,
      "cap": "Its tiny area gives a much **higher pressure** for the same force."
     },
     {
      "id": "outro",
-     "start": 835.069,
-     "end": 840.381,
+     "start": 835.751,
+     "end": 841.063,
      "cap": "Brilliant work. Now try the Forces & Motion quiz in your Science Lab, to lock it in."
     }
    ]
   }
  ],
- "total": 841.581
+ "total": 842.263
 }

@@ -18,7 +18,7 @@ export const periodicTableExtras: TopicExtras = {
       title: "The Magnet Metal Hunt",
       emoji: "🧲",
       materials: [
-        "A fridge magnet or any strong magnet",
+        "A fridge magnet or a bar magnet (not small super-strong magnets, which can cause serious injuries if swallowed)",
         "A coin, a paperclip, a steel spoon, aluminium foil, a piece of copper wire",
         "A small bowl of mixed metal bits to test",
       ],

@@ -52,7 +52,7 @@ export const chemicalReactionsExtras: TopicExtras = {
       science:
         "Iron in the steel reacts slowly with oxygen and water to form iron oxide — rust. It is the same kind of reaction as burning, but thousands of times slower, so it gives off heat too gently to feel. Rust is a new substance, flaky and orange, totally unlike the shiny metal you started with.",
       safety:
-        "Steel wool has sharp tiny fibres — handle it carefully and wash your hands afterwards. Do not use the soapy cleaning kind.",
+        "Steel wool has sharp tiny fibres — wear rubber gloves to squeeze it, and wash your hands afterwards. Keep it away from flames and batteries, because fine steel wool can catch fire. Do not use the soapy cleaning kind.",
     },
   ],
   bonusDiagrams: [

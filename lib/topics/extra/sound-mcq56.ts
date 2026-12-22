@@ -322,7 +322,7 @@ export const soundExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 1,
         hint: "Recall which frequency band sits below human hearing and which natural events produce it.",
         explanation:
-          "Earthquakes, volcanoes and large storms emit powerful infrasound (below 20 Hz) that travels vast distances and can be picked up by sensitive detectors for early warnings. Students often confuse infrasound with ultrasound (>20,000 Hz) or think it travels at light speed through space like radio waves.",
+          "Earthquakes, volcanoes and large storms emit powerful infrasound (below 20 Hz) that travels vast distances and can be picked up by sensitive detectors, which can help warn of eruptions. Students often confuse infrasound with ultrasound (>20,000 Hz) or think it travels at light speed through space like radio waves.",
         guideRef: "infrasound",
       },
     ],

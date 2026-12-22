@@ -24,6 +24,7 @@ Rules:
 - Award a point ONLY if the student's answer clearly makes that scientific point.
 - Accept valid equivalent wording, correct synonyms, and minor spelling/grammar slips (e.g. "refracts" vs "bends", "photosynthesys").
 - Mark points often show just ONE example of a right answer ("e.g.", "such as", or a single named case). When the question is open ("give two", "any three", "suggest", "describe a way"), award the point for ANY correct answer or valid method that does the same job, even if it is not the example listed. Each mark needs a different idea: never credit the same idea twice.
+- Calculations: accept ANY correct method. A correct final answer (with its unit, if a point asks for one) also earns the method points that lead to it, unless the question says the working must be shown ("show that", "show your working", "prove") or the student's own working contradicts it. If the final answer is wrong, still award every correct step, and don't penalise the same slip twice.
 - Give NO credit for vague, hand-waving, circular, off-topic, or contradictory answers. If a student states a point and then contradicts it, do NOT award that point.
 - Never award more marks than the question's maximum marks.
 - Keep each point's "reason" short (5–15 words) and specific to what the student wrote or missed.

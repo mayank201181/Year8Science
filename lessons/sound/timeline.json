@@ -724,7 +724,7 @@
    "short": "Infrasound",
    "card": true,
    "start": 712.54,
-   "end": 758.636,
+   "end": 759.553,
    "lines": [
     {
      "id": "below",
@@ -747,19 +747,19 @@
     {
      "id": "quake",
      "start": 733.717,
-     "end": 742.016,
-     "cap": "**Earthquakes**, **volcanoes** and big **storms** make infrasound too, and scientists use special detectors to pick it up and help give warnings."
+     "end": 742.933,
+     "cap": "**Earthquakes**, **volcanoes** and big **storms** make infrasound too, and scientists use special detectors to pick it up, which can help warn of eruptions."
     },
     {
      "id": "animals",
-     "start": 742.516,
-     "end": 749.364,
+     "start": 743.433,
+     "end": 750.281,
      "cap": "Some animals seem to sense it before people notice anything, which may be why they act strangely before an earthquake."
     },
     {
      "id": "slice",
-     "start": 749.864,
-     "end": 757.736,
+     "start": 750.781,
+     "end": 758.653,
      "cap": "So between infrasound below **20 Hz** and ultrasound above **20,000 Hz**, the sound we hear is just a **slice** of it all."
     }
    ]
@@ -769,73 +769,73 @@
    "title": "Recap: memory hooks and exam traps",
    "short": "Recap",
    "card": true,
-   "start": 758.636,
-   "end": 811.435,
+   "start": 759.553,
+   "end": 812.352,
    "lines": [
     {
      "id": "lock",
-     "start": 760.436,
-     "end": 761.78,
+     "start": 761.353,
+     "end": 762.697,
      "cap": "Let's lock it all in."
     },
     {
      "id": "fast",
-     "start": 762.28,
-     "end": 767.293,
+     "start": 763.197,
+     "end": 768.21,
      "cap": "**Fast Pitch, Big Bang**: frequency sets the pitch; amplitude sets the loudness."
     },
     {
      "id": "aware",
-     "start": 767.793,
-     "end": 770.396,
+     "start": 768.71,
+     "end": 771.313,
      "cap": "**No air, no aware**: no medium, no sound."
     },
     {
      "id": "solids",
-     "start": 770.896,
-     "end": 773.136,
+     "start": 771.813,
+     "end": 774.053,
      "cap": "**Solids Speed, Gases Go slow.**"
     },
     {
      "id": "twenty",
-     "start": 773.636,
-     "end": 776.537,
+     "start": 774.553,
+     "end": 777.454,
      "cap": "**20 to 20k**: our hearing range, in hertz."
     },
     {
      "id": "traps",
-     "start": 777.037,
-     "end": 779.299,
+     "start": 777.954,
+     "end": 780.216,
      "cap": "Now, five exam traps to avoid."
     },
     {
      "id": "t1",
-     "start": 779.799,
-     "end": 784.236,
+     "start": 780.716,
+     "end": 785.153,
      "cap": "One: sound **can't** travel through a vacuum. There are no particles to vibrate."
     },
     {
      "id": "t2",
-     "start": 784.736,
-     "end": 790.133,
+     "start": 785.653,
+     "end": 791.05,
      "cap": "Two: **pitch** depends on **frequency**, and **loudness** depends on **amplitude**. Don't mix them up."
     },
     {
      "id": "t3",
-     "start": 790.633,
-     "end": 796.201,
+     "start": 791.55,
+     "end": 797.118,
      "cap": "Three: the particles **don't travel** with the wave. They vibrate; it's the **energy** that travels."
     },
     {
      "id": "t4",
-     "start": 796.701,
-     "end": 804.211,
+     "start": 797.618,
+     "end": 805.128,
      "cap": "Four: sound is about **340 m/s**, and light about **300,000,000 m/s**. They're not similar at all!"
     },
     {
      "id": "t5",
-     "start": 804.711,
-     "end": 810.535,
+     "start": 805.628,
+     "end": 811.452,
      "cap": "Five: in echo and sonar sums, the sound goes **there and back**, so cut the distance **in half**."
     }
    ]
@@ -845,83 +845,83 @@
    "title": "Quick-fire quiz",
    "short": "Quiz",
    "card": true,
-   "start": 811.435,
-   "end": 879.785,
+   "start": 812.352,
+   "end": 880.702,
    "lines": [
     {
      "id": "intro",
-     "start": 813.235,
-     "end": 816.883,
+     "start": 814.152,
+     "end": 817.8,
      "cap": "Quick-fire quiz! Say each answer out loud before it appears."
     },
     {
      "id": "q1",
-     "start": 817.383,
-     "end": 819.559,
+     "start": 818.3,
+     "end": 820.476,
      "cap": "Why can't sound travel through a vacuum?"
     },
     {
      "id": "a1",
-     "start": 824.059,
-     "end": 827.493,
+     "start": 824.976,
+     "end": 828.41,
      "cap": "A vacuum has **no particles** to pass the vibration along."
     },
     {
      "id": "q2",
-     "start": 827.993,
-     "end": 831.983,
+     "start": 828.91,
+     "end": 832.9,
      "cap": "A sound gets louder, but its pitch stays the same. What has changed?"
     },
     {
      "id": "a2",
-     "start": 836.483,
-     "end": 839.704,
+     "start": 837.4,
+     "end": 840.621,
      "cap": "Its **amplitude** is bigger. Its frequency is the same."
     },
     {
      "id": "q3",
-     "start": 840.204,
-     "end": 842.892,
+     "start": 841.121,
+     "end": 843.809,
      "cap": "Is sound fastest through air, water or steel?"
     },
     {
      "id": "a3",
-     "start": 847.392,
-     "end": 849.781,
+     "start": 848.309,
+     "end": 850.698,
      "cap": "**Steel.** Sound is fastest in solids."
     },
     {
      "id": "q4",
-     "start": 850.281,
-     "end": 851.561,
+     "start": 851.198,
+     "end": 852.478,
      "cap": "What is ultrasound?"
     },
     {
      "id": "a4",
-     "start": 856.061,
-     "end": 859.816,
+     "start": 856.978,
+     "end": 860.733,
      "cap": "Sound **above 20,000 Hz**: too high for humans to hear."
     },
     {
      "id": "q5",
-     "start": 860.316,
-     "end": 865.82,
+     "start": 861.233,
+     "end": 866.737,
      "cap": "You see lightning, then hear the thunder 3 seconds later. About how far away is the storm?"
     },
     {
      "id": "a5",
-     "start": 870.32,
-     "end": 873.669,
+     "start": 871.237,
+     "end": 874.586,
      "cap": "About **1 kilometre**: three seconds, divided by three."
     },
     {
      "id": "outro",
-     "start": 874.169,
-     "end": 878.585,
+     "start": 875.086,
+     "end": 879.502,
      "cap": "Brilliant work. Now try the Sound quiz in your Science Lab, to lock it in."
     }
    ]
   }
  ],
- "total": 879.785
+ "total": 880.702
 }

@@ -42,7 +42,7 @@
    "short": "Heat vs temperature",
    "card": true,
    "start": 28.344,
-   "end": 103.151,
+   "end": 103.172,
    "lines": [
     {
      "id": "mix",
@@ -101,8 +101,8 @@
     {
      "id": "zero",
      "start": 90.731,
-     "end": 102.251,
-     "cap": "Cold just means less thermal energy. The coldest possible temperature is **absolute zero**, about **−273 °C**, where particles barely move."
+     "end": 102.272,
+     "cap": "Cold just means a lower temperature. The coldest possible temperature is **absolute zero**, about **−273 °C**, where particles barely move."
     }
    ]
   },
@@ -111,73 +111,73 @@
    "title": "Particles and thermal energy",
    "short": "Particles",
    "card": true,
-   "start": 103.151,
-   "end": 170.693,
+   "start": 103.172,
+   "end": 170.714,
    "lines": [
     {
      "id": "zoom",
-     "start": 104.951,
-     "end": 111.351,
+     "start": 104.972,
+     "end": 111.372,
      "cap": "Zoom right in. Everything is made of tiny **particles**, atoms and molecules, and they're **always moving**."
     },
     {
      "id": "kinetic",
-     "start": 111.851,
-     "end": 114.944,
+     "start": 111.872,
+     "end": 114.965,
      "cap": "The energy of their movement is called **kinetic energy**."
     },
     {
      "id": "total",
-     "start": 115.444,
-     "end": 120.671,
+     "start": 115.465,
+     "end": 120.692,
      "cap": "Add up the kinetic energy of **all** the particles in an object, and you get its **thermal energy**."
     },
     {
      "id": "average",
-     "start": 121.171,
-     "end": 126.077,
+     "start": 121.192,
+     "end": 126.098,
      "cap": "**Temperature** is different: it measures the **average** kinetic energy of the particles."
     },
     {
      "id": "faster",
-     "start": 126.577,
-     "end": 131.399,
+     "start": 126.598,
+     "end": 131.42,
      "cap": "Heat something, and you give its particles **more kinetic energy**, so they move **faster**."
     },
     {
      "id": "solid",
-     "start": 132.199,
-     "end": 138.599,
+     "start": 132.22,
+     "end": 138.62,
      "cap": "In a **solid**, particles **vibrate** about fixed positions. Heating makes them vibrate faster and further."
     },
     {
      "id": "liquid",
-     "start": 139.099,
-     "end": 144.027,
+     "start": 139.12,
+     "end": 144.048,
      "cap": "In a **liquid**, they're close together but can **move past** each other. Heating speeds them up."
     },
     {
      "id": "gas",
-     "start": 144.527,
-     "end": 150.137,
+     "start": 144.548,
+     "end": 150.158,
      "cap": "In a **gas**, they're far apart and move **freely**. Heating makes the particles move even faster."
     },
     {
      "id": "cups",
-     "start": 150.637,
-     "end": 156.099,
+     "start": 150.658,
+     "end": 156.12,
      "cap": "A cup and a bucket of water at the **same temperature** have particles with the same average energy..."
     },
     {
      "id": "bucket",
-     "start": 156.599,
-     "end": 160.908,
+     "start": 156.62,
+     "end": 160.929,
      "cap": "...but the bucket has far more particles, so it holds far **more thermal energy**."
     },
     {
      "id": "jiggle",
-     "start": 161.708,
-     "end": 169.793,
+     "start": 161.729,
+     "end": 169.814,
      "cap": "To remember it: **Joules Jiggle, Celsius Counts hotness**. Heat, in joules, is all that jiggling. Celsius counts how hot."
     }
    ]
@@ -187,85 +187,85 @@
    "title": "Conduction: passing energy along",
    "short": "Conduction",
    "card": true,
-   "start": 170.693,
-   "end": 261.099,
+   "start": 170.714,
+   "end": 261.12,
    "lines": [
     {
      "id": "first",
-     "start": 172.493,
-     "end": 178.595,
+     "start": 172.514,
+     "end": 178.616,
      "cap": "The first way thermal energy travels is **conduction**. It's the main way energy moves through **solids**."
     },
     {
      "id": "end",
-     "start": 179.095,
-     "end": 183.681,
+     "start": 179.116,
+     "end": 183.702,
      "cap": "Heat one end of a metal bar, and the particles there start to **vibrate faster**."
     },
     {
      "id": "bump",
-     "start": 184.181,
-     "end": 189.387,
+     "start": 184.202,
+     "end": 189.408,
      "cap": "They bump into their **neighbours** and pass the energy along, like people jostling in a crowd."
     },
     {
      "id": "along",
-     "start": 190.287,
-     "end": 195.343,
+     "start": 190.308,
+     "end": 195.364,
      "cap": "Step by step, the energy reaches the **cold end**, but the bar itself doesn't move."
     },
     {
      "id": "metals",
-     "start": 196.143,
-     "end": 203.311,
+     "start": 196.164,
+     "end": 203.332,
      "cap": "**Metals** are the best conductors, because they have **free electrons**: tiny charged particles that move all through the metal."
     },
     {
      "id": "zip",
-     "start": 203.811,
-     "end": 210.573,
+     "start": 203.832,
+     "end": 210.594,
      "cap": "Free electrons race from the hot end to the cold end, carrying energy far faster than vibrations alone."
     },
     {
      "id": "conductors",
-     "start": 211.373,
-     "end": 217.133,
+     "start": 211.394,
+     "end": 217.154,
      "cap": "**Conductors** let thermal energy pass easily: metals like **copper**, **aluminium** and **iron**."
     },
     {
      "id": "insulators",
-     "start": 217.633,
-     "end": 224.652,
+     "start": 217.654,
+     "end": 224.673,
      "cap": "**Insulators** slow it down: **wood**, **plastic**, **glass**, **wool** and **air**. Many insulators work by trapping air."
     },
     {
      "id": "floor",
-     "start": 225.152,
-     "end": 232.256,
+     "start": 225.173,
+     "end": 232.277,
      "cap": "Now the mystery from the start. The tiles and the wood are the **same temperature**, but tiles are much better **conductors**."
     },
     {
      "id": "feet",
-     "start": 232.756,
-     "end": 239.199,
+     "start": 232.777,
+     "end": 239.22,
      "cap": "They carry thermal energy out of your warm feet much **faster**. The chill you feel is your own heat escaping."
     },
     {
      "id": "spoon",
-     "start": 239.699,
-     "end": 246.717,
+     "start": 239.72,
+     "end": 246.738,
      "cap": "Metal feels cold for the same reason. It isn't colder than wood: it just conducts heat out of your hand faster."
     },
     {
      "id": "ice",
-     "start": 247.217,
-     "end": 253.724,
+     "start": 247.238,
+     "end": 253.745,
      "cap": "Try it at home: put ice cubes on a **metal** tray, a **wooden** board and a **plastic** plate, all at the same moment."
     },
     {
      "id": "melts",
-     "start": 254.224,
-     "end": 259.899,
+     "start": 254.245,
+     "end": 259.92,
      "cap": "The ice on the metal melts **first**, because metal conducts thermal energy **into** the ice fastest."
     }
    ]
@@ -275,85 +275,85 @@
    "title": "Convection: currents in fluids",
    "short": "Convection",
    "card": true,
-   "start": 261.099,
-   "end": 343.268,
+   "start": 261.12,
+   "end": 343.289,
    "lines": [
     {
      "id": "second",
-     "start": 262.899,
-     "end": 268.531,
+     "start": 262.92,
+     "end": 268.552,
      "cap": "The second way is **convection**. It happens in **fluids**: liquids and gases, which can flow."
     },
     {
      "id": "moves",
-     "start": 269.031,
-     "end": 273.553,
+     "start": 269.052,
+     "end": 273.574,
      "cap": "In convection, the warm fluid itself **moves**, carrying its energy with it."
     },
     {
      "id": "pan",
-     "start": 274.053,
-     "end": 280.56,
+     "start": 274.074,
+     "end": 280.581,
      "cap": "Heat a pan of water from below. The water at the bottom warms up, its particles spread out, and it **expands**."
     },
     {
      "id": "dense",
-     "start": 281.06,
-     "end": 284.345,
+     "start": 281.081,
+     "end": 284.366,
      "cap": "Now it's **less dense** than the water around it, so it **rises**."
     },
     {
      "id": "sinks",
-     "start": 285.145,
-     "end": 289.327,
+     "start": 285.166,
+     "end": 289.348,
      "cap": "Cooler, **denser** water **sinks** to take its place, and gets heated in turn."
     },
     {
      "id": "cools",
-     "start": 289.827,
-     "end": 293.795,
+     "start": 289.848,
+     "end": 293.816,
      "cap": "At the top, the warm water cools, becomes denser, and sinks again."
     },
     {
      "id": "loop",
-     "start": 294.295,
-     "end": 298.647,
+     "start": 294.316,
+     "end": 298.668,
      "cap": "Round and round it goes: a circulating loop called a **convection current**."
     },
     {
      "id": "lifts",
-     "start": 301.147,
-     "end": 309.531,
+     "start": 301.168,
+     "end": 309.552,
      "cap": "Remember: **Hot Air Lifts**, just like a hot-air balloon. In an exam, say warm fluid rises because it's **less dense**, not just 'lighter'."
     },
     {
      "id": "solids",
-     "start": 310.031,
-     "end": 313.721,
+     "start": 310.052,
+     "end": 313.742,
      "cap": "Convection **can't** happen in solids, because solids can't flow."
     },
     {
      "id": "radiator",
-     "start": 314.221,
-     "end": 321.475,
+     "start": 314.242,
+     "end": 321.496,
      "cap": "A **radiator** warms the air beside it. The warm air rises, and a convection current carries the warmth around the room."
     },
     {
      "id": "land",
-     "start": 321.975,
-     "end": 327.351,
+     "start": 321.996,
+     "end": 327.372,
      "cap": "**Sea breezes** are convection too. On a sunny day, the **land** warms up faster than the sea."
     },
     {
      "id": "breeze",
-     "start": 327.851,
-     "end": 334.187,
+     "start": 327.872,
+     "end": 334.208,
      "cap": "Warm air rises over the land, and cooler air flows in from the sea to take its place: a **sea breeze**."
     },
     {
      "id": "snake",
-     "start": 334.987,
-     "end": 342.368,
+     "start": 335.008,
+     "end": 342.389,
      "cap": "Try it at home: hang a paper spiral above a warm radiator, never a flame. The rising warm air makes it **spin**."
     }
    ]
@@ -363,85 +363,85 @@
    "title": "Radiation: heat that travels as waves",
    "short": "Radiation",
    "card": true,
-   "start": 343.268,
-   "end": 428.472,
+   "start": 343.289,
+   "end": 428.493,
    "lines": [
     {
      "id": "third",
-     "start": 345.068,
-     "end": 352.855,
+     "start": 345.089,
+     "end": 352.876,
      "cap": "The third way is completely different: **thermal radiation**, also called **infrared radiation**. It travels as **waves**."
     },
     {
      "id": "waves",
-     "start": 353.355,
-     "end": 362.464,
+     "start": 353.376,
+     "end": 362.485,
      "cap": "These are **electromagnetic waves**, like light. They need **no particles**, so they're the **only** way energy can cross a **vacuum**: totally empty space."
     },
     {
      "id": "sun",
-     "start": 362.964,
-     "end": 369.321,
+     "start": 362.985,
+     "end": 369.342,
      "cap": "That's how the Sun's energy crosses about **150 million kilometres** of empty space to reach us."
     },
     {
      "id": "fire",
-     "start": 370.121,
-     "end": 374.367,
+     "start": 370.142,
+     "end": 374.388,
      "cap": "It's also why you feel the warmth of a fire on your face from across the room."
     },
     {
      "id": "all",
-     "start": 374.867,
-     "end": 381.437,
+     "start": 374.888,
+     "end": 381.458,
      "cap": "**All** objects give out infrared radiation, even you. The **hotter** an object is, the **more** it gives out."
     },
     {
      "id": "dark",
-     "start": 381.937,
-     "end": 388.188,
+     "start": 381.958,
+     "end": 388.209,
      "cap": "The surface matters. **Dark, matt** surfaces are the **best emitters** and the **best absorbers** of radiation."
     },
     {
      "id": "shiny",
-     "start": 388.688,
-     "end": 394.576,
+     "start": 388.709,
+     "end": 394.597,
      "cap": "**Light, shiny** surfaces are **poor emitters** and **poor absorbers**. They **reflect** radiation instead."
     },
     {
      "id": "drinks",
-     "start": 395.376,
-     "end": 397.872,
+     "start": 395.397,
+     "end": 397.893,
      "cap": "Remember: **Dark Drinks, Shiny Reflects**."
     },
     {
      "id": "panels",
-     "start": 398.372,
-     "end": 401.849,
+     "start": 398.393,
+     "end": 401.87,
      "cap": "That's why solar panels are **black**: to soak up sunshine."
     },
     {
      "id": "white",
-     "start": 402.349,
-     "end": 406.915,
+     "start": 402.37,
+     "end": 406.936,
      "cap": "It's why houses in hot countries are often painted **white**: to reflect it."
     },
     {
      "id": "foil",
-     "start": 407.415,
-     "end": 414.241,
+     "start": 407.436,
+     "end": 414.262,
      "cap": "And it's why marathon runners wrap up in **shiny foil blankets**, which reflect their body's radiation back to them."
     },
     {
      "id": "three",
-     "start": 414.741,
-     "end": 422.251,
+     "start": 414.762,
+     "end": 422.272,
      "cap": "So that's all three ways: **conduction** through solids, **convection** in fluids, and **radiation**, even across empty space."
     },
     {
      "id": "cats",
-     "start": 422.751,
-     "end": 427.572,
+     "start": 422.772,
+     "end": 427.593,
      "cap": "To remember them: **Cool Cats Radiate**. Conduction, convection, radiation."
     }
    ]
@@ -451,85 +451,85 @@
    "title": "Insulation: trapping thermal energy",
    "short": "Insulation",
    "card": true,
-   "start": 428.472,
-   "end": 520.489,
+   "start": 428.493,
+   "end": 520.51,
    "lines": [
     {
      "id": "fins",
-     "start": 430.272,
-     "end": 439.36,
+     "start": 430.293,
+     "end": 439.381,
      "cap": "Sometimes we want thermal energy to escape: a computer chip has metal **cooling fins** to get rid of it. But often, we want to **stop** it escaping."
     },
     {
      "id": "loft",
-     "start": 439.86,
-     "end": 446.985,
+     "start": 439.881,
+     "end": 447.006,
      "cap": "**Loft insulation** is a thick, woolly layer in the roof. It traps air, cutting **conduction** and **convection** upwards."
     },
     {
      "id": "cavity",
-     "start": 447.485,
-     "end": 454.483,
+     "start": 447.506,
+     "end": 454.504,
      "cap": "**Cavity wall insulation** fills the gap between two walls with foam, which stops **convection currents** inside the wall."
     },
     {
      "id": "glazing",
-     "start": 454.983,
-     "end": 461.361,
+     "start": 455.004,
+     "end": 461.382,
      "cap": "**Double glazing** has two panes of glass with trapped air, or a vacuum, between them, which cuts **conduction**."
     },
     {
      "id": "air",
-     "start": 461.861,
-     "end": 468.688,
+     "start": 461.882,
+     "end": 468.709,
      "cap": "Trapped air is a brilliant insulator: air conducts poorly, and when it's trapped, it can't form convection currents."
     },
     {
      "id": "flask",
-     "start": 469.188,
-     "end": 473.86,
+     "start": 469.209,
+     "end": 473.881,
      "cap": "The classic example is the **vacuum flask**, which beats all three ways at once."
     },
     {
      "id": "vacuum",
-     "start": 474.36,
-     "end": 480.077,
+     "start": 474.381,
+     "end": 480.098,
      "cap": "Between its two walls is a **vacuum**. No particles means no **conduction** and no **convection**."
     },
     {
      "id": "silver",
-     "start": 480.977,
-     "end": 486.417,
+     "start": 480.998,
+     "end": 486.438,
      "cap": "The walls are **silvered**, so they're shiny, and they **reflect** infrared **radiation** back in."
     },
     {
      "id": "stopper",
-     "start": 487.317,
-     "end": 491.883,
+     "start": 487.338,
+     "end": 491.904,
      "cap": "And the **stopper** cuts the losses from the top, by convection and evaporation."
     },
     {
      "id": "cold",
-     "start": 492.383,
-     "end": 497.268,
+     "start": 492.404,
+     "end": 497.289,
      "cap": "The same flask keeps a cold drink **cold**, because it slows energy flowing **in**, too."
     },
     {
      "id": "perfect",
-     "start": 497.768,
-     "end": 504.573,
+     "start": 497.789,
+     "end": 504.594,
      "cap": "No flask is perfect, though. A little energy leaks through the stopper and supports, so in the end the drink cools down."
     },
     {
      "id": "jumper",
-     "start": 505.073,
-     "end": 512.433,
+     "start": 505.094,
+     "end": 512.454,
      "cap": "Remember: insulators never **add** heat. A woolly jumper just traps air, which **slows** the thermal energy leaving your body."
     },
     {
      "id": "animals",
-     "start": 512.933,
-     "end": 519.589,
+     "start": 512.954,
+     "end": 519.61,
      "cap": "Animals insulate too. **Fur** and **feathers** trap air, and seals and whales have a thick layer of fat called **blubber**."
     }
    ]
@@ -539,73 +539,73 @@
    "title": "Thermal expansion and contraction",
    "short": "Expansion",
    "card": true,
-   "start": 520.489,
-   "end": 586.356,
+   "start": 520.51,
+   "end": 586.377,
    "lines": [
     {
      "id": "apart",
-     "start": 522.289,
-     "end": 526.769,
+     "start": 522.31,
+     "end": 526.79,
      "cap": "Heat a solid, and its particles vibrate more and move a little **further apart**."
     },
     {
      "id": "bigger",
-     "start": 527.269,
-     "end": 531.088,
+     "start": 527.29,
+     "end": 531.109,
      "cap": "So the whole object gets slightly **bigger**. That's **thermal expansion**."
     },
     {
      "id": "shrink",
-     "start": 531.888,
-     "end": 537.051,
+     "start": 531.909,
+     "end": 537.072,
      "cap": "Cool it, and the particles move closer together, so it shrinks. That's **thermal contraction**."
     },
     {
      "id": "mass",
-     "start": 537.551,
-     "end": 543.78,
+     "start": 537.572,
+     "end": 543.801,
      "cap": "The **mass** doesn't change: it's the same particles, just spread further apart. Only the **volume** goes up."
     },
     {
      "id": "order",
-     "start": 544.28,
-     "end": 550.36,
+     "start": 544.301,
+     "end": 550.381,
      "cap": "**Gases** expand the most, then **liquids**, then **solids**, whose particles are held together most tightly."
     },
     {
      "id": "force",
-     "start": 550.86,
-     "end": 555.383,
+     "start": 550.881,
+     "end": 555.404,
      "cap": "Expansion can push with enormous **forces**, so engineers have to plan for it."
     },
     {
      "id": "gaps",
-     "start": 555.883,
-     "end": 561.941,
+     "start": 555.904,
+     "end": 561.962,
      "cap": "**Bridges** have expansion joints, and railway lines can have small **gaps**, so they don't **buckle** on a hot day."
     },
     {
      "id": "wires",
-     "start": 562.841,
-     "end": 567.983,
+     "start": 562.862,
+     "end": 568.004,
      "cap": "**Overhead power lines** are hung slightly **loose**, so they don't snap when they contract in winter."
     },
     {
      "id": "strip",
-     "start": 568.483,
-     "end": 575.139,
+     "start": 568.504,
+     "end": 575.16,
      "cap": "A **bimetallic strip** is two metals joined together that expand by different amounts. When it's heated, it **bends**."
     },
     {
      "id": "thermostat",
-     "start": 576.039,
-     "end": 581.607,
+     "start": 576.06,
+     "end": 581.628,
      "cap": "That bend can flip a switch, so **thermostats** use these strips to turn a heater off when it's warm enough."
     },
     {
      "id": "useful",
-     "start": 582.107,
-     "end": 585.456,
+     "start": 582.128,
+     "end": 585.477,
      "cap": "And expansion is how a liquid-in-glass **thermometer** works."
     }
    ]
@@ -615,73 +615,73 @@
    "title": "Measuring temperature",
    "short": "Thermometers",
    "card": true,
-   "start": 586.356,
-   "end": 662.836,
+   "start": 586.377,
+   "end": 662.857,
    "lines": [
     {
      "id": "device",
-     "start": 588.156,
-     "end": 591.996,
+     "start": 588.177,
+     "end": 592.017,
      "cap": "A **thermometer** is any device that gives you a number for temperature."
     },
     {
      "id": "glass",
-     "start": 592.496,
-     "end": 599.323,
+     "start": 592.517,
+     "end": 599.344,
      "cap": "Most school thermometers are **liquid-in-glass**: a bulb of liquid, joined to a very thin tube called a **capillary**."
     },
     {
      "id": "rises",
-     "start": 599.823,
-     "end": 605.924,
+     "start": 599.844,
+     "end": 605.945,
      "cap": "As the bulb warms, the liquid **expands** and rises **up** the tube, against a scale in degrees Celsius."
     },
     {
      "id": "liquid",
-     "start": 606.724,
-     "end": 612.932,
+     "start": 606.745,
+     "end": 612.953,
      "cap": "They're cheap and simple. The liquid is usually coloured **alcohol**; older thermometers used **mercury**."
     },
     {
      "id": "thin",
-     "start": 613.432,
-     "end": 619.363,
+     "start": 613.453,
+     "end": 619.384,
      "cap": "The thinner the tube, the further the liquid moves for each degree, so small changes are easy to see."
     },
     {
      "id": "fixed",
-     "start": 619.863,
-     "end": 629.441,
+     "start": 619.884,
+     "end": 629.462,
      "cap": "The **Celsius** scale is fixed by pure water: it **freezes** at **0 °C** and **boils** at **100 °C**, at normal air pressure."
     },
     {
      "id": "hundred",
-     "start": 629.941,
-     "end": 633.333,
+     "start": 629.962,
+     "end": 633.354,
      "cap": "The space between is split into **100** equal degrees."
     },
     {
      "id": "digital",
-     "start": 633.833,
-     "end": 641.961,
+     "start": 633.854,
+     "end": 641.982,
      "cap": "A **digital** thermometer uses a **thermistor**, whose electrical resistance changes with temperature. It's fast and easy to read."
     },
     {
      "id": "infrared",
-     "start": 642.461,
-     "end": 651.251,
+     "start": 642.482,
+     "end": 651.272,
      "cap": "An **infrared** thermometer detects the **radiation** an object gives out, so it works **without touching**: great for very hot or faraway things."
     },
     {
      "id": "settle",
-     "start": 651.751,
-     "end": 656.572,
+     "start": 651.772,
+     "end": 656.593,
      "cap": "For a good reading, let it **settle**, and don't let the bulb touch the side of the container."
     },
     {
      "id": "eye",
-     "start": 657.072,
-     "end": 661.936,
+     "start": 657.093,
+     "end": 661.957,
      "cap": "And read it at **eye level**. Reading it from above or below causes a **parallax error**."
     }
    ]
@@ -691,67 +691,67 @@
    "title": "Evaporation: a cooling effect",
    "short": "Evaporation",
    "card": true,
-   "start": 662.836,
-   "end": 725.712,
+   "start": 662.857,
+   "end": 725.733,
    "lines": [
     {
      "id": "speeds",
-     "start": 664.636,
-     "end": 670.609,
+     "start": 664.657,
+     "end": 670.63,
      "cap": "One last idea. In a liquid, the particles move at different speeds: some slow, and some **fast**."
     },
     {
      "id": "escape",
-     "start": 671.109,
-     "end": 676.144,
+     "start": 671.13,
+     "end": 676.165,
      "cap": "The **fastest** ones near the surface can **escape** and become a gas. That's **evaporation**."
     },
     {
      "id": "below",
-     "start": 676.944,
-     "end": 680.763,
+     "start": 676.965,
+     "end": 680.784,
      "cap": "It happens well below the **boiling point**: think of a puddle drying up."
     },
     {
      "id": "left",
-     "start": 681.263,
-     "end": 688.281,
+     "start": 681.284,
+     "end": 688.302,
      "cap": "Here's the clever part. When the fastest particles leave, the ones **left behind** have a **lower average** kinetic energy."
     },
     {
      "id": "cooler",
-     "start": 689.181,
-     "end": 695.709,
+     "start": 689.202,
+     "end": 695.73,
      "cap": "Temperature measures that average, so the liquid left behind is **cooler**. Evaporation is a **cooling effect**."
     },
     {
      "id": "sweat",
-     "start": 696.209,
-     "end": 701.671,
+     "start": 696.23,
+     "end": 701.692,
      "cap": "That's why **sweating** cools you down: as sweat evaporates, it carries energy away from your skin."
     },
     {
      "id": "breeze",
-     "start": 702.171,
-     "end": 709.424,
+     "start": 702.192,
+     "end": 709.445,
      "cap": "Wet skin feels even colder in a **breeze**, because moving air carries the escaped particles away, so more can evaporate."
     },
     {
      "id": "pool",
-     "start": 709.924,
-     "end": 713.764,
+     "start": 709.945,
+     "end": 713.785,
      "cap": "That's why climbing out of a swimming pool on a windy day feels freezing."
     },
     {
      "id": "faster",
-     "start": 714.264,
-     "end": 720.579,
+     "start": 714.285,
+     "end": 720.6,
      "cap": "Evaporation is faster when it's **warmer**, **windier** or **drier**, or when the liquid has a **bigger surface area**."
     },
     {
      "id": "washing",
-     "start": 721.079,
-     "end": 724.812,
+     "start": 721.1,
+     "end": 724.833,
      "cap": "So washing on a line dries fastest on a warm, breezy day."
     }
    ]
@@ -761,73 +761,73 @@
    "title": "Recap: memory hooks and exam traps",
    "short": "Recap",
    "card": true,
-   "start": 725.712,
-   "end": 782.65,
+   "start": 725.733,
+   "end": 782.671,
    "lines": [
     {
      "id": "lock",
-     "start": 727.512,
-     "end": 728.856,
+     "start": 727.533,
+     "end": 728.877,
      "cap": "Let's lock it all in."
     },
     {
      "id": "jiggle",
-     "start": 729.356,
-     "end": 737.335,
+     "start": 729.377,
+     "end": 737.356,
      "cap": "**Joules Jiggle, Celsius Counts hotness**: heat is thermal energy, in joules. Temperature is how hot, in degrees Celsius."
     },
     {
      "id": "cats",
-     "start": 737.835,
-     "end": 741.675,
+     "start": 737.856,
+     "end": 741.696,
      "cap": "**Cool Cats Radiate**: conduction, convection and radiation."
     },
     {
      "id": "lifts",
-     "start": 742.175,
-     "end": 746.826,
+     "start": 742.196,
+     "end": 746.847,
      "cap": "**Hot Air Lifts**: a heated fluid expands, becomes less dense, and rises."
     },
     {
      "id": "drinks",
-     "start": 747.326,
-     "end": 754.217,
+     "start": 747.347,
+     "end": 754.238,
      "cap": "**Dark Drinks, Shiny Reflects**: dark, matt surfaces absorb and emit best. Shiny surfaces reflect."
     },
     {
      "id": "traps",
-     "start": 754.717,
-     "end": 756.978,
+     "start": 754.738,
+     "end": 756.999,
      "cap": "Now, five exam traps to avoid."
     },
     {
      "id": "t1",
-     "start": 757.478,
-     "end": 762.043,
+     "start": 757.499,
+     "end": 762.064,
      "cap": "One: thermal energy flows from **hot to cold**. Never from cold to hot."
     },
     {
      "id": "t2",
-     "start": 762.543,
-     "end": 766.234,
+     "start": 762.564,
+     "end": 766.255,
      "cap": "Two: **convection** needs a fluid. It can't happen in solids."
     },
     {
      "id": "t3",
-     "start": 766.734,
-     "end": 770.809,
+     "start": 766.755,
+     "end": 770.83,
      "cap": "Three: **radiation** needs no particles, so it can cross a **vacuum**."
     },
     {
      "id": "t4",
-     "start": 771.309,
-     "end": 776.343,
+     "start": 771.33,
+     "end": 776.364,
      "cap": "Four: metals conduct well because of their **free electrons**, not because they're shiny."
     },
     {
      "id": "t5",
-     "start": 776.843,
-     "end": 781.75,
+     "start": 776.864,
+     "end": 781.771,
      "cap": "Five: when something expands, its **volume** goes up, but its **mass** stays the same."
     }
    ]
@@ -837,83 +837,83 @@
    "title": "Quick-fire quiz",
    "short": "Quiz",
    "card": true,
-   "start": 782.65,
-   "end": 856.27,
+   "start": 782.671,
+   "end": 856.291,
    "lines": [
     {
      "id": "intro",
-     "start": 784.45,
-     "end": 788.098,
+     "start": 784.471,
+     "end": 788.119,
      "cap": "Quick-fire quiz! Say each answer out loud before it appears."
     },
     {
      "id": "q1",
-     "start": 788.598,
-     "end": 791.691,
+     "start": 788.619,
+     "end": 791.712,
      "cap": "What is temperature measured in? And what is heat measured in?"
     },
     {
      "id": "a1",
-     "start": 796.191,
-     "end": 801.973,
+     "start": 796.212,
+     "end": 801.994,
      "cap": "Temperature is measured in **degrees Celsius**. Heat, or thermal energy, is measured in **joules**."
     },
     {
      "id": "q2",
-     "start": 802.473,
-     "end": 804.457,
+     "start": 802.494,
+     "end": 804.478,
      "cap": "Why are metals the best conductors?"
     },
     {
      "id": "a2",
-     "start": 808.957,
-     "end": 812.754,
+     "start": 808.978,
+     "end": 812.775,
      "cap": "They have **free electrons**, which carry energy quickly through the metal."
     },
     {
      "id": "q3",
-     "start": 813.254,
-     "end": 817.435,
+     "start": 813.275,
+     "end": 817.456,
      "cap": "A fire warms your face from across the room. How does the energy reach you?"
     },
     {
      "id": "a3",
-     "start": 821.935,
-     "end": 825.818,
+     "start": 821.956,
+     "end": 825.839,
      "cap": "By **radiation**: infrared waves, which need no particles."
     },
     {
      "id": "q4",
-     "start": 826.318,
-     "end": 829.326,
+     "start": 826.339,
+     "end": 829.347,
      "cap": "How does the vacuum in a vacuum flask keep a drink hot?"
     },
     {
      "id": "a4",
-     "start": 833.826,
-     "end": 837.623,
+     "start": 833.847,
+     "end": 837.644,
      "cap": "It has **no particles**, so there's no **conduction** and no **convection**."
     },
     {
      "id": "q5",
-     "start": 838.123,
-     "end": 839.873,
+     "start": 838.144,
+     "end": 839.894,
      "cap": "Why does sweating cool you down?"
     },
     {
      "id": "a5",
-     "start": 844.373,
-     "end": 849.13,
+     "start": 844.394,
+     "end": 849.151,
      "cap": "As sweat **evaporates**, the fastest particles escape, so your skin is left **cooler**."
     },
     {
      "id": "outro",
-     "start": 849.63,
-     "end": 855.07,
+     "start": 849.651,
+     "end": 855.091,
      "cap": "Brilliant work. Now try the Heat & Temperature quiz in your Science Lab, to lock it in."
     }
    ]
   }
  ],
- "total": 856.27
+ "total": 856.291
 }

@@ -34,7 +34,7 @@ export const forcesExtras: TopicExtras = {
       science:
         "You have built a simple newtonmeter. Each coin adds the same downward force, and Hooke's law tells us the extension is proportional to the force, so equal coins give equal extra stretches. If you keep piling on coins, a spring will eventually stop following this neat pattern, which is what happens past its elastic limit (a rubber band only ever follows it roughly).",
       safety:
-        "Do not over-stretch the rubber band or stand directly under a heavy load, as bands can snap. Use light coins, not heavy weights.",
+        "Rubber bands can snap, so do not over-stretch yours. Wear safety glasses or sunglasses when you bend down to read the ruler, and keep your feet out from under the cup. Use light coins, not heavy weights.",
     },
     {
       title: "The pressure pin test",
@@ -48,13 +48,13 @@ export const forcesExtras: TopicExtras = {
       steps: [
         "Gently press a single balloon against the point of one drawing pin and push lightly.",
         "Notice how quickly it pops, even with a very small push.",
-        "If you have a bed of many pins, press a balloon down evenly onto all of them at once and watch what happens.",
+        "If you have a bed of many pins, stand a balloon on all of them at once, lay a book flat on top and press down gently on the book. Watch what happens.",
         "Compare: one sharp point pops the balloon easily, but the same force shared over many points often does not.",
       ],
       science:
         "A single pin has a tiny contact area, so even a small force gives a very high pressure (pressure = force / area) that bursts the balloon. Spread the same force over many points, or a large flat surface, and the pressure at each point is small enough that the balloon survives. This is the same idea that lets a person lie on a bed of nails unharmed.",
       safety:
-        "Pins are sharp. Push gently, keep fingers clear of the points, and ask an adult to help set up any bed of nails.",
+        "Pins are sharp. Put the glasses on first. Never push with your hand right above a point: when the balloon pops, your hand will drop onto it. Hold the balloon by its sides, or press on the book. Ask an adult to help set up any bed of nails, and pick up all the popped pieces, because small children can choke on them.",
     },
   ],
   bonusDiagrams: [

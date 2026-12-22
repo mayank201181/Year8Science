@@ -178,7 +178,7 @@ CHAPTERS = [
             {"id": "paper", "cap": "Put a spot of ink near the bottom of special paper, and stand it in a **solvent**, with the spot just above the liquid."},
             {"id": "travel", "cap": "As the solvent soaks upwards, each dye travels a **different distance**, depending on how soluble it is and how much it sticks to the paper.", "pause": 0.4},
             {"id": "identify", "cap": "It can **identify** substances too. Run known dyes beside the unknown: if two spots end up **level**, they're very likely the **same substance**."},
-            {"id": "forensic", "cap": "That's how **forensic scientists** can match the ink on a note to a particular pen."},
+            {"id": "forensic", "cap": "That's how **forensic scientists** can match the ink on a note to a **type of pen**."},
             {"id": "felt", "cap": "Try it with a felt-tip pen, a strip of kitchen paper and a little water. One black ink can split into several colours!"},
         ],
     },

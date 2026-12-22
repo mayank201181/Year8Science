@@ -36,7 +36,7 @@ CHAPTERS = [
         "short": "What is a force?",
         "lines": [
             {"id": "push", "cap": "A **force** is simply a **push** or a **pull**."},
-            {"id": "see", "cap": "You can't see a force itself, but you can always see what it **does**."},
+            {"id": "see", "cap": "You can't see a force itself, but you can often see what it **does**."},
             {"id": "does", "cap": "A force can make something **start** moving, **speed up**, **slow down**, change **direction**, or change **shape**."},
             {"id": "sssds", "cap": "Remember those five as **S, S, S, D, S**: Start, Speed up, Slow down, Direction, Shape."},
             {"id": "newtons", "cap": "Forces are measured in **newtons**, written **N**, after the scientist **Isaac Newton**.",
@@ -127,7 +127,7 @@ CHAPTERS = [
             {"id": "feather", "cap": "Now, the feather. It has a big area for its tiny weight, so on Earth, drag holds it back."},
             {"id": "moon", "cap": "On the Moon, with no air, there's **no drag**. When the astronaut David Scott dropped the hammer and feather there in 1971, they landed **together**.",
              "say": "On the Moon, with no air, there's no drag. When the astronaut David Scott dropped the hammer and feather there in nineteen seventy-one, they landed together."},
-            {"id": "fall", "cap": "So without air resistance, **all objects fall at the same rate**. It's drag, not weight, that makes the difference."},
+            {"id": "fall", "cap": "So without air resistance, **all objects fall at the same rate**. In air, what counts is the drag compared with the weight."},
         ],
     },
     {

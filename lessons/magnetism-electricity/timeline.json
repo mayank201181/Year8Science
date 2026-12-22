@@ -286,7 +286,7 @@
    "short": "Electromagnets",
    "card": true,
    "start": 283.381,
-   "end": 364.651,
+   "end": 365.419,
    "lines": [
     {
      "id": "wire",
@@ -357,8 +357,8 @@
     {
      "id": "safe",
      "start": 359.143,
-     "end": 363.751,
-     "cap": "Never use the mains, and disconnect between tries, as the wire gets warm."
+     "end": 364.519,
+     "cap": "Never use the mains. Connect for ten seconds at most, as the wire and cell get hot."
     }
    ]
   },
@@ -367,55 +367,55 @@
    "title": "Current, conductors and insulators",
    "short": "Current",
    "card": true,
-   "start": 364.651,
-   "end": 417.675,
+   "start": 365.419,
+   "end": 418.443,
    "lines": [
     {
      "id": "current",
-     "start": 366.451,
-     "end": 372.211,
+     "start": 367.219,
+     "end": 372.979,
      "cap": "Now for electricity. **Electric current** is the flow of electric **charge** around a circuit."
     },
     {
      "id": "needs",
-     "start": 372.711,
-     "end": 379.921,
+     "start": 373.479,
+     "end": 380.689,
      "cap": "It needs two things: a **complete loop**, with no gaps, and a **cell** to push the charge round. Two or more cells make a **battery**."
     },
     {
      "id": "pump",
-     "start": 380.421,
-     "end": 383.579,
+     "start": 381.189,
+     "end": 384.347,
      "cap": "Think of the cell as a **pump**, pushing charge round the loop."
     },
     {
      "id": "gap",
-     "start": 384.579,
-     "end": 388.995,
+     "start": 385.347,
+     "end": 389.763,
      "cap": "Open a switch or break a wire, and the current stops **everywhere**, instantly."
     },
     {
      "id": "instant",
-     "start": 389.995,
-     "end": 397.781,
+     "start": 390.763,
+     "end": 398.549,
      "cap": "Close the switch, and the bulb lights at once. The charges drift slowly, but they fill the wire, so they all start moving together."
     },
     {
      "id": "conductors",
-     "start": 398.281,
-     "end": 404.724,
+     "start": 399.049,
+     "end": 405.492,
      "cap": "**Conductors** let current flow: all **metals**, like copper, gold and aluminium, and **carbon**, as graphite."
     },
     {
      "id": "insulators",
-     "start": 405.224,
-     "end": 409.107,
+     "start": 405.992,
+     "end": 409.875,
      "cap": "**Insulators** don't: **plastic**, **rubber**, **glass**, **wood** and **dry air**."
     },
     {
      "id": "wire",
-     "start": 409.607,
-     "end": 416.775,
+     "start": 410.375,
+     "end": 417.543,
      "cap": "So wires are **copper** inside **plastic**: the copper carries the current, and the plastic keeps it in, and keeps you safe."
     }
    ]
@@ -425,79 +425,79 @@
    "title": "Circuit symbols and diagrams",
    "short": "Circuit symbols",
    "card": true,
-   "start": 417.675,
-   "end": 487.407,
+   "start": 418.443,
+   "end": 488.175,
    "lines": [
     {
      "id": "why",
-     "start": 419.475,
-     "end": 425.832,
+     "start": 420.243,
+     "end": 426.6,
      "cap": "Scientists draw circuits with **circuit symbols**: a universal language that anyone, anywhere can read."
     },
     {
      "id": "cell",
-     "start": 426.332,
-     "end": 433.137,
+     "start": 427.1,
+     "end": 433.905,
      "cap": "A **cell** is a long thin line and a short thick line. The **long** line is **positive**; the short one is **negative**."
     },
     {
      "id": "battery",
-     "start": 433.637,
-     "end": 435.984,
+     "start": 434.405,
+     "end": 436.752,
      "cap": "Join two or more, and you have a **battery**."
     },
     {
      "id": "lamp",
-     "start": 436.484,
-     "end": 440.559,
+     "start": 437.252,
+     "end": 441.327,
      "cap": "A **lamp** is a circle with a cross inside, and a **buzzer** is a little dome."
     },
     {
      "id": "switch",
-     "start": 441.059,
-     "end": 444.941,
+     "start": 441.827,
+     "end": 445.709,
      "cap": "A **switch** is a line that lifts to make a gap, or drops to close it."
     },
     {
      "id": "meters",
-     "start": 445.441,
-     "end": 451.692,
+     "start": 446.209,
+     "end": 452.46,
      "cap": "A circle with a letter is a meter or a motor: **A** for **ammeter**, **V** for **voltmeter**, **M** for **motor**."
     },
     {
      "id": "resistor",
-     "start": 452.192,
-     "end": 457.013,
+     "start": 452.96,
+     "end": 457.781,
      "cap": "A **rectangle** is a **resistor**. With an arrow through it, it's a **variable resistor**."
     },
     {
      "id": "fuse",
-     "start": 457.513,
-     "end": 462.889,
+     "start": 458.281,
+     "end": 463.657,
      "cap": "With a line through it, it's a **fuse**, which **melts** to break the circuit if the current gets too high."
     },
     {
      "id": "diode",
-     "start": 463.389,
-     "end": 468.509,
+     "start": 464.157,
+     "end": 469.277,
      "cap": "A **diode** is a triangle pointing at a line. It lets current flow only **one way**."
     },
     {
      "id": "led",
-     "start": 469.009,
-     "end": 473.276,
+     "start": 469.777,
+     "end": 474.044,
      "cap": "Add two arrows for light, and it's an **LED**: a **light-emitting diode**."
     },
     {
      "id": "draw",
-     "start": 473.776,
-     "end": 481.115,
+     "start": 474.544,
+     "end": 481.883,
      "cap": "Draw wires as **straight lines** with neat right-angle corners. A solid **dot** marks a **junction**, where wires join."
     },
     {
      "id": "build",
-     "start": 481.615,
-     "end": 485.007,
+     "start": 482.383,
+     "end": 485.775,
      "cap": "So here's a cell, a switch and a lamp, in one complete loop."
     }
    ]
@@ -507,73 +507,73 @@
    "title": "Series and parallel circuits",
    "short": "Series & parallel",
    "card": true,
-   "start": 487.407,
-   "end": 563.731,
+   "start": 488.175,
+   "end": 564.499,
    "lines": [
     {
      "id": "two",
-     "start": 489.207,
-     "end": 496.097,
+     "start": 489.975,
+     "end": 496.865,
      "cap": "Components can be joined in two ways. In a **series** circuit, they're all on **one single loop**, one after another."
     },
     {
      "id": "same",
-     "start": 496.597,
-     "end": 503.296,
+     "start": 497.365,
+     "end": 504.064,
      "cap": "The current is the **same everywhere** in the loop. It isn't used up: as much flows back into the battery as flows out."
     },
     {
      "id": "shared",
-     "start": 504.296,
-     "end": 512.339,
+     "start": 505.064,
+     "end": 513.107,
      "cap": "But the battery's push, its **voltage**, is **shared**. Two identical bulbs get **half** each, and the shares add up to the battery's voltage."
     },
     {
      "id": "dimmer",
-     "start": 512.839,
-     "end": 516.188,
+     "start": 513.607,
+     "end": 516.956,
      "cap": "So the more bulbs you add in series, the **dimmer** they all get."
     },
     {
      "id": "break",
-     "start": 517.488,
-     "end": 526.149,
+     "start": 518.256,
+     "end": 526.917,
      "cap": "And if one bulb breaks, the gap stops the current, so they **all go out**. Old Christmas lights did this: one dud bulb, and the whole string went dark."
     },
     {
      "id": "parallel",
-     "start": 527.449,
-     "end": 533.401,
+     "start": 528.217,
+     "end": 534.169,
      "cap": "In a **parallel** circuit, components sit on **separate branches**, each with its own path through the battery."
     },
     {
      "id": "full",
-     "start": 533.901,
-     "end": 540.579,
+     "start": 534.669,
+     "end": 541.347,
      "cap": "Each branch gets the **full voltage**, so the bulbs are **brighter** than in series, and stay bright even when you add more."
     },
     {
      "id": "split",
-     "start": 541.579,
-     "end": 546.528,
+     "start": 542.347,
+     "end": 547.296,
      "cap": "The current **splits** at a junction, and the branch currents **add up** to the total from the battery."
     },
     {
      "id": "keep",
-     "start": 547.028,
-     "end": 549.801,
+     "start": 547.796,
+     "end": 550.569,
      "cap": "And if one branch breaks, the others **keep working**."
     },
     {
      "id": "house",
-     "start": 551.301,
-     "end": 558.235,
+     "start": 552.069,
+     "end": 559.003,
      "cap": "That's why homes are wired in **parallel**: each light and socket gets the full mains voltage, and works on its own."
     },
     {
      "id": "rhyme",
-     "start": 558.735,
-     "end": 562.831,
+     "start": 559.503,
+     "end": 563.599,
      "cap": "Remember: **series shares the voltage**, and **parallel splits the current**."
     }
    ]
@@ -583,61 +583,61 @@
    "title": "Measuring current and voltage",
    "short": "Meters",
    "card": true,
-   "start": 563.731,
-   "end": 626.715,
+   "start": 564.499,
+   "end": 629.68,
    "lines": [
     {
      "id": "ammeter",
-     "start": 565.531,
-     "end": 572.464,
+     "start": 566.299,
+     "end": 573.232,
      "cap": "To measure **current**, you need an **ammeter**. It reads in **amps (A)**, and goes **in series**, in the loop, so the current flows through it."
     },
     {
      "id": "anywhere",
-     "start": 572.964,
-     "end": 579.193,
+     "start": 573.732,
+     "end": 579.961,
      "cap": "In a series loop, it reads the **same wherever you put it**, since the current is the same all the way round."
     },
     {
      "id": "branches",
-     "start": 580.493,
-     "end": 585.4,
+     "start": 581.261,
+     "end": 586.168,
      "cap": "In a parallel circuit, the readings on the branches **add up** to the reading by the battery."
     },
     {
      "id": "voltmeter",
-     "start": 586.9,
-     "end": 592.681,
+     "start": 587.668,
+     "end": 593.449,
      "cap": "To measure **voltage**, also called **potential difference**, you need a **voltmeter**. It reads in **volts (V)**."
     },
     {
      "id": "push",
-     "start": 593.181,
-     "end": 598.643,
-     "cap": "Voltage is the **push** the battery gives the charge, or the energy transferred by a component."
+     "start": 593.949,
+     "end": 601.608,
+     "cap": "Voltage is the **push** the battery gives the charge. Across a component, it's the energy each bit of charge transfers there."
     },
     {
      "id": "across",
-     "start": 599.143,
-     "end": 604.497,
+     "start": 602.108,
+     "end": 607.462,
      "cap": "A voltmeter goes **in parallel**: **across** a component, on its own little branch beside it."
     },
     {
      "id": "readings",
-     "start": 605.497,
-     "end": 613.711,
+     "start": 608.462,
+     "end": 616.676,
      "cap": "Across two identical bulbs in series on a **3 V** battery, each voltmeter reads **1.5 V**. Together, that's **3 V**."
     },
     {
      "id": "mnemonic",
-     "start": 615.011,
-     "end": 619.299,
+     "start": 617.976,
+     "end": 622.264,
      "cap": "Remember: **A**mmeter, **A**lways in a line. **V**oltmeter, **V**erily across."
     },
     {
      "id": "wrong",
-     "start": 619.799,
-     "end": 625.815,
+     "start": 622.764,
+     "end": 628.78,
      "cap": "Almost no current gets through a voltmeter, so one put in series by mistake nearly stops the current."
     }
    ]
@@ -647,61 +647,61 @@
    "title": "Resistance and resistors",
    "short": "Resistance",
    "card": true,
-   "start": 626.715,
-   "end": 682.229,
+   "start": 629.68,
+   "end": 685.194,
    "lines": [
     {
      "id": "what",
-     "start": 628.515,
-     "end": 632.205,
+     "start": 631.48,
+     "end": 635.17,
      "cap": "**Resistance** is how hard it is for current to flow through something."
     },
     {
      "id": "less",
-     "start": 632.705,
-     "end": 636.268,
+     "start": 635.67,
+     "end": 639.233,
      "cap": "For the same battery, **more resistance** means a **smaller current**."
     },
     {
      "id": "ohm",
-     "start": 636.768,
-     "end": 640.501,
+     "start": 639.733,
+     "end": 643.466,
      "cap": "It's measured in **ohms**. The symbol is the Greek letter omega, **Ω**."
     },
     {
      "id": "long",
-     "start": 641.001,
-     "end": 647.103,
+     "start": 643.966,
+     "end": 650.068,
      "cap": "Even wires have resistance. A **longer** wire has **more**, because the charge has further to push through."
     },
     {
      "id": "thin",
-     "start": 647.603,
-     "end": 654.237,
+     "start": 650.568,
+     "end": 657.202,
      "cap": "A **thinner** wire has more too, with less room for the charge to flow. So **long, thin** wires resist the most."
     },
     {
      "id": "resistor",
-     "start": 655.237,
-     "end": 661.083,
+     "start": 658.202,
+     "end": 664.048,
      "cap": "A **resistor** adds a fixed resistance, to **limit the current** and protect parts like an **LED**."
     },
     {
      "id": "variable",
-     "start": 661.583,
-     "end": 666.361,
+     "start": 664.548,
+     "end": 669.326,
      "cap": "A **variable resistor**, or **rheostat**, can be adjusted by sliding a contact."
     },
     {
      "id": "slide",
-     "start": 666.861,
-     "end": 674.52,
+     "start": 669.826,
+     "end": 677.485,
      "cap": "Slide it to add resistance, and the current falls: a bulb dims, or a motor slows. Slide back, and the current rises."
     },
     {
      "id": "uses",
-     "start": 677.02,
-     "end": 681.329,
+     "start": 679.985,
+     "end": 684.294,
      "cap": "Variable resistors are used in **dimmer switches** and **volume controls**."
     }
    ]
@@ -711,43 +711,43 @@
    "title": "Which way does the current flow?",
    "short": "Current direction",
    "card": true,
-   "start": 682.229,
-   "end": 726.132,
+   "start": 685.194,
+   "end": 729.097,
    "lines": [
     {
      "id": "which",
-     "start": 684.029,
-     "end": 688.509,
+     "start": 686.994,
+     "end": 691.474,
      "cap": "Which way does current flow round a circuit? There are two answers, and you need both."
     },
     {
      "id": "conv",
-     "start": 689.009,
-     "end": 697.308,
+     "start": 691.974,
+     "end": 700.273,
      "cap": "**Conventional current**, the direction we draw, flows out of the **positive** terminal, round the circuit, and back to the **negative**: **+ to −**."
     },
     {
      "id": "electrons",
-     "start": 698.808,
-     "end": 703.352,
+     "start": 701.773,
+     "end": 706.317,
      "cap": "But the particles that really move in a wire are **electrons**, and they're **negative**."
     },
     {
      "id": "opposite",
-     "start": 703.852,
-     "end": 709.996,
+     "start": 706.817,
+     "end": 712.961,
      "cap": "They're pushed away from the negative terminal, so **electrons flow from − to +**: the **opposite** way!"
     },
     {
      "id": "why",
-     "start": 711.996,
-     "end": 717.393,
+     "start": 714.961,
+     "end": 720.358,
      "cap": "Scientists picked the direction of current long before anyone knew about electrons, and it stuck."
     },
     {
      "id": "works",
-     "start": 717.893,
-     "end": 725.232,
+     "start": 720.858,
+     "end": 728.197,
      "cap": "It makes no difference to how a circuit works. Just be consistent: in exams, draw current arrows from **+ to −**."
     }
    ]
@@ -757,79 +757,79 @@
    "title": "Static electricity",
    "short": "Static",
    "card": true,
-   "start": 726.132,
-   "end": 821.025,
+   "start": 729.097,
+   "end": 823.99,
    "lines": [
     {
      "id": "what",
-     "start": 727.932,
-     "end": 735.548,
+     "start": 730.897,
+     "end": 738.513,
      "cap": "Finally, electricity that **stays put**. **Static electricity** is charge that builds up on an object, instead of flowing."
     },
     {
      "id": "rub",
-     "start": 736.048,
-     "end": 744.624,
+     "start": 739.013,
+     "end": 747.589,
      "cap": "Rub two **insulators** together, like a balloon on your hair, and **friction** moves tiny negative particles called **electrons** from one to the other."
     },
     {
      "id": "gain",
-     "start": 745.624,
-     "end": 752.643,
+     "start": 748.589,
+     "end": 755.608,
      "cap": "Whatever **gains** electrons becomes **negative**. Whatever **loses** them is left **positive**. Only the electrons move."
     },
     {
      "id": "rule",
-     "start": 753.143,
-     "end": 759.137,
+     "start": 756.108,
+     "end": 762.102,
      "cap": "And charges follow the same rule as poles: **like charges repel**, **unlike charges attract**."
     },
     {
      "id": "hair",
-     "start": 759.637,
-     "end": 764.651,
+     "start": 762.602,
+     "end": 767.616,
      "cap": "That's why your hair stands on end: every strand has the same charge, so they repel."
     },
     {
      "id": "neutral",
-     "start": 765.651,
-     "end": 771.069,
+     "start": 768.616,
+     "end": 774.034,
      "cap": "A charged balloon even attracts things with **no charge**, like bits of paper, or a wall."
     },
     {
      "id": "induction",
-     "start": 771.569,
-     "end": 782.065,
+     "start": 774.534,
+     "end": 785.03,
      "cap": "It pulls their opposite charges a little closer and pushes like charges away, so the near side is attracted more strongly than the far side is repelled. That's **induction**."
     },
     {
      "id": "earthing",
-     "start": 783.565,
-     "end": 790.84,
+     "start": 786.53,
+     "end": 793.805,
      "cap": "**Earthing** removes charge: a conductor to the ground lets electrons flow away, or in, until the object is neutral."
     },
     {
      "id": "lightning",
-     "start": 791.34,
-     "end": 799.105,
+     "start": 794.305,
+     "end": 802.07,
      "cap": "**Lightning** is a giant static spark between clouds and the ground, heating the air to about five times hotter than the Sun's surface."
     },
     {
      "id": "fuel",
-     "start": 799.605,
-     "end": 806.112,
+     "start": 802.57,
+     "end": 809.077,
      "cap": "Flowing fuel can build up charge, and a spark could ignite it, so fuel tankers are **earthed** before refuelling."
     },
     {
      "id": "useful",
-     "start": 806.612,
-     "end": 813.609,
+     "start": 809.577,
+     "end": 816.574,
      "cap": "But static is useful in **photocopiers** and **laser printers**: a charged drum attracts **toner** powder onto the page."
     },
     {
      "id": "shock",
-     "start": 814.109,
-     "end": 820.125,
+     "start": 817.074,
+     "end": 823.09,
      "cap": "And that zap from a door handle? Walking on carpet charges you up, then the charge jumps to the metal."
     }
    ]
@@ -839,79 +839,79 @@
    "title": "Recap: memory hooks and exam traps",
    "short": "Recap",
    "card": true,
-   "start": 821.025,
-   "end": 871.401,
+   "start": 823.99,
+   "end": 874.366,
    "lines": [
     {
      "id": "lock",
-     "start": 822.825,
-     "end": 824.169,
+     "start": 825.79,
+     "end": 827.134,
      "cap": "Let's lock it all in."
     },
     {
      "id": "lroa",
-     "start": 824.669,
-     "end": 828.616,
+     "start": 827.634,
+     "end": 831.581,
      "cap": "**Likes Repel, Opposites Attract**: for poles, and for charges."
     },
     {
      "id": "cobwebs",
-     "start": 829.116,
-     "end": 832.636,
+     "start": 832.081,
+     "end": 835.601,
      "cap": "**I See No Cobwebs**: iron, steel, nickel and cobalt."
     },
     {
      "id": "tic",
-     "start": 833.136,
-     "end": 836.613,
+     "start": 836.101,
+     "end": 839.578,
      "cap": "**TIC**: more **T**urns, **I**ncrease the current, add an iron **C**ore."
     },
     {
      "id": "meters",
-     "start": 837.113,
-     "end": 840.761,
+     "start": 840.078,
+     "end": 843.726,
      "cap": "**Ammeter, Always in a line. Voltmeter, Verily across.**"
     },
     {
      "id": "shares",
-     "start": 841.261,
-     "end": 844.568,
+     "start": 844.226,
+     "end": 847.533,
      "cap": "**Series shares the voltage; parallel splits the current.**"
     },
     {
      "id": "traps",
-     "start": 845.068,
-     "end": 847.329,
+     "start": 848.033,
+     "end": 850.294,
      "cap": "Now, five exam traps to avoid."
     },
     {
      "id": "t1",
-     "start": 847.829,
-     "end": 851.477,
+     "start": 850.794,
+     "end": 854.442,
      "cap": "One: field lines go from **north to south**, and **never cross**."
     },
     {
      "id": "t2",
-     "start": 851.977,
-     "end": 856.073,
+     "start": 854.942,
+     "end": 859.038,
      "cap": "Two: the Earth's **magnetic south pole** is near the geographic North."
     },
     {
      "id": "t3",
-     "start": 856.573,
-     "end": 861.395,
+     "start": 859.538,
+     "end": 864.36,
      "cap": "Three: an electromagnet's magnetism **vanishes** when the current is switched off."
     },
     {
      "id": "t4",
-     "start": 861.895,
-     "end": 865.777,
+     "start": 864.86,
+     "end": 868.742,
      "cap": "Four: more bulbs in **series** means **dimmer** bulbs, not brighter ones."
     },
     {
      "id": "t5",
-     "start": 866.277,
-     "end": 870.501,
+     "start": 869.242,
+     "end": 873.466,
      "cap": "Five: measure current in **amps**, and voltage in **volts**. Don't swap them."
     }
    ]
@@ -921,83 +921,83 @@
    "title": "Quick-fire quiz",
    "short": "Quiz",
    "card": true,
-   "start": 871.401,
-   "end": 939.048,
+   "start": 874.366,
+   "end": 942.013,
    "lines": [
     {
      "id": "intro",
-     "start": 873.201,
-     "end": 876.849,
+     "start": 876.166,
+     "end": 879.814,
      "cap": "Quick-fire quiz! Say each answer out loud before it appears."
     },
     {
      "id": "q1",
-     "start": 877.349,
-     "end": 880.869,
+     "start": 880.314,
+     "end": 883.834,
      "cap": "Which magnetic pole of the Earth is near the geographic North?"
     },
     {
      "id": "a1",
-     "start": 885.369,
-     "end": 889.465,
+     "start": 888.334,
+     "end": 892.43,
      "cap": "Its magnetic **south** pole. That's what attracts the north end of a compass."
     },
     {
      "id": "q2",
-     "start": 889.965,
-     "end": 892.803,
+     "start": 892.93,
+     "end": 895.768,
      "cap": "Give three ways to make an electromagnet stronger."
     },
     {
      "id": "a2",
-     "start": 897.303,
-     "end": 899.799,
+     "start": 900.268,
+     "end": 902.764,
      "cap": "More **turns**, more **current**, and an **iron core**."
     },
     {
      "id": "q3",
-     "start": 900.299,
-     "end": 902.795,
+     "start": 903.264,
+     "end": 905.76,
      "cap": "How should a voltmeter be connected to a bulb?"
     },
     {
      "id": "a3",
-     "start": 907.295,
-     "end": 909.172,
+     "start": 910.26,
+     "end": 912.137,
      "cap": "In **parallel**: **across** the bulb."
     },
     {
      "id": "q4",
-     "start": 909.672,
-     "end": 913.448,
+     "start": 912.637,
+     "end": 916.413,
      "cap": "Two bulbs are in series, and one breaks. What happens to the other?"
     },
     {
      "id": "a4",
-     "start": 917.948,
-     "end": 920.359,
+     "start": 920.913,
+     "end": 923.324,
      "cap": "It **goes out**: the single loop is broken."
     },
     {
      "id": "q5",
-     "start": 920.859,
-     "end": 925.253,
+     "start": 923.824,
+     "end": 928.218,
      "cap": "A rubbed plastic rod becomes negatively charged. What has it gained?"
     },
     {
      "id": "a5",
-     "start": 929.753,
-     "end": 931.353,
+     "start": 932.718,
+     "end": 934.318,
      "cap": "**Electrons**, from the cloth."
     },
     {
      "id": "outro",
-     "start": 931.853,
-     "end": 937.848,
+     "start": 934.818,
+     "end": 940.813,
      "cap": "Brilliant work. Now try the Magnetism & Electricity quiz in your Science Lab, to lock it in."
     }
    ]
   }
  ],
- "total": 939.048
+ "total": 942.013
 }

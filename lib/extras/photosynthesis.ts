@@ -39,14 +39,14 @@ export const photosynthesisExtras: TopicExtras = {
       emoji: "🍃",
       materials: [
         "A leaf from a houseplant kept in bright light for a day",
-        "A small pan of boiling water",
-        "A cup of rubbing alcohol (surgical spirit)",
+        "A heatproof bowl with a few centimetres of boiling water from a kettle (so no hob or flame is needed)",
+        "A little rubbing alcohol (surgical spirit) and a small heatproof glass",
         "Brown iodine solution (from a first-aid kit or pharmacy)",
-        "A white plate and tweezers",
+        "A white plate, tweezers, and safety glasses or swimming goggles for both of you",
       ],
       steps: [
         "Ask an adult to dip the leaf in boiling water for about 30 seconds to soften it.",
-        "Ask the adult to switch off the hob, move the pan well away from it, and then stand the leaf in a heatproof cup of alcohol in the hot water until the green colour leaks out and the leaf turns pale.",
+        "Ask the adult to put the leaf in the small glass with just enough alcohol to cover it, then stand the glass in the bowl of hot water, well away from any hob or flame, until the green colour leaks out and the leaf turns pale.",
         "Rinse the pale, brittle leaf gently in warm water and lay it flat on the white plate.",
         "Drip iodine solution all over the leaf and wait one minute.",
         "Look for the colour change where starch is present.",
@@ -54,7 +54,7 @@ export const photosynthesisExtras: TopicExtras = {
       science:
         "Plants store the sugar they make in photosynthesis as starch. Iodine turns blue-black when it touches starch, so the leaf darkens — proof that the leaf has been making and storing food. The alcohol step removes the green chlorophyll so the colour change is easy to see.",
       safety:
-        "Do this whole experiment with an adult, who should handle both the boiling water and the alcohol. Alcohol vapour catches fire very easily: switch off the hob and put out any flames before opening the bottle, open a window, and never heat alcohol directly. Protect your eyes. Iodine stains skin and clothes, so wash your hands afterwards.",
+        "Do this whole experiment with an adult, who should handle both the boiling water and the alcohol. Alcohol vapour catches fire very easily: check that no hob, heater or flame is on before opening the bottle, open a window, and never heat alcohol on a hob or in a microwave. Wear your safety glasses or goggles. Iodine stains skin and clothes, so wash your hands afterwards.",
     },
   ],
   bonusDiagrams: [

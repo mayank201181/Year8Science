@@ -45,7 +45,7 @@ CHAPTERS = [
             {"id": "sound", "cap": "It's about a **million times faster than sound**, which is why you see a firework burst before you hear the bang."},
             {"id": "luminous", "cap": "A **luminous** object **makes its own light**: the Sun, a lamp, a flame, a glowing screen."},
             {"id": "nonlum", "cap": "A **non-luminous** object makes no light of its own: a book, an apple, even you."},
-            {"id": "see", "cap": "So how do we see it? **We see an object when light reflects off it and enters our eye.**"},
+            {"id": "see", "cap": "So how do we see it? **We see a non-luminous object when light reflects off it and enters our eye.**"},
             {"id": "eyes", "cap": "Light goes from the source, to the object, into your eye. Your eyes don't send anything out; they only **receive** light."},
             {"id": "moon", "cap": "And the Moon? It looks bright, but it's **non-luminous**. It simply reflects sunlight."},
         ],

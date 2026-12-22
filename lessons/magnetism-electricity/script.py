@@ -125,7 +125,7 @@ CHAPTERS = [
             {"id": "uses", "cap": "Electromagnets also work **bells**, **loudspeakers**, **motors** and **relays**, which are switches worked by a small current. They even float **maglev trains**."},
             {"id": "try", "cap": "Try it: coil insulated wire thirty times round an iron nail, and touch the bare ends to a **1.5 V** cell. Count the paperclips it lifts!",
              "say": "Try it: coil insulated wire thirty times round an iron nail, and touch the bare ends to a one and a half volt cell. Count the paperclips it lifts!"},
-            {"id": "safe", "cap": "Never use the mains, and disconnect between tries, as the wire gets warm."},
+            {"id": "safe", "cap": "Never use the mains. Connect for ten seconds at most, as the wire and cell get hot."},
         ],
     },
     {
@@ -195,7 +195,7 @@ CHAPTERS = [
             {"id": "branches", "cap": "In a parallel circuit, the readings on the branches **add up** to the reading by the battery.", "pause": 1.0},
             {"id": "voltmeter", "cap": "To measure **voltage**, also called **potential difference**, you need a **voltmeter**. It reads in **volts (V)**.",
              "say": "To measure voltage, also called potential difference, you need a voltmeter. It reads in volts."},
-            {"id": "push", "cap": "Voltage is the **push** the battery gives the charge, or the energy transferred by a component."},
+            {"id": "push", "cap": "Voltage is the **push** the battery gives the charge. Across a component, it's the energy each bit of charge transfers there."},
             {"id": "across", "cap": "A voltmeter goes **in parallel**: **across** a component, on its own little branch beside it.", "pause": 0.5},
             {"id": "readings", "cap": "Across two identical bulbs in series on a **3 V** battery, each voltmeter reads **1.5 V**. Together, that's **3 V**.",
              "say": "Across two identical bulbs in series on a three volt battery, each voltmeter reads one and a half volts. Together, that's three.", "pause": 0.8},

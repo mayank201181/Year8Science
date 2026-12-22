@@ -408,7 +408,7 @@ export const chemicalReactionsExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 3,
         hint: "Check which single atom the small subscript 3 sits directly after.",
         explanation:
-          "A small subscript only multiplies the single atom it immediately follows, so CaCO₃ contains 1 calcium atom, 1 carbon atom, and 3 oxygen atoms. A very common trap is treating the small subscript 3 like a big coefficient and multiplying every element in the formula by 3.",
+          "With no brackets in the formula, a small subscript multiplies only the single atom just before it, so CaCO₃ contains 1 calcium atom, 1 carbon atom, and 3 oxygen atoms. A very common trap is treating the small subscript 3 like a big coefficient and multiplying every element in the formula by 3.",
         guideRef: "reactants-products-equations",
       },
       {

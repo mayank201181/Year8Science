@@ -5,7 +5,7 @@ import type { TopicExtras } from "../types";
 export const breathingExtras: TopicExtras = {
   lesson: { href: "/lessons/breathing.html", minutes: 13, chapters: 11 },
   interactive: "breathing-lab",
-  hook: "You breathe about 20,000 times a day without ever deciding to — but your lungs have no muscles of their own and can't pull in a single breath by themselves. So what is the hidden muscle that makes air rush in, and why would your lungs be useless on the surface of the Moon?",
+  hook: "You breathe about 22,000 times a day without ever deciding to — but your lungs have no muscles of their own and can't pull in a single breath by themselves. So what is the hidden muscle that makes air rush in, and why would your lungs be useless on the surface of the Moon?",
   didYouKnow: [
     "If you unfolded all the tiny air sacs (alveoli) in your lungs and laid them out flat, they would cover an area about the size of a badminton court.",
     "Your lungs are not symmetrical — the left lung is smaller and has only two sections instead of three, to leave room for your heart.",
@@ -53,7 +53,7 @@ export const breathingExtras: TopicExtras = {
       ],
       science:
         "The air you breathe out pushes water out of the bottle and takes its place, so the size of the air pocket shows roughly how much air your lungs can move in one breath — your 'vital capacity'. Bigger or fitter lungs can usually shift more air, which is why athletes often record larger volumes.",
-      safety: "Don't breathe IN through the tube — only blow out gently. Use a clean tube for each person, stop if you feel dizzy, and check with an adult first if you have asthma.",
+      safety: "Don't breathe IN through the tube — only blow out gently. Use a clean tube for each person, stop if you feel dizzy, and check with an adult first if you have asthma. A full bottle is heavy and the bowl may overflow, so do this in a sink or bath and ask someone to hold the bottle steady.",
     },
   ],
   bonusDiagrams: [
