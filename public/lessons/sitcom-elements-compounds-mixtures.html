@@ -2977,7 +2977,7 @@ scene('match', S => {
   const cmB1 = E('path', { d: 'M-80,-8 L-30,-8 M-80,8 L-30,8 M30,-8 L80,-8 M30,8 L80,8', stroke: '#FFFFFF', 'stroke-width': 6 }, cmol);
   const cmB2 = E('path', { d: 'M-24,-12 L24,-12 M-24,0 L24,0 M-24,12 L24,12', stroke: '#FFFFFF', 'stroke-width': 5 }, cmol);
   const cmC = mtBall(cmol, 'C', 40), cmO1 = mtBall(cmol, 'O', 40), cmO2 = mtBall(cmol, 'O', 40);
-  const cName = G(CB); const cNameT = mtRich(cName, 600, 546, '**CO_2** = carbon dioxide', { size: 36, weight: 700, fill: '#DDE6EE', boldFill: '#FFFFFF' });
+  const cName = G(CB); const cNameT = mtRich(cName, 600, 546, 'carbon dioxide', { size: 36, weight: 700, fill: '#DDE6EE', boldFill: '#FFFFFF' });
   const cStrike = strike(CB, 470, 534, 740, C.bad);
   const cX = cross(CB, 18); tr(cX, 770, 534);
   const cNew = mtChip(Lfg, 'CO = carbon monoxide: a DIFFERENT compound!', { size: 30, color: '#FF8A7A', stroke: '#FF6070' });
@@ -5642,7 +5642,7 @@ scene('traps', S => {
   const c3c = txt(c3, 368, 'ELEMENT', { size: 58, weight: 800, fill: C.good });
   const c3d = G(c3);
   [[770, 'N'], [990, 'O']].forEach(([x, s]) => { tr(ecAtom(c3d, s, 28), x - 22, 448); tr(ecAtom(c3d, s, 28), x + 22, 448); trapsRich(c3d, x, 518, s + '_2', { size: 40 }); });
-  const c3e = G(c3); txt(c3e, 568, 'not a compound', { size: 30, weight: 600, fill: '#8FA3B2' }); const c3s = strike(c3e, 772, 558, 988, C.bad);
+  const c3e = G(c3); txt(c3e, 568, 'a compound', { size: 30, weight: 600, fill: '#8FA3B2' }); const c3s = strike(c3e, 796, 558, 964, C.bad);
   // 4 Sal: mass is conserved
   const s4 = G(fx), c4 = trapsCard(s4, 4);
   const c4a = txt(c4, 262, 'DISSOLVED ≠ DESTROYED', { size: 40, weight: 800, fill: C.energy });

@@ -322,7 +322,7 @@ export const chemicalReactionsExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 1,
         hint: "Apply the defining laboratory test for whether a substance acted as a catalyst.",
         explanation:
-          "Because a catalyst is not consumed in a reaction, you recover the exact same mass (1.50 g) at the end as at the start — that is the key test for a catalyst. One of the most frequent exam mistakes is assuming the catalyst's mass drops to 0.00 g or decreases because it helped speed up the reaction.",
+          "Because a catalyst is not consumed in a reaction, you recover the exact same mass (1.50 g) at the end as at the start. That, together with the faster fizzing, shows the powder was a catalyst. One of the most frequent exam mistakes is assuming the catalyst's mass drops to 0.00 g or decreases because it helped speed up the reaction.",
         guideRef: "catalysts-examples",
       },
     ],

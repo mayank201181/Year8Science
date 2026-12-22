@@ -114,7 +114,7 @@ function AtomBuilder() {
       <div className="mt-4 grid gap-3 sm:grid-cols-3">
         <Stepper label="Protons (element)" value={p} min={1} max={20} onChange={(v) => setP(v)} color="#f43f5e" />
         <Stepper label="Neutrons (mass)" value={n} min={0} max={25} onChange={setN} color="#64748b" />
-        <Stepper label="Electrons (charge)" value={e} min={0} max={25} onChange={setE} color="#38bdf8" />
+        <Stepper label="Electrons (charge)" value={e} min={0} max={20} onChange={setE} color="#38bdf8" />
       </div>
       <button onClick={() => setE(p)} className="mt-3 rounded-lg bg-slate-800 px-3 py-1.5 text-sm font-semibold text-white hover:bg-slate-700">Make it a neutral atom</button>
     </Frame>
@@ -130,6 +130,13 @@ const MOLECULES: Record<string, [string, string, "element" | "compound"]> = {
   "1-0-2": ["CO₂", "Carbon dioxide", "compound"],
   "1-4-0": ["CH₄", "Methane", "compound"],
   "1-0-1": ["CO", "Carbon monoxide", "compound"],
+  "0-0-3": ["O₃", "Ozone", "element"],
+  "0-2-2": ["H₂O₂", "Hydrogen peroxide", "compound"],
+  "2-4-0": ["C₂H₄", "Ethene", "compound"],
+  "2-2-0": ["C₂H₂", "Ethyne", "compound"],
+  "1-4-1": ["CH₄O", "Methanol", "compound"],
+  "1-2-2": ["CH₂O₂", "Methanoic acid", "compound"],
+  "2-4-2": ["C₂H₄O₂", "Ethanoic acid (the acid in vinegar)", "compound"],
 };
 function MoleculeBuilder() {
   const [c, setC] = useState(1);
@@ -137,7 +144,6 @@ function MoleculeBuilder() {
   const [o, setO] = useState(2);
   const hit = MOLECULES[`${c}-${h}-${o}`];
   const types = [c > 0, h > 0, o > 0].filter(Boolean).length;
-  const classify = types >= 2 ? "compound" : types === 1 ? "element" : "nothing yet";
   const atoms = [
     ...Array(c).fill(["#334155", "C"]),
     ...Array(o).fill(["#ef4444", "O"]),
@@ -149,7 +155,9 @@ function MoleculeBuilder() {
       caption={
         hit
           ? `You made ${hit[1]} (${hit[0]}) — a ${hit[2]}. ${hit[2] === "element" ? "Only one kind of atom → it's an element." : "More than one kind of atom joined together → it's a compound."}`
-          : `These atoms (${classify}) don't form a common molecule. Try 2×H + 1×O = water, or 1×C + 2×O = carbon dioxide.`
+          : atoms.length === 0
+            ? "Add some atoms to start. Try 2×H + 1×O = water, or 1×C + 2×O = carbon dioxide."
+            : `These atoms (${types >= 2 ? "more than one element" : "one element"}) aren't one of the common molecules here. Try 2×H + 1×O = water, or 1×C + 2×O = carbon dioxide.`
       }
     >
       <div className="grid min-h-[72px] place-items-center rounded-xl bg-white p-3">
@@ -178,15 +186,22 @@ function ReactionRate() {
   const speed = rate < 25 ? "slow" : rate < 45 ? "medium" : "fast";
   const particles = Math.min(30, 6 + conc * 2);
   return (
-    <Frame title="Speed up a reaction" caption={`Higher temperature makes particles move faster, and higher concentration packs more particles in — both cause MORE collisions per second, so the reaction goes ${speed}. This is collision theory.`}>
+    <Frame title="Speed up a reaction" caption={`Higher temperature makes particles move faster, and higher concentration packs more particles in — both cause MORE successful collisions each second (hotter particles also hit harder), so the reaction goes ${speed}. This is collision theory.`}>
       <svg viewBox="0 0 240 90" className="w-full rounded-lg bg-slate-900">
         {Array.from({ length: particles }).map((_, i) => {
           const x = 12 + ((i * 53) % 220);
           const y = 12 + ((i * 37) % 66);
-          return <circle key={i} cx={x} cy={y} r={3 + temp / 50} fill={i % 2 ? "#34d399" : "#60a5fa"} />;
+          const tail = 2 + temp / 7;
+          const a = (i * 2.4) % (2 * Math.PI);
+          return (
+            <g key={i}>
+              <line x1={x} y1={y} x2={x - tail * Math.cos(a)} y2={y - tail * Math.sin(a)} stroke={i % 2 ? "#34d399" : "#60a5fa"} strokeWidth="1.5" opacity="0.6" />
+              <circle cx={x} cy={y} r="4" fill={i % 2 ? "#34d399" : "#60a5fa"} />
+            </g>
+          );
         })}
       </svg>
-      <p className="mt-2 text-center text-sm font-bold text-slate-700">Reaction speed: <span className={speed === "fast" ? "text-emerald-600" : speed === "slow" ? "text-rose-600" : "text-amber-600"}>{speed}</span> ({rate} collisions/sec)</p>
+      <p className="mt-2 text-center text-sm font-bold text-slate-700">Reaction speed: <span className={speed === "fast" ? "text-emerald-600" : speed === "slow" ? "text-rose-600" : "text-amber-600"}>{speed}</span> (longer trails = faster particles)</p>
       <div className="mt-2 grid gap-3 sm:grid-cols-2">
         <Stepper label="Temperature" value={temp} min={0} max={100} onChange={setTemp} color="#f97316" />
         <Stepper label="Concentration" value={conc} min={1} max={10} onChange={setConc} color="#22c55e" />
@@ -206,7 +221,7 @@ function RespirationLab() {
       title="Exercise & respiration"
       caption={
         anaerobic
-          ? `Sprinting! Your muscles need energy faster than oxygen can arrive, so they switch to ANAEROBIC respiration: glucose → lactic acid (+ a little energy). That lactic acid is the burn you feel.`
+          ? `Sprinting! Your muscles need energy faster than oxygen can arrive, so they also use ANAEROBIC respiration: glucose → lactic acid (+ a little energy). That lactic acid is the burn you feel.`
           : `At this effort your cells get enough oxygen for AEROBIC respiration: glucose + oxygen → carbon dioxide + water (+ lots of energy). Heart and breathing rates rise to deliver more oxygen.`
       }
     >
@@ -241,7 +256,7 @@ function BreathingLab() {
           <path d="M60 18 V40" stroke="#475569" strokeWidth="3" />
           <ellipse cx="42" cy={inhaling ? 78 : 66} rx={inhaling ? 20 : 15} ry={inhaling ? 30 : 22} fill="#fca5a5" />
           <ellipse cx="78" cy={inhaling ? 78 : 66} rx={inhaling ? 20 : 15} ry={inhaling ? 30 : 22} fill="#fca5a5" />
-          <path d={inhaling ? "M20 110 Q60 116 100 110" : "M20 104 Q60 84 100 104"} stroke="#1d4ed8" strokeWidth="4" fill="none" />
+          <path d={inhaling ? "M20 110 Q60 106 100 110" : "M20 104 Q60 84 100 104"} stroke="#1d4ed8" strokeWidth="4" fill="none" />
           <text x="60" y="126" fontSize="8" textAnchor="middle" fill="#1e3a8a">diaphragm</text>
         </svg>
         <div className="flex-1">
@@ -292,7 +307,7 @@ function ForcesLab() {
   const dir = res > 0 ? "right" : "left";
   const caption = balanced
     ? "The forces are balanced (resultant = 0 N). The object stays still, or keeps moving at a steady speed — its motion does not change."
-    : `Unbalanced! There's a resultant force of ${Math.abs(res)} N to the ${dir}, so the object accelerates (speeds up) to the ${dir}. Bigger resultant → bigger acceleration.`;
+    : `Unbalanced! There's a resultant force of ${Math.abs(res)} N to the ${dir}, so an object that starts still speeds up to the ${dir}. Bigger resultant → bigger acceleration.`;
   return (
     <Frame title="Balanced vs unbalanced forces" caption={caption}>
       <svg viewBox="0 0 240 80" className="w-full rounded-lg bg-slate-900">
@@ -300,8 +315,8 @@ function ForcesLab() {
         {left > 0 && <line x1={100} y1="42" x2={100 - left * 4} y2="42" stroke="#f87171" strokeWidth="4" markerEnd="url(#al)" />}
         {right > 0 && <line x1={140} y1="42" x2={140 + right * 4} y2="42" stroke="#34d399" strokeWidth="4" markerEnd="url(#ar)" />}
         <defs>
-          <marker id="al" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M8,0 L0,4 L8,8" fill="#f87171" /></marker>
-          <marker id="ar" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#34d399" /></marker>
+          <marker id="al" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 Z" fill="#f87171" /></marker>
+          <marker id="ar" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 Z" fill="#34d399" /></marker>
         </defs>
         <text x="120" y="72" fontSize="9" textAnchor="middle" fill="#94a3b8">{balanced ? "balanced — no change in motion" : `resultant ${Math.abs(res)} N → ${dir}`}</text>
       </svg>
@@ -315,13 +330,13 @@ function ForcesLab() {
 
 // ---- 8) Energy stores & transfers ----------------------------------------
 const SCENARIOS: { emoji: string; label: string; stores: string; transfer: string }[] = [
-  { emoji: "🚗", label: "Moving car", stores: "kinetic (+ chemical in fuel)", transfer: "chemical store (fuel) → kinetic store, by heating & mechanically" },
+  { emoji: "🚗", label: "Moving car", stores: "kinetic (plus chemical, in the fuel)", transfer: "chemical store of the fuel → kinetic store of the car (plus a lot wasted to thermal stores by heating)" },
   { emoji: "🏹", label: "Stretched bow", stores: "elastic potential", transfer: "elastic store → kinetic store of the arrow (mechanically)" },
   { emoji: "☕", label: "Hot drink", stores: "thermal (internal)", transfer: "thermal store of the drink → thermal store of the room (by heating)" },
-  { emoji: "🔦", label: "Battery torch", stores: "chemical → electrical", transfer: "chemical store → (electrically) → light + thermal stores" },
+  { emoji: "🔦", label: "Battery torch", stores: "chemical (in the battery)", transfer: "chemical store → (electrically) → the bulb, then by light and heating → thermal store of the surroundings" },
   { emoji: "⬆️", label: "Ball held up high", stores: "gravitational potential", transfer: "gravitational store → kinetic store as it falls" },
-  { emoji: "💨", label: "Wind turbine", stores: "kinetic → electrical", transfer: "kinetic store of the wind → electrical (generator, mechanically)" },
-  { emoji: "☀️", label: "The Sun", stores: "nuclear", transfer: "nuclear store → radiation (light) → thermal store of the Earth" },
+  { emoji: "💨", label: "Wind turbine", stores: "kinetic (in the moving air)", transfer: "kinetic store of the wind → (mechanically) → kinetic store of the blades → (electrically, by the generator) → homes" },
+  { emoji: "☀️", label: "The Sun", stores: "nuclear", transfer: "nuclear store → (by radiation, including light) → thermal store of the Earth" },
   { emoji: "🧲", label: "Two magnets", stores: "magnetic", transfer: "magnetic store → kinetic store as they snap together" },
 ];
 function EnergyStores() {

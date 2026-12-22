@@ -115,8 +115,8 @@ scene('menu', S => {
   { const a = textWidth('magnesium', WS, FD, 800), b = textWidth('+', WS, FD, 800), c = textWidth('oxygen', WS, FD, 800), gap = 14, tot = a + b + c + 2 * gap;
     let x = LCX - tot / 2; attr(wMg, 'x', x + a / 2); x += a + gap; attr(wPlus, 'x', x + b / 2); x += b + gap; attr(wO, 'x', x + c / 2);
     [wMg, wPlus, wO].forEach(e => attr(e, 'y', 352)); }
-  const icWL = G(bw); { const m = mnMg(icWL, 22); tr(m, LCX - 60, 412); const o2 = molO2(icWL, 17, { letter: true }); tr(o2, LCX + 70, 412); T(icWL, LCX + 6, 422, '+', { size: 30, weight: 800, anchor: 'middle', fill: C.muted }); }
-  const icWR = G(bw); tr(mnMgO(icWR, 22), RCX, 412);
+  const icWL = G(bw); { const m = mnMg(icWL, 20); tr(m, LCX - 110, 412); tr(mnMg(icWL, 20), LCX - 62, 412); const o2 = molO2(icWL, 17, { letter: true }); tr(o2, LCX + 70, 412); T(icWL, LCX - 4, 422, '+', { size: 30, weight: 800, anchor: 'middle', fill: C.muted }); }
+  const icWR = G(bw); tr(mnMgO(icWR, 20), RCX - 58, 412); tr(mnMgO(icWR, 20), RCX + 62, 412);
   // symbol equation
   const sL = tkFormula(bw, LCX, 360, '2Mg + O2', { size: 58 });
   const sR = tkFormula(bw, RCX, 360, '2MgO', { size: 58 });

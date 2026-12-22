@@ -67,9 +67,10 @@ export const soundExtras: TopicExtras = {
   <circle cx="205" cy="80" r="3" fill="#1b6be2" />
   <circle cx="235" cy="80" r="3" fill="#1b6be2" />
   <circle cx="265" cy="80" r="3" fill="#1b6be2" />
-  <text x="85" y="120" font-size="10" fill="#444">squashed</text>
-  <text x="195" y="120" font-size="10" fill="#444">squashed</text>
-  <text x="140" y="50" font-size="10" fill="#444">stretched</text>
+  <text x="100" y="118" font-size="10" text-anchor="middle" fill="#444">squashed</text>
+  <text x="200" y="118" font-size="10" text-anchor="middle" fill="#444">squashed</text>
+  <text x="147" y="50" font-size="10" text-anchor="middle" fill="#444">stretched</text>
+  <path d="M100 108V88M200 108V88M147 54V72" stroke="#666" stroke-width="0.9"/>
   <line x1="80" y1="30" x2="290" y2="30" stroke="#888" stroke-width="1" />
   <polygon points="290,30 282,26 282,34" fill="#888" />
   <text x="120" y="22" font-size="10" fill="#444">wave travels this way</text>

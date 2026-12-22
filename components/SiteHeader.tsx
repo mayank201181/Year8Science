@@ -37,7 +37,7 @@ export function SiteHeader() {
           </Link>
         </div>
 
-        <nav className="hidden items-center gap-1 text-sm font-medium text-slate-600 sm:flex">
+        <nav className="hidden items-center gap-1 text-sm font-medium text-slate-600 lg:flex">
           <Link href="/" className="rounded-lg px-3 py-1.5 hover:bg-slate-100">
             Topics
           </Link>
@@ -84,7 +84,7 @@ export function SiteHeader() {
               🔥 <span className="tabular-nums">{streak.count}</span>
             </span>
           )}
-          <Link href="/cram" className="flex items-center gap-1 rounded-full border border-rose-200 bg-rose-50 px-2.5 py-1.5 text-xs font-bold text-rose-700 sm:hidden" title="Custom Exam Cram Sheet">🚨 Cram</Link>
+          <Link href="/cram" className="flex items-center gap-1 rounded-full border border-rose-200 bg-rose-50 px-2.5 py-1.5 text-xs font-bold text-rose-700 lg:hidden" title="Custom Exam Cram Sheet">🚨 Cram</Link>
           <Link
             href="/progress"
             className="flex items-center gap-2 rounded-full border border-amber-200 bg-amber-50 px-3 py-1.5 text-sm font-semibold text-amber-700 hover:bg-amber-100"
@@ -111,11 +111,11 @@ export function SiteHeader() {
               </button>
               {menu && (
                 <div className="absolute right-0 mt-2 w-48 overflow-hidden rounded-xl border border-slate-200 bg-white py-1 shadow-lg">
-                  <a href="/season1/index.html" target="_blank" rel="noopener noreferrer" onClick={() => setMenu(false)} className="block px-4 py-2 text-sm font-bold text-rose-600 hover:bg-rose-50 sm:hidden">🍿 Gemini Sitcoms</a>
-                  <a href="/lessons/claude-sitcom.html" target="_blank" rel="noopener noreferrer" onClick={() => setMenu(false)} className="block px-4 py-2 text-sm font-bold text-violet-700 hover:bg-violet-50 sm:hidden">🎬 Claude Sitcoms</a>
-                  <Link href="/shorts" onClick={() => setMenu(false)} className="block px-4 py-2 text-sm font-bold text-indigo-600 hover:bg-indigo-50 sm:hidden">📱 Concept Shorts</Link>
-                  <Link href="/cram" onClick={() => setMenu(false)} className="block px-4 py-2 text-sm font-bold text-rose-600 hover:bg-rose-50 sm:hidden">🚨 Exam Cram Sheet</Link>
-                  <Link href="/progress" onClick={() => setMenu(false)} className="block px-4 py-2 text-sm text-slate-700 hover:bg-slate-50 sm:hidden">My Progress</Link>
+                  <a href="/season1/index.html" target="_blank" rel="noopener noreferrer" onClick={() => setMenu(false)} className="block px-4 py-2 text-sm font-bold text-rose-600 hover:bg-rose-50 lg:hidden">🍿 Gemini Sitcoms</a>
+                  <a href="/lessons/claude-sitcom.html" target="_blank" rel="noopener noreferrer" onClick={() => setMenu(false)} className="block px-4 py-2 text-sm font-bold text-violet-700 hover:bg-violet-50 lg:hidden">🎬 Claude Sitcoms</a>
+                  <Link href="/shorts" onClick={() => setMenu(false)} className="block px-4 py-2 text-sm font-bold text-indigo-600 hover:bg-indigo-50 lg:hidden">📱 Concept Shorts</Link>
+                  <Link href="/cram" onClick={() => setMenu(false)} className="block px-4 py-2 text-sm font-bold text-rose-600 hover:bg-rose-50 lg:hidden">🚨 Exam Cram Sheet</Link>
+                  <Link href="/progress" onClick={() => setMenu(false)} className="block px-4 py-2 text-sm text-slate-700 hover:bg-slate-50 lg:hidden">My Progress</Link>
                   {guest && <ChangeNameLink className="block w-full px-4 py-2 text-left text-sm text-slate-700 hover:bg-slate-50">✏️ Change name</ChangeNameLink>}
                   {!guest && (
                     <>

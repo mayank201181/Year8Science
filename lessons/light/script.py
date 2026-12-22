@@ -214,7 +214,7 @@ CHAPTERS = [
             {"id": "white", "cap": "And all **three** together make **white** light.", "pause": 0.8},
             {"id": "secondary", "cap": "Yellow, cyan and magenta are the **secondary colours of light**.",
              "say": "Yellow, Sian and magenta are the secondary colours of light."},
-            {"id": "screen", "cap": "That's how a phone or TV screen works. It has no yellow or white lights at all: just tiny **red, green and blue** dots."},
+            {"id": "screen", "cap": "That's how a phone or TV screen works. Most have no yellow or white dots at all: just tiny **red, green and blue** ones."},
             {"id": "amounts", "cap": "By lighting them in different amounts, it makes every colour you see, even white."},
             {"id": "cones", "cap": "It works because your eye senses colour with just three kinds of cells, called **cones**: red, green and blue. Your brain mixes their signals."},
             {"id": "paint", "cap": "Mixing **paints** is the opposite. Each pigment **absorbs**, or subtracts, light, so mixing paints makes darker, muddier colours."},

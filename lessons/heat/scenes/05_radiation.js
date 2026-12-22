@@ -375,8 +375,8 @@ scene('radiation', S => {
   // the mnemonic
   const catG = G(gThree);
   const catChip = G(catG);
-  const catSegs = [['C', Y, 800], ['ats ', C.ink], ['C', Y, 800], ['an’t ', C.ink], ['R', Y, 800], ['adiate', C.ink]];
-  const catW = textWidth('Cats Can’t Radiate', 44, FD, 700) + 70;
+  const catSegs = [['C', Y, 800], ['ool ', C.ink], ['C', Y, 800], ['ats ', C.ink], ['R', Y, 800], ['adiate', C.ink]];
+  const catW = textWidth('Cool Cats Radiate', 44, FD, 700) + 70;
   E('rect', { x: 640 - catW / 2, y: 132, width: catW, height: 76, rx: 38, fill: C.card2, stroke: Y, 'stroke-width': 3 }, catChip);
   rich(catChip, 640, 186, catSegs, { size: 44, weight: 700, anchor: 'middle' });
   const cat = G(catG); tr(cat, 640 - catW / 2 - 66, 172);

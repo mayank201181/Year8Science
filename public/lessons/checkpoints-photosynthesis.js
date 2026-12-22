@@ -39,7 +39,7 @@
       title: 'Gus’s careers day',
       words: [['Uses of glucose', 'respiration, starch (storage), cellulose (cell walls), proteins (growth) — Really Sweet Crunchy Plants'], ['Starch', 'insoluble, so it is good for storage'], ['Plants respire all the time', 'day and night'], ['Nitrates', 'needed to make proteins'], ['Magnesium & chlorosis', 'magnesium is needed for chlorophyll; without it leaves turn yellow (chlorosis)'], ['Dry mass', 'most comes from carbon dioxide in the air']],
       qs: [
-        { q: 'A plant’s leaves turn yellow. Which mineral is most likely missing?', o: ['Nitrate', 'Magnesium', 'Iron oxide', 'Calcium carbonate'], a: 1, e: 'Magnesium is needed to make chlorophyll; without it leaves go yellow (chlorosis).' },
+        { q: 'A plant’s leaves turn yellow. Which mineral, needed to make chlorophyll, is most likely missing?', o: ['Nitrate', 'Magnesium', 'Iron oxide', 'Calcium carbonate'], a: 1, e: 'Magnesium is needed to make chlorophyll; without it leaves go yellow (chlorosis).' },
         { q: 'Why do plants store glucose as starch?', o: ['Starch is green', 'Starch is insoluble', 'Starch is a gas', 'Starch makes light'], a: 1, e: 'Starch is insoluble, so it does not upset the cell’s water balance.' }
       ]
     },

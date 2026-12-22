@@ -5,7 +5,7 @@
   var CP = {
     cold: {
       title: "Cold open",
-      words: [["Thermal energy (heat)", "A form of energy, commonly called heat, that only travels one way."], ["Joule (J)", "The unit used to measure thermal energy (heat)."], ["Thermometer", "A device that measures temperature and reads it out in °C."]],
+      words: [["Thermal energy (heat)", "A form of energy, commonly called heat, that only flows from hotter to colder."], ["Joule (J)", "The unit used to measure thermal energy (heat)."], ["Thermometer", "A device that measures temperature and reads it out in °C."]],
       qs: [
         { q: "What unit is thermal energy (heat) measured in?", o: ["Degrees Celsius (°C)", "Joules (J)", "Newtons (N)", "Kilograms (kg)"], a: 1, e: "Thermal energy, commonly called heat, is measured in joules (J)." },
         { q: "A student records two readings in a science lab: 500 J and 34 °C. Which reading measures thermal energy (heat)?", o: ["500 J, because thermal energy is measured in joules", "34 °C, because °C is the unit for thermal energy", "Both readings measure thermal energy on different scales", "Neither reading relates to thermal energy or a thermometer"], a: 0, e: "Thermal energy (heat) is measured in joules (J), while a thermometer displays temperature in °C." }

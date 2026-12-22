@@ -5,7 +5,7 @@ import type { TopicExtras } from "../types";
 export const periodicTableExtras: TopicExtras = {
   lesson: { href: "/lessons/periodic-table.html", minutes: 14, chapters: 11 },
   interactive: "atom-builder",
-  hook: "In 1869 a Russian chemist arranged the known elements into a grid and left gaps where no element was known yet — then dared to predict the exact weight and colour of things nobody had ever seen. A few years later, those mystery elements were found, matching his guesses almost perfectly. How could a table predict the future?",
+  hook: "In 1869 a Russian chemist arranged the known elements into a grid and left gaps where no element was known yet — then dared to predict the exact weight and colour of things nobody had ever seen. Within 17 years, three of those mystery elements had been found, and they matched his predictions remarkably closely. How could a table predict the future?",
   didYouKnow: [
     "When Dmitri Mendeleev drew his table he left empty boxes for elements not yet discovered, and predicted gallium and germanium so accurately that when they were found years later his guesses were nearly spot on.",
     "Helium was discovered in the Sun before it was ever found on Earth — scientists spotted a strange colour in sunlight in 1868, which is why it is named after 'Helios', the Greek word for the Sun.",
@@ -28,7 +28,7 @@ export const periodicTableExtras: TopicExtras = {
         "Sort them into two piles: 'magnetic' and 'not magnetic'.",
         "Look at your magnetic pile — most will contain iron, nickel or cobalt.",
       ],
-      science: "Only a few elements — iron, nickel and cobalt — are strongly attracted to magnets. Many shiny 'metals' like aluminium and copper are not magnetic at all, which shows that the elements in the periodic table have very different properties even though they are all metals. The magnet is sorting elements by a hidden property of their atoms.",
+      science: "Only a few elements — iron, nickel and cobalt — are strongly attracted to magnets. Many shiny 'metals' like aluminium and copper are not magnetic at all, which shows that metal elements can have very different properties from one another even though they are all metals. The magnet is sorting elements by a hidden property of their atoms.",
     },
     {
       title: "Grow Your Own Salt Crystals",
@@ -60,8 +60,16 @@ export const periodicTableExtras: TopicExtras = {
     <rect x="54" y="64" width="22" height="22" fill="#bcd9f0"/>
     <rect x="30" y="88" width="22" height="22" fill="#bcd9f0"/>
     <rect x="54" y="88" width="22" height="22" fill="#bcd9f0"/>
-    <rect x="246" y="88" width="22" height="22" fill="#f7d6a6"/>
-    <rect x="270" y="88" width="22" height="22" fill="#f7d6a6"/>
+    <rect x="174" y="64" width="22" height="22" fill="#f7d6a6"/>
+    <rect x="198" y="64" width="22" height="22" fill="#c8e6c8"/>
+    <rect x="222" y="64" width="22" height="22" fill="#c8e6c8"/>
+    <rect x="246" y="64" width="22" height="22" fill="#c8e6c8"/>
+    <rect x="270" y="64" width="22" height="22" fill="#c8e6c8"/>
+    <rect x="174" y="88" width="22" height="22" fill="#bcd9f0"/>
+    <rect x="198" y="88" width="22" height="22" fill="#f7d6a6"/>
+    <rect x="222" y="88" width="22" height="22" fill="#c8e6c8"/>
+    <rect x="246" y="88" width="22" height="22" fill="#c8e6c8"/>
+    <rect x="270" y="88" width="22" height="22" fill="#c8e6c8"/>
     <rect x="294" y="88" width="22" height="22" fill="#c8e6c8"/>
     <rect x="294" y="64" width="22" height="22" fill="#c8e6c8"/>
     <rect x="294" y="40" width="22" height="22" fill="#c8e6c8"/>
@@ -80,20 +88,7 @@ export const periodicTableExtras: TopicExtras = {
     },
     {
       title: "What's Inside an Atom",
-      svg: `<svg viewBox="0 0 320 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram of an atom showing a central nucleus of protons and neutrons with electrons orbiting around it">
-  <rect x="0" y="0" width="320" height="220" fill="#fffdf7"/>
-  <ellipse cx="160" cy="110" rx="120" ry="70" fill="none" stroke="#88a" stroke-width="1.5" stroke-dasharray="4 4"/>
-  <ellipse cx="160" cy="110" rx="70" ry="100" fill="none" stroke="#88a" stroke-width="1.5" stroke-dasharray="4 4"/>
-  <circle cx="160" cy="110" r="22" fill="#f4a3a3" stroke="#a84747" stroke-width="2"/>
-  <circle cx="153" cy="104" r="6" fill="#d04a4a"/>
-  <circle cx="167" cy="106" r="6" fill="#d04a4a"/>
-  <circle cx="158" cy="118" r="6" fill="#8a8a8a"/>
-  <circle cx="280" cy="110" r="7" fill="#4a8ad0"/>
-  <circle cx="160" cy="10" r="7" fill="#4a8ad0"/>
-  <text x="160" y="200" font-size="11" text-anchor="middle" fill="#a84747">Nucleus: protons (+) and neutrons</text>
-  <line x1="270" y1="110" x2="240" y2="110" stroke="#4a8ad0" stroke-width="1"/>
-  <text x="170" y="20" font-size="11" fill="#4a8ad0">Electrons (-) orbit the nucleus</text>
-</svg>`,
+      svg: `<svg viewBox="0 0 320 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram of an atom: a central nucleus of two protons and two neutrons, with two electrons orbiting in the first shell"><rect x="0" y="0" width="320" height="220" fill="#fffdf7"/><circle cx="112" cy="110" r="84" fill="none" stroke="#88a" stroke-width="1.5" stroke-dasharray="4 4"/><circle cx="112" cy="110" r="30" fill="#fbdcdc" stroke="#a84747" stroke-width="2"/><circle cx="101" cy="101" r="10" fill="#d04a4a"/><text x="101" y="105.5" font-size="13" text-anchor="middle" fill="#fff">+</text><circle cx="123" cy="101" r="10" fill="#8a8a8a"/><circle cx="101" cy="121" r="10" fill="#8a8a8a"/><circle cx="123" cy="121" r="10" fill="#d04a4a"/><text x="123" y="125.5" font-size="13" text-anchor="middle" fill="#fff">+</text><circle cx="112" cy="26" r="8" fill="#4a8ad0"/><text x="112" y="30.3" font-size="13" text-anchor="middle" fill="#fff">−</text><circle cx="112" cy="194" r="8" fill="#4a8ad0"/><text x="112" y="198.3" font-size="13" text-anchor="middle" fill="#fff">−</text><path d="M121 26H202" stroke="#2f6fb5" stroke-width="1"/><path d="M143 110H202" stroke="#a84747" stroke-width="1"/><g font-size="11"><text x="206" y="24" fill="#2f6fb5">Electrons (−)</text><text x="206" y="38" fill="#2f6fb5">orbit the nucleus</text><text x="206" y="107" fill="#a84747">Nucleus:</text><text x="206" y="121" fill="#a84747">protons (+)</text><text x="206" y="135" fill="#666">and neutrons (0)</text></g></svg>`,
       caption: "Each element has a different number of protons in its nucleus, and that number is its place on the periodic table.",
     },
   ],

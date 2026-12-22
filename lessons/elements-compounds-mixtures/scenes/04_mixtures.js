@@ -288,7 +288,7 @@ scene('mixtures', S => {
     key.w = kx - 30;
     return { g, bar, con, z, atoms, key, x };
   }
-  const brr = rng(61);
+  const brr = rng(24);
   const brassPick = () => (brr() < 0.7 ? EL.Cu : EL.Zn);
   const brass = alloySide(300, 'brass', 'BRASS', ['#F6D57A', '#B88A2A', '#FCEBB0', '#8C6418'], brassPick, [['copper', EL.Cu, 12], ['zinc', EL.Zn, 12]], 'mixBrass');
   const steel = alloySide(900, 'steel', 'STEEL', ['#DDE4EA', '#8796A5', '#F3F7FA', '#5D6B78'], () => EL.Fe, [['iron', EL.Fe, 12], ['carbon', C.carbon, 8]], 'mixSteel');
@@ -297,7 +297,7 @@ scene('mixtures', S => {
   carbons.forEach(c => tr(c.el, c.x, c.y));
   // looks: the brass recipe changes from 70 : 30 to 60 : 40 (some copper atoms become zinc)
   const cuSites = brass.atoms.filter(o => o.col === EL.Cu && Math.hypot(o.x, o.y) < ZA - 20);
-  const swaps = [0, 3, 6, 9, 12].map(k => cuSites[(k * 5) % cuSites.length]).filter(Boolean);
+  const swaps = [0, 3, 6].map(k => cuSites[(k * 5) % cuSites.length]).filter(Boolean);
   swaps.forEach(o => { o.zn = sphere(brass.z.inner, EL.Zn, 19); op(o.zn, 0); });
   const looksG = G(Dg);
   const lk1 = T(looksG, 330, 462, 'looks like one metal', { size: 34, weight: 700, anchor: 'middle' });

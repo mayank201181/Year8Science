@@ -113,7 +113,7 @@ scene('traps', S => {
   const c3c = txt(c3, 368, 'ELEMENT', { size: 58, weight: 800, fill: C.good });
   const c3d = G(c3);
   [[770, 'N'], [990, 'O']].forEach(([x, s]) => { tr(ecAtom(c3d, s, 28), x - 22, 448); tr(ecAtom(c3d, s, 28), x + 22, 448); trapsRich(c3d, x, 518, s + '_2', { size: 40 }); });
-  const c3e = G(c3); txt(c3e, 568, 'not a compound', { size: 30, weight: 600, fill: '#8FA3B2' }); const c3s = strike(c3e, 772, 558, 988, C.bad);
+  const c3e = G(c3); txt(c3e, 568, 'a compound', { size: 30, weight: 600, fill: '#8FA3B2' }); const c3s = strike(c3e, 796, 558, 964, C.bad);
   // 4 Sal: mass is conserved
   const s4 = G(fx), c4 = trapsCard(s4, 4);
   const c4a = txt(c4, 262, 'DISSOLVED ≠ DESTROYED', { size: 40, weight: 800, fill: C.energy });

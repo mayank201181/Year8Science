@@ -1055,7 +1055,7 @@ window.PHYS_SCENES = {
   };
 
   function esc(s) { return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
-  function mdBold(s) { return esc(s).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>'); }
+  function mdBold(s) { return esc(s).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/\*([^*\s][^*]*)\*/g, '<em>$1</em>'); }
   function cleanSpeechText(s) {
     return String(s)
       .replace(/\*\*/g, '').replace(/\*/g, '')

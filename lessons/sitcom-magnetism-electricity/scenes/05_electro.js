@@ -245,7 +245,7 @@ scene('electro', S => {
   const ltSol = scLowerThird(hud, ...DR_LOWER.sol);
   const kwSol = elChip(hud, 'SOLENOID', { size: 50, fill: DR_COPPER, color: '#FFFFFF', stroke: '#FFD9AE', sw: 4 });
   const kwCoil = elChip(hud, '= a coil of wire', { size: 32 });
-  const kwNail = elChip(hud, 'round an iron nail', { size: 32 });
+  const kwNail = elChip(hud, '(my core: an iron nail)', { size: 32 });
   const scarf = elPaper(hud, 260, 290, { fill: '#FBF7EC' });
   { const n = elNail(scarf, '#B9C4CF'); tr(n, 0, -10, 0.62);
     const sc = G(scarf);

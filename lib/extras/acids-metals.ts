@@ -7,7 +7,7 @@ export const acidsMetalsExtras: TopicExtras = {
   interactive: "ph-slider",
   hook: "Chop a red cabbage and you have accidentally made a spy gadget: a liquid that flashes pink, purple or green depending on what secret it touches. What is it actually detecting, and could you use it to unmask the hidden chemicals in your own kitchen?",
   didYouKnow: [
-    "Your stomach is full of hydrochloric acid strong enough to dissolve metal, yet it does not dissolve you because your stomach lining grows a fresh protective coat every few days.",
+    "Your stomach is full of hydrochloric acid strong enough to dissolve metal, yet it does not dissolve you because a thick layer of mucus protects your stomach lining, and the lining's cells are replaced every few days.",
     "Diluting an acid and neutralising it are different: adding water lowers its concentration, while adding a suitable base causes a chemical reaction.",
     "The pH scale is logarithmic: lemon juice (pH 2) is about ten times more acidic than orange juice (pH 3) and a hundred times more acidic than tomato juice (pH 4).",
     "Some metals are so reactive that they fizz, hiss or even catch fire in plain water — caesium can explode the instant it touches a puddle.",
@@ -34,7 +34,7 @@ export const acidsMetalsExtras: TopicExtras = {
       science:
         "Red cabbage contains a dye that changes shape, and therefore colour, depending on how many hydrogen ions surround it. Acids turn it red or pink, neutral liquids stay purple, and alkalis turn it blue or green. You have built a homemade pH scale that sorts your kitchen liquids by acidity.",
       safety:
-        "Use warm tap water rather than boiling water, and only taste-test nothing — soapy water and cleaning liquids are not for drinking.",
+        "Use warm tap water rather than boiling water, and never taste any of the liquids. Use only the test liquids listed: do not test or mix bleach or other cleaning products.",
     },
   ],
   bonusDiagrams: [
@@ -57,14 +57,14 @@ export const acidsMetalsExtras: TopicExtras = {
   <rect x="360" y="40" width="30" height="28" fill="#5e35b1"/>
   <rect x="390" y="40" width="30" height="28" fill="#8e24aa"/>
   <rect x="420" y="40" width="30" height="28" fill="#6a1b9a"/>
-  <text x="45" y="84" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#374151">0</text>
-  <text x="225" y="84" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#374151">7</text>
-  <text x="435" y="84" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#374151">14</text>
-  <text x="60" y="108" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#991b1b">ACID</text>
-  <text x="225" y="108" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#1b5e20">NEUTRAL</text>
+  <text x="30" y="84" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#374151">0</text>
+  <text x="240" y="84" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#374151">7</text>
+  <text x="450" y="84" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#374151">14</text>
+  <text x="90" y="108" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#991b1b">ACID</text>
+  <text x="240" y="108" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#1b5e20">NEUTRAL</text>
   <text x="405" y="108" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#4a148c">ALKALI</text>
-  <text x="60" y="130" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#374151">lemon</text>
-  <text x="225" y="130" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#374151">pure water</text>
+  <text x="90" y="130" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#374151">lemon</text>
+  <text x="240" y="130" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#374151">pure water</text>
   <text x="405" y="130" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#374151">bleach</text>
 </svg>`,
       caption:

@@ -8,7 +8,7 @@
       words: [["Cell", "A single electrical energy source, such as one 1.5 V unit."], ["Battery", "Two or more cells joined together to supply a circuit."]],
       qs: [
         { q: "What is the difference between a cell and a battery?", o: ["A battery is one unit; a cell is two or more joined.", "A cell is one unit; a battery is two or more cells joined.", "A cell uses rubber bands; a battery uses only metal wires.", "A cell and a battery both mean a single 1.5 V unit."], a: 1, e: "One individual power unit is a cell, whereas two or more cells joined together make a battery." },
-        { q: "A torch holds two 1.5 V cells joined together, while Cecil sits alone in the drawer. Which statement is correct?", o: ["Both the torch's cells and Cecil are single cells.", "Both the torch's cells and Cecil are batteries.", "The torch has a single cell, and Cecil is a battery.", "The torch has a battery, and Cecil is a single cell."], a: 3, e: "Two or more cells joined together form a battery, while one 1.5 V unit on its own is a single cell." }
+        { q: "A torch holds two 1.5 V cells joined together, while Cecil sits alone in the drawer. Which statement is correct?", o: ["The torch has a single cell, and Cecil is a single cell too.", "Both the torch's cells and Cecil are batteries.", "The torch has a single cell, and Cecil is a battery.", "The torch has a battery, and Cecil is a single cell."], a: 3, e: "Two or more cells joined together form a battery, while one 1.5 V unit on its own is a single cell." }
       ]
     },
     loop: {

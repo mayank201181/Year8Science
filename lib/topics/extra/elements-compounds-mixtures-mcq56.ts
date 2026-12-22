@@ -50,7 +50,7 @@ export const elementsCompoundsMixturesExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 3,
         hint: "Ask both particle-picture questions: are the bonded atoms different types, and is every cluster identical?",
         explanation:
-          "Every cluster contains two different atom types (red and white) chemically bonded in the same fixed 1:2 ratio, with no other particles mixed in, so it is a pure compound (just like H2O). A common misconception is calling any diagram with two colours a mixture, forgetting that bonding different atoms creates a compound.",
+          "Every cluster contains two different atom types (red and white) chemically bonded in the same fixed 1:2 ratio, with no other particles mixed in, so it is a pure compound (just like H₂O). A common misconception is calling any diagram with two colours a mixture, forgetting that bonding different atoms creates a compound.",
         guideRef: "atoms-molecules",
       },
       {
@@ -66,7 +66,7 @@ export const elementsCompoundsMixturesExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 1,
         hint: "Think about whether the metals in an alloy like brass are chemically bonded in a fixed ratio.",
         explanation:
-          "Brass is an alloy — a mixture of copper and zinc that are not chemically bonded, so their ratio can be varied freely — whereas water (H2O) is a compound locked in a fixed 2:1 ratio. A frequent misconception is classifying an alloy as a compound simply because it looks like one solid shiny metal.",
+          "Brass is an alloy — a mixture of copper and zinc that are not chemically bonded, so their ratio can be varied freely — whereas water (H₂O) is a compound locked in a fixed 2:1 ratio. A frequent misconception is classifying an alloy as a compound simply because it looks like one solid shiny metal.",
         guideRef: "mixtures",
       },
       {
@@ -168,23 +168,23 @@ export const elementsCompoundsMixturesExtraMcqPapers: Paper<MCQ>[] = [
       {
         id: "elements-compounds-mixtures-mcq-p5-q11",
         question:
-          "Which statement accurately compares the total number of atoms shown in the formulae NaCl, H2O and CO2?",
+          "Which statement accurately compares the total number of atoms shown in the formulae NaCl, H₂O and CO₂?",
         options: [
           "All three formulae show exactly 2 atoms because no small number is greater than 2",
-          "NaCl shows 2 atoms in total, whereas both H2O and CO2 show 3 atoms in total",
-          "H2O shows 2 atoms in total, CO2 shows 3 atoms, and NaCl shows 4 atoms",
-          "CO2 shows 4 atoms (2 carbons and 2 oxygens) because the small 2 multiplies both letters",
+          "NaCl shows 2 atoms in total, whereas both H₂O and CO₂ show 3 atoms in total",
+          "H₂O shows 2 atoms in total, CO₂ shows 3 atoms, and NaCl shows 4 atoms",
+          "CO₂ shows 4 atoms (2 carbons and 2 oxygens) because the small 2 multiplies both letters",
         ],
         answerIndex: 1,
         hint: "When an element symbol has no small subscript number beside it, count it as 1 atom.",
         explanation:
-          "No subscript means 1 atom, so NaCl has 1 Na + 1 Cl = 2 atoms, H2O has 2 H + 1 O = 3 atoms, and CO2 has 1 C + 2 O = 3 atoms. Common student traps include multiplying both letters in CO2 by the subscript 2, or counting every capital and lower-case letter in NaCl as four separate atoms.",
+          "No subscript means 1 atom, so NaCl has 1 Na + 1 Cl = 2 atoms, H₂O has 2 H + 1 O = 3 atoms, and CO₂ has 1 C + 2 O = 3 atoms. Common student traps include multiplying both letters in CO₂ by the subscript 2, or counting every capital and lower-case letter in NaCl as four separate atoms.",
         guideRef: "compounds",
       },
       {
         id: "elements-compounds-mixtures-mcq-p5-q12",
         question:
-          "Nitrogen gas makes up most of the air and exists as N2 molecules (two nitrogen atoms chemically bonded together). Why is N2 still classified as an element rather than a compound?",
+          "Nitrogen gas makes up most of the air and exists as N₂ molecules (two nitrogen atoms chemically bonded together). Why is N₂ still classified as an element rather than a compound?",
         options: [
           "Because gases found in the air are never able to form compounds",
           "Because only two atoms are joined, and a compound requires at least three atoms",
@@ -194,7 +194,7 @@ export const elementsCompoundsMixturesExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 2,
         hint: "Check whether joining two identical atoms introduces a second kind of element.",
         explanation:
-          "N2 is an element molecule: even though the atoms are chemically bonded in pairs, every atom is nitrogen (only one type of atom), so it remains an element. A classic misconception is thinking that every bonded molecule must be a compound, or that two-atom compounds like NaCl cannot exist.",
+          "N₂ is an element molecule: even though the atoms are chemically bonded in pairs, every atom is nitrogen (only one type of atom), so it remains an element. A classic misconception is thinking that every bonded molecule must be a compound, or that two-atom compounds like CO (carbon monoxide) cannot exist.",
         guideRef: "atoms-molecules",
       },
       {
@@ -355,12 +355,12 @@ export const elementsCompoundsMixturesExtraMcqPapers: Paper<MCQ>[] = [
           "All the chlorine atoms are permanently destroyed during the reaction",
           "Sodium chloride is a pure element, so it contains no chlorine atoms at all",
           "Hot soup instantly changes chlorine gas into harmless oxygen gas",
-          "Sodium and chlorine are chemically bonded in a compound, so simple dissolving does not break them apart",
+          "Turning a compound back into its elements needs a chemical reaction, and simply dissolving it is not one",
         ],
         answerIndex: 3,
-        hint: "Ask whether breaking the chemical bonds inside a compound needs a chemical reaction or just stirring in water.",
+        hint: "Ask whether turning a compound back into its elements needs a chemical reaction or just stirring in water.",
         explanation:
-          "Breaking a compound back into its elements requires a chemical reaction; simply dissolving sodium chloride in water is a physical process that keeps the chemically bonded compound intact with its own harmless properties. Students often fall into the trap of assuming a compound still behaves like its dangerous elements or splits apart when wet.",
+          "Turning a compound back into its elements requires a chemical reaction; simply dissolving sodium chloride in water is a physical process. The salt spreads out as tiny particles in the water, but no sodium metal or chlorine gas is made, so it stays harmless. Students often fall into the trap of assuming a compound still behaves like its dangerous elements, or turns back into them when it dissolves.",
         guideRef: "compounds",
       },
       {
@@ -376,7 +376,7 @@ export const elementsCompoundsMixturesExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 0,
         hint: "Classify each particle type on its own first, then notice whether the two types are bonded to each other.",
         explanation:
-          "The white-white pairs contain only one atom type (element molecules like O2 or N2), while the black-and-grey clusters contain two different atom types bonded together (compound molecules like CO2); because both float unbonded together, the sample is a mixture of an element and a compound. A common misconception is calling any box with bonded molecules a single compound.",
+          "The white-white pairs contain only one atom type (element molecules like O₂ or N₂), while the black-and-grey clusters contain two different atom types bonded together (compound molecules like CO₂); because both float unbonded together, the sample is a mixture of an element and a compound. A common misconception is calling any box with bonded molecules a single compound.",
         guideRef: "atoms-molecules",
       },
       {
@@ -398,7 +398,7 @@ export const elementsCompoundsMixturesExtraMcqPapers: Paper<MCQ>[] = [
       {
         id: "elements-compounds-mixtures-mcq-p6-q5",
         question:
-          "A chef stirs a generous spoonful of salt into a saucepan of water and heats it to a rolling boil. How will this salty water boil compared with pure H2O?",
+          "A chef stirs a generous spoonful of salt into a saucepan of water and heats it to a rolling boil. How will this salty water boil compared with pure H₂O?",
         options: [
           "Above 100°C and over a range of temperatures",
           "Below 100°C at one exact, sharp temperature",
@@ -494,7 +494,7 @@ export const elementsCompoundsMixturesExtraMcqPapers: Paper<MCQ>[] = [
       {
         id: "elements-compounds-mixtures-mcq-p6-q11",
         question:
-          "Leaving out the small subscript numbers turns CO2 into CO and H2O into HO. Why does omitting subscripts ruin a chemical formula?",
+          "Leaving out the small subscript numbers turns CO₂ into CO and H₂O into HO. Why does omitting subscripts ruin a chemical formula?",
         options: [
           "Subscripts show the melting point of a compound, so omitting them removes its temperature data",
           "Without a subscript number, a formula automatically describes a mixture rather than a bonded compound",
@@ -504,7 +504,7 @@ export const elementsCompoundsMixturesExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 2,
         hint: "Ask what the small numbers at the bottom right of a symbol actually tell a chemist.",
         explanation:
-          "A chemical formula uses subscripts to show the fixed ratio of atoms (and no number means 1), so dropping the 2 changes CO2 (1 C : 2 O) and H2O (2 H : 1 O) into wrong 1:1 ratios. A frequent exam mistake is leaving out small numbers thinking the element letters alone are enough.",
+          "A chemical formula uses subscripts to show the fixed ratio of atoms (and no number means 1), so dropping the 2 changes CO₂ (1 C : 2 O) and H₂O (2 H : 1 O) into wrong 1:1 ratios. A frequent exam mistake is leaving out small numbers thinking the element letters alone are enough.",
         guideRef: "compounds",
       },
       {
@@ -513,14 +513,14 @@ export const elementsCompoundsMixturesExtraMcqPapers: Paper<MCQ>[] = [
           "Which list contains ONLY substances made of molecules (two or more atoms chemically joined together), including both element molecules and compound molecules?",
         options: [
           "Single iron atoms, single gold atoms, and sand mixed with water",
-          "Oxygen gas (O2), hydrogen gas (H2), water (H2O), and carbon dioxide (CO2)",
-          "Only water (H2O) and carbon dioxide (CO2), because elements can never form molecules",
+          "Oxygen gas (O₂), hydrogen gas (H₂), water (H₂O), and carbon dioxide (CO₂)",
+          "Only water (H₂O) and carbon dioxide (CO₂), because elements can never form molecules",
           "Brass, sea water, clean air, and steel",
         ],
         answerIndex: 1,
         hint: "Remember a molecule can be built from identical bonded atoms OR different bonded atoms.",
         explanation:
-          "A molecule is any particle made of two or more atoms joined by chemical bonds — so both element molecules (O2, H2) and compound molecules (H2O, CO2) count. A common misconception is thinking 'molecule' only means a compound and excluding element molecules like O2 and H2.",
+          "A molecule is any particle made of two or more atoms joined by chemical bonds — so both element molecules (O₂, H₂) and compound molecules (H₂O, CO₂) count. A common misconception is thinking 'molecule' only means a compound and excluding element molecules like O₂ and H₂.",
         guideRef: "atoms-molecules",
       },
       {
@@ -590,7 +590,7 @@ export const elementsCompoundsMixturesExtraMcqPapers: Paper<MCQ>[] = [
       {
         id: "elements-compounds-mixtures-mcq-p6-q17",
         question:
-          "During a forensic investigation, paper chromatography splits black ink from a handwritten letter into a blue spot at 2 cm and a yellow spot at 6 cm. Which reference pen tested under identical conditions matches the letter?",
+          "During a forensic investigation, paper chromatography splits green ink from a handwritten letter into a blue spot at 2 cm and a yellow spot at 6 cm. Which reference pen tested under identical conditions matches the letter?",
         options: [
           "A pen producing one green spot at 4 cm, because 2 cm and 6 cm average to 4 cm",
           "A pen producing a blue spot at 6 cm and a yellow spot at 2 cm, because the same two colours appear",

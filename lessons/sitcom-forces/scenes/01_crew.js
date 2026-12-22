@@ -252,7 +252,7 @@ scene('crew', S => {
   card(cCentre, -230, -62, 460, 124, { fill: 'rgba(10,27,39,0.92)', stroke: ppCol.weight, sw: 3 });
   T(cCentre, 0, -10, 'weight acts towards', { size: 32, weight: 700, anchor: 'middle', fill: C.ink });
   T(cCentre, 0, 34, 'the **centre** of the Earth', { size: 32, weight: 700, anchor: 'middle', fill: C.ink, boldFill: '#C9CBF5' });
-  const cUp = crwPill(Lscr, 'upthrust = upward push of water', { size: 28, color: '#BFEFFF', stroke: C.water });
+  const cUp = crwPill(Lscr, 'upthrust = water or air pushing up', { size: 28, color: '#BFEFFF', stroke: C.water });
 
   /* ================= the cast ================= */
   const rex = cast(Lcast, 'rex', { mood: 'neutral' });
@@ -427,9 +427,9 @@ scene('crew', S => {
         op(ncChips[0], P(t, mid('graham', 0.4), 0.3, linear)); tr(ncChips[0], 150, -36, 1);
         op(ncChips[1], t >= at('upthrust') ? 1 : 0); op(ncChips[2], t >= at('upthrust') ? 1 : 0);
         const up = P(t, mid('upthrust', 0.04), 0.35, pop);
-        op(upMag, clamp(up * 2.5)); tr(upMag, -20, 132, Math.max(0.01, 1.4 - 0.4 * up), -3);
+        op(upMag, clamp(up * 2.5)); tr(upMag, -150, 132, Math.max(0.01, 1.4 - 0.4 * up), -3);
         const dp = P(t, mid('upthrust', 0.42), 0.3, pop);
-        op(dayOff, clamp(dp * 2.5)); tr(dayOff, 186, 128, Math.max(0.01, 1.5 - 0.5 * dp), 9);
+        op(dayOff, clamp(dp * 2.5)); tr(dayOff, 16, 140, Math.max(0.01, 1.5 - 0.5 * dp), 9);
       }
       // the pool sign drops in ("no swimming pool in this episode")
       const ps = P(t, mid('upthrust', 0.68), 0.5, pop);

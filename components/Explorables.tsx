@@ -93,28 +93,29 @@ function CircuitLab() {
         <button onClick={() => setParallel(true)} className={`rounded-lg px-3 py-1.5 text-sm font-semibold ${parallel ? "bg-indigo-600 text-white" : "bg-white text-slate-600 ring-1 ring-slate-200"}`}>Parallel</button>
         <button onClick={() => setOn((v) => !v)} className="ml-auto rounded-lg bg-slate-800 px-3 py-1.5 text-sm font-semibold text-white">{on ? "Open switch" : "Close switch"}</button>
       </div>
-      <svg viewBox="0 0 240 120" className="mt-3 w-full rounded-lg bg-white">
-        <rect x="14" y="52" width="16" height="16" fill="none" stroke="#334155" strokeWidth="2" />
-        <line x1="18" y1="56" x2="26" y2="64" stroke="#334155" strokeWidth="2" />
-        <text x="22" y="84" fontSize="8" textAnchor="middle" fill="#64748b">cell</text>
-        {/* wires */}
-        <path d={parallel ? "M30 60 H70 V30 H170 V60 M70 60 V90 H170 V60" : "M30 60 H70"} fill="none" stroke={on ? "#334155" : "#cbd5e1"} strokeWidth="2" />
-        {!parallel && <path d="M70 60 H110 M150 60 H210 V60" fill="none" stroke={on ? "#334155" : "#cbd5e1"} strokeWidth="2" />}
-        {parallel ? (
-          <>
-            <circle cx="120" cy="30" r="11" fill={glow(brightness)} stroke="#334155" />
-            <circle cx="120" cy="90" r="11" fill={glow(brightness)} stroke="#334155" />
-            <path d="M170 30 H210 V90 H170 M210 60 H226" fill="none" stroke={on ? "#334155" : "#cbd5e1"} strokeWidth="2" />
-          </>
-        ) : (
-          <>
-            <circle cx="120" cy="60" r="11" fill={glow(brightness)} stroke="#334155" />
-            <circle cx="170" cy="60" r="11" fill={glow(brightness)} stroke="#334155" />
-          </>
-        )}
+      <svg viewBox="0 0 240 124" className="mt-3 w-full rounded-lg bg-white" role="img" aria-label={`${parallel ? "Parallel" : "Series"} circuit with a cell, a ${on ? "closed" : "open"} switch and two lamps`}>
+        {/* wires: one unbroken loop from one side of the cell to the other (the switch makes or breaks it) */}
+        <g fill="none" stroke={on ? "#334155" : "#94a3b8"} strokeWidth="2">
+          <path d="M116 20 H30 V100 H210 V20 H180" />
+          <path d="M160 20 H124" />
+          {parallel && <path d="M30 60 H210" />}
+        </g>
+        {/* cell: long thin line = +, short thick line = − */}
+        <line x1="116" y1="9" x2="116" y2="31" stroke="#334155" strokeWidth="2" />
+        <line x1="124" y1="14" x2="124" y2="26" stroke="#334155" strokeWidth="4" />
+        <text x="120" y="43" fontSize="8" textAnchor="middle" fill="#64748b">cell</text>
         {/* switch */}
-        <line x1="210" y1="60" x2="226" y2={on ? 60 : 50} stroke="#334155" strokeWidth="2" />
-        <path d="M226 60 V60 M14 60 H14" stroke="#334155" />
+        <circle cx="160" cy="20" r="2.5" fill="#334155" />
+        <circle cx="180" cy="20" r="2.5" fill="#334155" />
+        <line x1="160" y1="20" x2={on ? 180 : 177} y2={on ? 20 : 8} stroke="#334155" strokeWidth="2" />
+        <text x="170" y="43" fontSize="8" textAnchor="middle" fill="#64748b">switch</text>
+        {/* lamps */}
+        {(parallel ? [[120, 60], [120, 100]] : [[90, 100], [150, 100]]).map(([x, y]) => (
+          <g key={`${x}-${y}`}>
+            <circle cx={x} cy={y} r="11" fill={glow(brightness)} stroke="#334155" strokeWidth="1.5" />
+            <path d={`M${x - 7.8} ${y - 7.8} L${x + 7.8} ${y + 7.8} M${x + 7.8} ${y - 7.8} L${x - 7.8} ${y + 7.8}`} stroke="#334155" strokeWidth="1.5" />
+          </g>
+        ))}
       </svg>
     </Frame>
   );
@@ -129,16 +130,17 @@ function LightRay() {
   const ix = cx - L * Math.sin(rad), iy = cy - L * Math.cos(rad);
   // reflected: mirror across normal (vertical)
   const rx = cx + L * Math.sin(rad), ry = cy - L * Math.cos(rad);
-  // refracted: bends toward normal (smaller angle) going into denser medium
-  const r2 = (angle * 0.66 * Math.PI) / 180;
+  // refracted: bends toward the normal going into glass (refractive index 1.5)
+  const r2 = Math.asin(Math.sin(rad) / 1.5);
+  const refracted = Math.round((r2 * 180) / Math.PI);
   const fx = cx + L * Math.sin(r2), fy = cy + L * Math.cos(r2);
   return (
     <Frame
-      title="Bending light"
+      title="Reflection and refraction"
       caption={
         mode === "reflect"
           ? `Reflection: the angle of incidence (${angle}°) equals the angle of reflection (${angle}°) — both measured from the dotted normal, not the surface.`
-          : `Refraction: entering the denser glass the ray slows and bends TOWARDS the normal, so the angle shrinks from ${angle}° to about ${Math.round(angle * 0.66)}°.`
+          : `Refraction: entering the denser glass the ray slows and bends TOWARDS the normal, so the angle shrinks from ${angle}° to about ${refracted}°.`
       }
     >
       <div className="flex gap-2">
@@ -150,11 +152,16 @@ function LightRay() {
         {mode === "refract" && <rect x="0" y="80" width="240" height="80" fill="#dbeafe" />}
         <line x1="0" y1="80" x2="240" y2="80" stroke="#334155" strokeWidth={mode === "reflect" ? 3 : 1.5} />
         <line x1="120" y1="20" x2="120" y2="140" stroke="#94a3b8" strokeDasharray="4 4" />
+        <defs>
+          <marker id="ray-in" markerWidth="8" markerHeight="8" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#f59e0b" /></marker>
+          <marker id="ray-out" markerWidth="8" markerHeight="8" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#ef4444" /></marker>
+        </defs>
         <line x1={ix} y1={iy} x2={cx} y2={cy} stroke="#f59e0b" strokeWidth="2.5" />
+        <line x1={ix} y1={iy} x2={(ix + cx) / 2} y2={(iy + cy) / 2} stroke="#f59e0b" strokeWidth="2.5" markerEnd="url(#ray-in)" />
         {mode === "reflect" ? (
-          <line x1={cx} y1={cy} x2={rx} y2={ry} stroke="#ef4444" strokeWidth="2.5" />
+          <line x1={cx} y1={cy} x2={rx} y2={ry} stroke="#ef4444" strokeWidth="2.5" markerEnd="url(#ray-out)" />
         ) : (
-          <line x1={cx} y1={cy} x2={fx} y2={fy} stroke="#ef4444" strokeWidth="2.5" />
+          <line x1={cx} y1={cy} x2={fx} y2={fy} stroke="#ef4444" strokeWidth="2.5" markerEnd="url(#ray-out)" />
         )}
         <text x="40" y="40" fontSize="9" fill="#b45309">incoming</text>
         {mode === "reflect" ? <text x="170" y="40" fontSize="9" fill="#b91c1c">reflected</text> : <text x="150" y="135" fontSize="9" fill="#b91c1c">refracted</text>}
@@ -164,8 +171,8 @@ function LightRay() {
 }
 
 // 4) pH scale ----------------------------------------------------------------
-const PH_COLORS = ["#e11d48", "#ef4444", "#f97316", "#f59e0b", "#eab308", "#facc15", "#a3e635", "#22c55e", "#16a34a", "#10b981", "#06b6d4", "#3b82f6", "#6366f1", "#7c3aed", "#6d28d9"];
-const PH_EX = ["battery acid", "stomach acid", "lemon juice", "vinegar", "black coffee", "rain water", "milk", "pure water", "sea water", "baking soda", "toothpaste", "soapy water", "bleach", "oven cleaner", "drain cleaner"];
+const PH_COLORS = ["#be123c", "#dc2626", "#ef4444", "#f97316", "#fb923c", "#eab308", "#facc15", "#22c55e", "#0ea5e9", "#0284c7", "#2563eb", "#1d4ed8", "#7c3aed", "#6d28d9", "#581c87"];
+const PH_EX = ["battery acid", "stomach acid", "lemon juice", "vinegar", "tomato juice", "black coffee", "milk", "pure water", "sea water", "baking soda solution", "soap", "household ammonia", "bleach", "oven cleaner", "drain cleaner"];
 function PhSlider() {
   const [ph, setPh] = useState(7);
   const kind = ph < 7 ? "acidic" : ph > 7 ? "alkaline" : "neutral";
@@ -198,17 +205,18 @@ function Convection() {
           <>
             <path d="M50 110 V40" fill="none" stroke="#ef4444" strokeWidth="2" markerEnd="url(#up)" className="animate-pulse" />
             <path d="M150 40 V110" fill="none" stroke="#2563eb" strokeWidth="2" markerEnd="url(#dn)" className="animate-pulse" />
-            <path d="M50 35 H150" fill="none" stroke="#7c3aed" strokeWidth="2" />
-            <path d="M150 115 H50" fill="none" stroke="#7c3aed" strokeWidth="2" />
+            <path d="M50 35 H146" fill="none" stroke="#7c3aed" strokeWidth="2" markerEnd="url(#cv)" />
+            <path d="M150 115 H54" fill="none" stroke="#7c3aed" strokeWidth="2" markerEnd="url(#cv)" />
             <defs>
-              <marker id="up" markerWidth="8" markerHeight="8" refX="4" refY="6" orient="auto"><path d="M0,6 L4,0 L8,6" fill="none" stroke="#ef4444" /></marker>
-              <marker id="dn" markerWidth="8" markerHeight="8" refX="4" refY="2" orient="auto"><path d="M0,2 L4,8 L8,2" fill="none" stroke="#2563eb" /></marker>
+              <marker id="up" markerWidth="8" markerHeight="8" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#ef4444" /></marker>
+              <marker id="dn" markerWidth="8" markerHeight="8" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#2563eb" /></marker>
+              <marker id="cv" markerWidth="8" markerHeight="8" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#7c3aed" /></marker>
             </defs>
             <text x="58" y="75" fontSize="9" fill="#b91c1c">hot rises</text>
             <text x="120" y="75" fontSize="9" fill="#1d4ed8">cool sinks</text>
           </>
         )}
-        {heat && <g className="animate-pulse"><path d="M70 122 q5 -8 10 0 M95 122 q5 -8 10 0 M120 122 q5 -8 10 0" stroke="#f97316" strokeWidth="2" fill="none" /></g>}
+        {heat && <g className="animate-pulse"><path d="M32 129 q5 -9 10 0 M45 129 q5 -9 10 0 M58 129 q5 -9 10 0" stroke="#f97316" strokeWidth="2" fill="none" /></g>}
       </svg>
     </Frame>
   );

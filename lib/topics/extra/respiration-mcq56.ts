@@ -24,7 +24,7 @@ export const respirationExtraMcqPapers: Paper<MCQ>[] = [
       {
         id: "respiration-mcq-p5-q2",
         question:
-          "During a quiet minute at rest, a muscle cell breaks down 4 molecules of glucose (C6H12O6) by aerobic respiration. Using the balanced symbol equation, how many molecules of oxygen (O2) are used and how many molecules of water (H2O) are produced?",
+          "During a quiet minute at rest, a muscle cell breaks down 4 molecules of glucose (C₆H₁₂O₆) by aerobic respiration. Using the balanced symbol equation, how many molecules of oxygen (O₂) are used and how many molecules of water (H₂O) are produced?",
         options: [
           "24 molecules of oxygen used and 24 molecules of water produced.",
           "4 molecules of oxygen used and 4 molecules of water produced.",
@@ -32,9 +32,9 @@ export const respirationExtraMcqPapers: Paper<MCQ>[] = [
           "6 molecules of oxygen used and 24 molecules of water produced.",
         ],
         answerIndex: 0,
-        hint: "Start with the balanced equation for 1 glucose molecule (C6H12O6 + 6O2 → 6CO2 + 6H2O) and multiply each number by 4.",
+        hint: "Start with the balanced equation for 1 glucose molecule (C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O) and multiply each number by 4.",
         explanation:
-          "In balanced aerobic respiration, 1 glucose molecule reacts with 6 oxygen molecules to form 6 carbon dioxide and 6 water molecules, so 4 glucose molecules require 4 × 6 = 24 O2 molecules and form 4 × 6 = 24 H2O molecules. Students often fall into the trap of forgetting the balancing 6s (answering 4 and 4) or confusing the 48 hydrogen atoms with 48 water molecules.",
+          "In balanced aerobic respiration, 1 glucose molecule reacts with 6 oxygen molecules to form 6 carbon dioxide and 6 water molecules, so 4 glucose molecules require 4 × 6 = 24 O₂ molecules and form 4 × 6 = 24 H₂O molecules. Students often fall into the trap of forgetting the balancing 6s (answering 4 and 4) or confusing the 48 hydrogen atoms with 48 water molecules.",
         guideRef: "aerobic-respiration",
       },
       {
@@ -80,9 +80,9 @@ export const respirationExtraMcqPapers: Paper<MCQ>[] = [
           "The heart keeps racing only to cool overheated muscles while lactic acid evaporates through the skin.",
         ],
         answerIndex: 2,
-        hint: "Recall what toxic waste built up during the hard sprint and what the body needs in order to remove it.",
+        hint: "Recall what waste product built up during the hard sprint and what the body needs in order to remove it.",
         explanation:
-          "During a hard sprint, muscles respire anaerobically and accumulate lactic acid, creating an oxygen debt. Breathing hard and keeping the heart pounding afterwards delivers the extra oxygen needed to break down that lactic acid. A classic student trap is thinking heavy post-race breathing is just for cooling down or for removing carbon dioxide made by human anaerobic respiration (which produces no CO2).",
+          "During a hard sprint, muscles respire anaerobically and accumulate lactic acid, creating an oxygen debt. Breathing hard and keeping the heart pounding afterwards delivers the extra oxygen needed to break down that lactic acid. A classic student trap is thinking heavy post-race breathing is just for cooling down or for removing carbon dioxide made by human anaerobic respiration (which produces no CO₂).",
         guideRef: "anaerobic-humans",
       },
       {
@@ -146,23 +146,23 @@ export const respirationExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 0,
         hint: "Remember which gas turns limewater milky and how aerobic respiration changes the air you breathe out.",
         explanation:
-          "Aerobic respiration in body cells produces carbon dioxide, which is carried to the lungs and breathed out, so exhaled air contains much more CO2 and turns clear limewater milky/cloudy faster than inhaled air. A common mistake is thinking oxygen clouds limewater or confusing the limewater test with the iodine test for starch.",
+          "Aerobic respiration in body cells produces carbon dioxide, which is carried to the lungs and breathed out, so exhaled air contains much more CO₂ and turns clear limewater milky/cloudy faster than inhaled air. A common mistake is thinking oxygen clouds limewater or confusing the limewater test with the iodine test for starch.",
         guideRef: "investigating-respiration",
       },
       {
         id: "respiration-mcq-p5-q10",
         question:
-          "In the balanced symbol equation for aerobic respiration, C6H12O6 + 6O2 → 6CO2 + 6H2O, how many oxygen atoms are present on the left side and how are they split between the products on the right side?",
+          "In the balanced symbol equation for aerobic respiration, C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O, how many oxygen atoms are present on the left side and how are they split between the products on the right side?",
         options: [
-          "8 oxygen atoms on the left (6 in glucose and 2 in O2), split into 6 in CO2 and 2 in H2O.",
+          "8 oxygen atoms on the left (6 in glucose and 2 in O₂), split into 6 in CO₂ and 2 in H₂O.",
           "12 oxygen atoms on the left, all ending up inside the 6 carbon dioxide molecules on the right.",
-          "18 oxygen atoms on the left (6 in glucose and 12 in 6O2), split into 12 in 6CO2 and 6 in 6H2O.",
-          "18 oxygen atoms on the left (6 in glucose and 12 in 6O2), split into 6 in 6CO2 and 12 in 6H2O.",
+          "18 oxygen atoms on the left (6 in glucose and 12 in 6O₂), split into 12 in 6CO₂ and 6 in 6H₂O.",
+          "18 oxygen atoms on the left (6 in glucose and 12 in 6O₂), split into 6 in 6CO₂ and 12 in 6H₂O.",
         ],
         answerIndex: 2,
         hint: "Multiply each coefficient in front of a formula by the subscript next to O, and remember to count oxygen inside glucose too.",
         explanation:
-          "On the left there are 6 oxygen atoms in C6H12O6 plus 6 × 2 = 12 oxygen atoms in 6O2, giving 18 in total. On the right there are 6 × 2 = 12 oxygen atoms in 6CO2 plus 6 × 1 = 6 oxygen atoms in 6H2O, also totalling 18 in accordance with conservation of mass. Students frequently forget the 6 oxygen atoms inside glucose or misread 6CO2 as having only 6 oxygen atoms.",
+          "On the left there are 6 oxygen atoms in C₆H₁₂O₆ plus 6 × 2 = 12 oxygen atoms in 6O₂, giving 18 in total. On the right there are 6 × 2 = 12 oxygen atoms in 6CO₂ plus 6 × 1 = 6 oxygen atoms in 6H₂O, also totalling 18 in accordance with conservation of mass. Students frequently forget the 6 oxygen atoms inside glucose or misread 6CO₂ as having only 6 oxygen atoms.",
         guideRef: "aerobic-respiration",
       },
       {
@@ -226,7 +226,7 @@ export const respirationExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 3,
         hint: "Write out the human anaerobic word equation carefully and check whether any gas or water appears on the right.",
         explanation:
-          "Human anaerobic respiration follows the equation glucose → lactic acid (+ a little energy), with no oxygen involved and therefore no carbon dioxide or water produced. A classic exam trap is adding carbon dioxide to human anaerobic respiration by confusing it with aerobic respiration or with yeast fermentation (which produces ethanol and CO2).",
+          "Human anaerobic respiration follows the equation glucose → lactic acid (+ a little energy). Lactic acid is the only substance made, so no carbon dioxide or water is produced. A classic exam trap is adding carbon dioxide to human anaerobic respiration by confusing it with aerobic respiration or with yeast fermentation (which produces ethanol and CO₂).",
         guideRef: "anaerobic-humans",
       },
       {
@@ -236,7 +236,7 @@ export const respirationExtraMcqPapers: Paper<MCQ>[] = [
         options: [
           "Oxygen immediately destroys glucose molecules before yeast cells can absorb them.",
           "Without oxygen, yeast produces lactic acid, which gives grape juice its alcoholic taste.",
-          "Keeping oxygen out makes the yeast respire anaerobically (ferment) to produce ethanol, instead of respiring aerobically into CO2 and water.",
+          "Keeping oxygen out makes the yeast respire anaerobically (ferment) to produce ethanol, instead of respiring aerobically into CO₂ and water.",
           "Blocking air stops carbon dioxide from forming so the fermentation vat cannot build up pressure.",
         ],
         answerIndex: 2,
@@ -258,7 +258,7 @@ export const respirationExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 1,
         hint: "Look for what aerobic respiration, human anaerobic respiration and yeast fermentation all start with and achieve.",
         explanation:
-          "All three forms of respiration start with glucose and release energy, though only aerobic respiration (Sample 1) uses oxygen to break glucose down completely for a large energy yield. A common mistake is thinking all three produce carbon dioxide — Sample 2 (human anaerobic) produces only lactic acid and no CO2.",
+          "All three forms of respiration start with glucose and release energy, though only aerobic respiration (Sample 1) uses oxygen to break glucose down completely for a large energy yield. A common mistake is thinking all three produce carbon dioxide — Sample 2 (human anaerobic) produces only lactic acid and no CO₂.",
         guideRef: "aerobic-vs-anaerobic",
       },
       {
@@ -350,17 +350,17 @@ export const respirationExtraMcqPapers: Paper<MCQ>[] = [
       {
         id: "respiration-mcq-p6-q2",
         question:
-          "In a class test, a student writes the balanced symbol equation for aerobic respiration as: C6H12O6 + 6O2 → 6CO2 + 6H2O + 6 energy. What feedback should the teacher give?",
+          "In a class test, a student writes the balanced symbol equation for aerobic respiration as: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + 6 energy. What feedback should the teacher give?",
         options: [
           "The arrow points the wrong way because aerobic respiration converts carbon dioxide and water into glucose.",
-          "Remove the 6 in front of O2 so only one oxygen molecule reacts with each glucose molecule.",
-          "Delete 6H2O because aerobic respiration produces only carbon dioxide gas and never water.",
+          "Remove the 6 in front of O₂ so only one oxygen molecule reacts with each glucose molecule.",
+          "Delete 6H₂O because aerobic respiration produces only carbon dioxide gas and never water.",
           "The chemical formulae and balancing 6s are correct, but energy should be written in brackets as (+ energy) because it is not a chemical substance.",
         ],
         answerIndex: 3,
         hint: "Check both the atom balancing of the chemicals and how energy is properly shown in a chemical equation.",
         explanation:
-          "C6H12O6 + 6O2 → 6CO2 + 6H2O is correctly balanced with 6 C, 12 H and 18 O on each side, but energy is written as (+ energy) in brackets without a molecule count because energy is released rather than being a chemical substance. A common exam mistake is either omitting energy altogether or treating energy like a chemical reactant or product with a balancing number.",
+          "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O is correctly balanced with 6 C, 12 H and 18 O on each side, but energy is written as (+ energy) in brackets without a molecule count because energy is released rather than being a chemical substance. A common exam mistake is either omitting energy altogether or treating energy like a chemical reactant or product with a balancing number.",
         guideRef: "aerobic-respiration",
       },
       {
@@ -392,7 +392,7 @@ export const respirationExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 2,
         hint: "Think about the difference between warm-blooded birds/mammals and cold-blooded reptiles in freezing weather.",
         explanation:
-          "Birds and mammals are warm-blooded and use part of the energy released by respiration as heat to keep a steady body temperature, so in cold weather a small bird must respire faster and eat much more glucose-rich food than a similar-sized cold-blooded lizard. A common misconception is assuming reptiles do not respire at all, when they simply respire at a lower rate because they do not heat themselves internally.",
+          "Birds and mammals are warm-blooded and use part of the energy released by respiration as heat to keep a steady body temperature, so in cold weather a small bird must respire faster and eat much more food than a similar-sized cold-blooded lizard. A common misconception is assuming reptiles do not respire at all, when they simply respire at a lower rate because they do not heat themselves internally.",
         guideRef: "uses-of-energy",
       },
       {
@@ -526,7 +526,7 @@ export const respirationExtraMcqPapers: Paper<MCQ>[] = [
       {
         id: "respiration-mcq-p6-q13",
         question:
-          "An active human liver cell carries out aerobic respiration and produces 30 molecules of carbon dioxide (CO2). Using the balanced symbol equation, how many glucose molecules (C6H12O6) were broken down and how many oxygen molecules (O2) were consumed?",
+          "An active human liver cell carries out aerobic respiration and produces 30 molecules of carbon dioxide (CO₂). Using the balanced symbol equation, how many glucose molecules (C₆H₁₂O₆) were broken down and how many oxygen molecules (O₂) were consumed?",
         options: [
           "30 glucose molecules broken down and 30 oxygen molecules consumed.",
           "5 glucose molecules broken down and 5 oxygen molecules consumed.",
@@ -534,9 +534,9 @@ export const respirationExtraMcqPapers: Paper<MCQ>[] = [
           "5 glucose molecules broken down and 30 oxygen molecules consumed.",
         ],
         answerIndex: 3,
-        hint: "Each 1 glucose molecule reacts with 6 O2 molecules to produce 6 CO2 molecules; divide 30 by 6 first.",
+        hint: "Each 1 glucose molecule reacts with 6 O₂ molecules to produce 6 CO₂ molecules; divide 30 by 6 first.",
         explanation:
-          "From C6H12O6 + 6O2 → 6CO2 + 6H2O, every 6 CO2 molecules come from 1 glucose molecule reacting with 6 O2 molecules. Producing 30 CO2 molecules therefore means 30 ÷ 6 = 5 glucose molecules were broken down using 5 × 6 = 30 O2 molecules. Students frequently make the error of assuming a 1:1 ratio between glucose and CO2 (picking 30 glucose) or forgetting to multiply O2 by 6 (picking 5 O2).",
+          "From C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O, every 6 CO₂ molecules come from 1 glucose molecule reacting with 6 O₂ molecules. Producing 30 CO₂ molecules therefore means 30 ÷ 6 = 5 glucose molecules were broken down using 5 × 6 = 30 O₂ molecules. Students frequently make the error of assuming a 1:1 ratio between glucose and CO₂ (picking 30 glucose) or forgetting to multiply O₂ by 6 (picking 5 O₂).",
         guideRef: "aerobic-respiration",
       },
       {
@@ -600,7 +600,7 @@ export const respirationExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 0,
         hint: "Recall why anaerobic respiration releases only a small amount of energy compared with complete aerobic breakdown.",
         explanation:
-          "In anaerobic respiration, glucose is only partly broken down, so only a small amount of energy is released and most of the original chemical energy remains locked inside the lactic acid (or ethanol, in yeast). A common trap is thinking the missing energy was destroyed or escaped in carbon dioxide (human anaerobic respiration produces no CO2).",
+          "In anaerobic respiration, glucose is only partly broken down, so only a small amount of energy is released and most of the original chemical energy remains locked inside the lactic acid (or ethanol, in yeast). A common trap is thinking the missing energy was destroyed or escaped in carbon dioxide (human anaerobic respiration produces no CO₂).",
         guideRef: "aerobic-vs-anaerobic",
       },
       {
@@ -616,7 +616,7 @@ export const respirationExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 3,
         hint: "Consider how two opposite gas-exchanging processes happening at different speeds produce a single overall ('net') measurement.",
         explanation:
-          "A green plant respires continuously in every living cell day and night; in bright daylight, photosynthesis simply occurs at the same time and faster than respiration, creating a net intake of CO2 and net release of O2 that hides the ongoing respiration underneath. Mistaking net daytime photosynthesis for 'zero respiration' is one of the most common plant biology misconceptions.",
+          "A green plant respires continuously in every living cell day and night; in bright daylight, photosynthesis simply occurs at the same time and faster than respiration, creating a net intake of CO₂ and net release of O₂ that hides the ongoing respiration underneath. Mistaking net daytime photosynthesis for 'zero respiration' is one of the most common plant biology misconceptions.",
         guideRef: "respiration-vs-photosynthesis-breathing",
       },
       {
@@ -641,7 +641,7 @@ export const respirationExtraMcqPapers: Paper<MCQ>[] = [
           "A runner powers up a steep hill at full effort and feels a burning, aching fatigue in their leg muscles. Which statement accurately describes the chemical reaction responsible inside those muscle cells?",
         options: [
           "Without enough oxygen, glucose turned into ethanol and carbon dioxide, creating painful gas pockets in the leg.",
-          "Without enough oxygen, glucose was partly broken down into lactic acid and a small amount of energy, causing fatigue until extra oxygen later breaks the lactic acid down.",
+          "Without enough oxygen, glucose was partly broken down into lactic acid, releasing a small amount of energy; the lactic acid causes fatigue until extra oxygen later breaks it down.",
           "Too much oxygen flooded the mitochondria, releasing carbon dioxide and water so rapidly that it burned the muscle fibres.",
           "The leg muscles stopped breaking down glucose completely and tried to contract using energy directly from inhaled air.",
         ],

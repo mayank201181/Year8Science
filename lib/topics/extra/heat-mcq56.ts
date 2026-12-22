@@ -152,17 +152,17 @@ export const heatExtraMcqPapers: Paper<MCQ>[] = [
       {
         id: "heat-mcq-p5-q10",
         question:
-          "Astronauts repairing a satellite outside a space station float in the vacuum of space, exposed to fierce sunlight. Why are their spacesuits made bright white and shiny rather than matt black?",
+          "Astronauts repairing a satellite outside a space station float in the vacuum of space, exposed to fierce sunlight. Why are their spacesuits made bright white rather than matt black?",
         options: [
-          "Shiny white fabric stops hot air in space from warming the astronauts by convection",
+          "White fabric stops hot air in space from warming the astronauts by convection",
           "White material contains more free electrons to conduct the Sun's energy away into space",
-          "Light shiny surfaces reflect most of the Sun's infrared radiation, reducing absorption in a vacuum",
+          "White surfaces reflect most of the Sun's radiation, so the suit absorbs much less energy",
           "Infrared waves cannot travel through empty space unless a black surface pulls them in",
         ],
         answerIndex: 2,
-        hint: "Think about which transfer method operates across empty space and how light shiny surfaces interact with it.",
+        hint: "Think about which transfer method operates across empty space and how light-coloured surfaces interact with it.",
         explanation:
-          "In the vacuum of space there are no particles for conduction or convection, so the Sun's energy arrives solely as infrared radiation; light, shiny white suits reflect most of this radiation and absorb very little. A common student trap is thinking space has air for convection or claiming infrared radiation cannot travel through a vacuum on its own.",
+          "In the vacuum of space there are no particles for conduction or convection, so the Sun's energy arrives only by radiation (visible light as well as infrared); a white suit reflects most of this radiation and absorbs very little. A common student trap is thinking space has air for convection or claiming infrared radiation cannot travel through a vacuum on its own.",
         guideRef: "radiation",
       },
       {
@@ -274,7 +274,7 @@ export const heatExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 0,
         hint: "Imagine pouring the exact same small volume of extra liquid into a thin straw versus a wide mug.",
         explanation:
-          "Because both identical bulbs expand by the same volume of alcohol, forcing that extra volume into the very narrow capillary tube of Thermometer X makes the liquid climb a much greater distance, clearly showing small temperature changes. A common trap is assuming equal volume expansion produces an equal height rise regardless of tube width.",
+          "Because the alcohol in both identical bulbs expands by the same volume, forcing that extra volume into the very narrow capillary tube of Thermometer X makes the liquid climb a much greater distance, clearly showing small temperature changes. A common trap is assuming equal volume expansion produces an equal height rise regardless of tube width.",
         guideRef: "thermometers",
       },
       {

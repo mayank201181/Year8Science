@@ -5,11 +5,11 @@ import type { TopicExtras } from "../types";
 export const elementsCompoundsMixturesExtras: TopicExtras = {
   lesson: { href: "/lessons/elements-compounds-mixtures.html", minutes: 15, chapters: 12 },
   interactive: "molecule-builder",
-  hook: "Two of the most dangerous substances on Earth are a metal that bursts into flame in water and a poisonous green gas used as a weapon in war — yet when they join together, you sprinkle the result on your chips. How can two deadly elements make something you eat every day?",
+  hook: "Two very dangerous substances are a metal that can burst into flame in water and a poisonous green gas used as a weapon in war — yet when they join together, you sprinkle the result on your chips. How can two deadly elements make something you eat every day?",
   didYouKnow: [
     "Sodium is a metal that explodes in water and chlorine is a poisonous green gas, but bonded together as a compound they become ordinary, harmless table salt — proof that a compound is completely different from the elements inside it.",
-    "Air is a mixture, not a compound: it is roughly 78% nitrogen and 21% oxygen with the gases simply mixed, which is why you can separate them by cooling air until it turns liquid.",
-    "Pure gold is so soft that the gold in jewellery is almost always a mixture (an alloy) with other metals added to make it hard enough to wear.",
+    "Air is a mixture, not a compound: it is roughly 78% nitrogen and 21% oxygen with the gases simply mixed, which is why you can separate them by cooling air until it turns liquid, then letting each gas boil off at its own temperature.",
+    "Pure gold is so soft that the gold in jewellery is usually a mixture (an alloy) with other metals added to make it hard enough to wear.",
     "The black ink in many felt-tip pens is not really one colour at all — it is a mixture of several coloured dyes hidden together, which you can pull apart with nothing more than water and paper.",
     "Seawater is a mixture that contains so much dissolved salt that if you could spread all the salt from the oceans over the land, it would form a layer about 150 metres thick.",
   ],
@@ -89,15 +89,17 @@ export const elementsCompoundsMixturesExtras: TopicExtras = {
   <rect x="0" y="0" width="360" height="200" fill="#fffdf7"/>
   <path d="M40 40 L100 40 L80 90 L60 90 Z" fill="#cfe8f7" stroke="#3a6a9a" stroke-width="2"/>
   <path d="M48 50 L92 50 L74 84 L66 84 Z" fill="#fff" stroke="#999" stroke-width="1"/>
+  <path d="M57.5 68 Q70 62 82.5 68 L74 84 L66 84 Z" fill="#d9b36c"/><path d="M70 91V99" stroke="#3a6a9a" stroke-width="2" stroke-dasharray="2 2"/>
   <text x="70" y="30" font-size="10" text-anchor="middle" fill="#333">Filter (catches sand)</text>
   <rect x="52" y="100" width="36" height="40" fill="#cfe8f7" stroke="#3a6a9a" stroke-width="2"/>
   <text x="70" y="160" font-size="9" text-anchor="middle" fill="#555">salty water</text>
   <line x1="110" y1="120" x2="160" y2="120" stroke="#444" stroke-width="2"/>
   <polygon points="160,120 152,115 152,125" fill="#444"/>
-  <text x="135" y="112" font-size="9" text-anchor="middle" fill="#444">then heat / leave to dry</text>
+  <text x="135" y="100" font-size="9" text-anchor="middle" fill="#444">then heat, or</text>
+  <text x="135" y="112" font-size="9" text-anchor="middle" fill="#444">leave to dry</text>
   <rect x="190" y="120" width="90" height="20" fill="#f0dcc0" stroke="#a07a3a" stroke-width="2"/>
   <path d="M200 120 q5 -10 10 0 M220 120 q5 -10 10 0 M240 120 q5 -10 10 0 M260 120 q5 -10 10 0" fill="#fff" stroke="#a07a3a" stroke-width="1"/>
-  <text x="300" y="116" font-size="10" fill="#a07a3a">salt crystals left</text>
+  <text x="235" y="102" font-size="10" text-anchor="middle" fill="#a07a3a">salt crystals left</text>
   <text x="235" y="160" font-size="9" text-anchor="middle" fill="#555">water has evaporated away</text>
 </svg>`,
       caption: "Filtering removes the undissolved sand; evaporating the water then leaves the dissolved salt behind as crystals.",

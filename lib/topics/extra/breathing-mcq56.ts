@@ -114,7 +114,7 @@ export const breathingExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 1,
         hint: "Check the guide carefully: the brain does not measure oxygen directly — which waste gas does it track?",
         explanation:
-          "During exercise, fast respiration in working muscles releases extra carbon dioxide into the blood, and the brain monitors this rising carbon dioxide level to signal faster, deeper breathing. A classic misconception is assuming the brain directly detects falling oxygen or simply reacts to 'wanting more air', when rising CO2 is the true trigger.",
+          "During exercise, fast respiration in working muscles releases extra carbon dioxide into the blood, and the brain monitors this rising carbon dioxide level to signal faster, deeper breathing. A classic misconception is assuming the brain directly detects falling oxygen or simply reacts to 'wanting more air', when rising CO₂ is the true trigger.",
         guideRef: "exercise-effect",
       },
       {
@@ -234,7 +234,7 @@ export const breathingExtraMcqPapers: Paper<MCQ>[] = [
         question:
           "Aria and Ben both complete one minute of star jumps at the same pace. Aria's breathing returns to her resting rate in 2 minutes, whereas Ben takes 5 minutes to recover. What is the best scientific conclusion?",
         options: [
-          "Aria is likely fitter because a faster recovery rate shows her body clears extra CO2 and oxygen debt more quickly.",
+          "Aria is likely fitter because a faster recovery rate shows her body clears extra CO₂ and oxygen debt more quickly.",
           "Ben is likely fitter because breathing fast for longer shows his lungs can hold twice as much nitrogen.",
           "Aria's muscles did not respire during the star jumps, so she built up no carbon dioxide at all.",
           "No comparison of fitness is possible unless Aria and Ben have identical resting breathing rates.",
@@ -322,7 +322,7 @@ export const breathingExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 0,
         hint: "Diffusion slows down and stops if concentrations become equal — how does regular ventilation prevent that?",
         explanation:
-          "Regular breathing continually replaces stale alveolar air with fresh, oxygen-rich, low-CO2 air, keeping the concentration gradient steep so passive diffusion never stalls. A common trap is thinking each breath mechanically forces oxygen into the blood by high pressure rather than maintaining a diffusion gradient.",
+          "Regular breathing continually replaces stale alveolar air with fresh, oxygen-rich, low-CO₂ air, keeping the concentration gradient steep so passive diffusion never stalls. A common trap is thinking each breath mechanically forces oxygen into the blood by high pressure rather than maintaining a diffusion gradient.",
         guideRef: "gas-exchange-alveoli",
       },
     ],
@@ -344,7 +344,7 @@ export const breathingExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 1,
         hint: "Match the three diffusion factors (surface area, distance, concentration gradient) carefully to each specific feature.",
         explanation:
-          "A rich capillary blood supply continually removes oxygen that has diffused in and brings fresh CO2-rich blood, keeping both concentration gradients steep. A frequent student trap is mixing up which adaptation links to which factor — for example, crediting thin walls for surface area (thin walls shorten distance, while millions of sacs provide surface area).",
+          "A rich capillary blood supply continually removes oxygen that has diffused in and brings fresh CO₂-rich blood, keeping both concentration gradients steep. A frequent student trap is mixing up which adaptation links to which factor — for example, crediting thin walls for surface area (thin walls shorten distance, while millions of sacs provide surface area).",
         guideRef: "alveoli-adaptations",
       },
       {
@@ -408,7 +408,7 @@ export const breathingExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 3,
         hint: "Match 'moving air', 'swapping gases across alveoli', and 'chemical energy release in cells' to the three key terms.",
         explanation:
-          "Ventilation (breathing) is the muscular movement of air, gas exchange is the diffusive swapping of O2 and CO2 between alveoli and blood, and aerobic respiration is the energy-releasing chemical reaction inside cells. Mixing up these three terms is one of the easiest ways to lose exam marks.",
+          "Ventilation (breathing) is the muscular movement of air, gas exchange is the diffusive swapping of O₂ and CO₂ between alveoli and blood, and aerobic respiration is the energy-releasing chemical reaction inside cells. Mixing up these three terms is one of the easiest ways to lose exam marks.",
         guideRef: "three-words",
       },
       {
@@ -446,7 +446,7 @@ export const breathingExtraMcqPapers: Paper<MCQ>[] = [
       {
         id: "breathing-mcq-p6-q8",
         question:
-          "A student argues that the alveoli must spend energy to actively pump oxygen into red blood cells because blood speeds past each alveolus in a fraction of a second. Why is this argument incorrect?",
+          "A student argues that the alveoli must spend energy to actively pump oxygen into red blood cells because blood flows past each alveolus in a fraction of a second. Why is this argument incorrect?",
         options: [
           "Oxygen crosses the alveolar and capillary walls purely by passive diffusion down a steep concentration gradient, needing no active pumping.",
           "Oxygen is pulled into blood by osmosis from low concentration in the alveoli to high concentration in red blood cells.",
@@ -486,9 +486,9 @@ export const breathingExtraMcqPapers: Paper<MCQ>[] = [
           "He reversed the colour change: limewater starts clear and turns cloudy or milky when carbon dioxide is present.",
         ],
         answerIndex: 3,
-        hint: "Recall what unused limewater looks like in the bottle and what happens when CO2 bubbles through it.",
+        hint: "Recall what unused limewater looks like in the bottle and what happens when CO₂ bubbles through it.",
         explanation:
-          "Fresh limewater is a clear, colourless liquid that turns cloudy or milky when carbon dioxide bubbles through it — proving exhaled air has far more CO2 than room air. Writing that carbon dioxide turns limewater 'clear' is one of the most frequent exam mistakes in this topic.",
+          "Fresh limewater is a clear, colourless liquid that turns cloudy or milky when carbon dioxide bubbles through it — proving exhaled air has far more CO₂ than room air. Writing that carbon dioxide turns limewater 'clear' is one of the most frequent exam mistakes in this topic.",
         guideRef: "inhaled-vs-exhaled",
       },
       {
@@ -578,7 +578,7 @@ export const breathingExtraMcqPapers: Paper<MCQ>[] = [
         options: [
           "Carbon dioxide is heavier than oxygen, so gravity pushes it out into the air while oxygen floats into red blood cells.",
           "Capillaries actively pump carbon dioxide into the alveoli while alveolar mucus pulls oxygen into the blood.",
-          "Each gas diffuses independently down its own concentration gradient: arriving blood is high in CO2 and low in O2, opposite to alveolar air.",
+          "Each gas diffuses independently down its own concentration gradient: arriving blood is high in CO₂ and low in O₂, opposite to alveolar air.",
           "Oxygen diffuses from high to low concentration, whereas carbon dioxide diffuses from low to high concentration.",
         ],
         answerIndex: 2,
@@ -590,7 +590,7 @@ export const breathingExtraMcqPapers: Paper<MCQ>[] = [
       {
         id: "breathing-mcq-p6-q17",
         question:
-          "Blood normally flows rapidly through the dense capillary network surrounding every alveolus. If blood flow through the capillaries around a group of alveoli suddenly stopped, how would gas exchange across those alveoli be affected?",
+          "Blood normally flows continuously through the dense capillary network surrounding every alveolus. If blood flow through the capillaries around a group of alveoli suddenly stopped, how would gas exchange across those alveoli be affected?",
         options: [
           "Gas concentrations in the stationary blood and alveolar air would quickly become equal, collapsing the gradient so net diffusion would stop.",
           "Oxygen diffusion would speed up because red blood cells would have extra time to actively pump oxygen through the wall.",
@@ -600,7 +600,7 @@ export const breathingExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 0,
         hint: "Remember why a rich, moving blood supply is listed as a key adaptation for maintaining a steep concentration gradient.",
         explanation:
-          "Constant blood flow removes oxygen as soon as it diffuses in and brings more CO2-rich blood, keeping concentration gradients steep. If blood stopped flowing, gas concentrations on both sides would soon equalise and net diffusion would stop; students often mistakenly think slower or stopped blood gives haemoglobin 'more time' to absorb unlimited oxygen.",
+          "Constant blood flow removes oxygen as soon as it diffuses in and brings more CO₂-rich blood, keeping concentration gradients steep. If blood stopped flowing, gas concentrations on both sides would soon equalise and net diffusion would stop; students often mistakenly think slower or stopped blood gives haemoglobin 'more time' to absorb unlimited oxygen.",
         guideRef: "alveoli-adaptations",
       },
       {
@@ -614,7 +614,7 @@ export const breathingExtraMcqPapers: Paper<MCQ>[] = [
           "Nitrogen (78%), oxygen (16%), and carbon dioxide (4%)",
         ],
         answerIndex: 3,
-        hint: "Remember which gas passes straight through the lungs unchanged at nearly four-fifths of air, and which is still higher than CO2 on breathing out.",
+        hint: "Remember which gas passes straight through the lungs unchanged at nearly four-fifths of air, and which is still higher than CO₂ on breathing out.",
         explanation:
           "Exhaled air is still mostly nitrogen (~78%, unused by the body), followed by leftover oxygen (~16%) and carbon dioxide (~4%). Two classic exam traps are forgetting nitrogen altogether and assuming exhaled air is mostly carbon dioxide (78%), or swapping the 16% oxygen and 4% carbon dioxide figures.",
         guideRef: "inhaled-vs-exhaled",

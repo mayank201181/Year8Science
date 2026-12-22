@@ -130,7 +130,7 @@ export const digestionExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 3,
         hint: "Distinguish physically breaking food into smaller pieces from using enzymes to break chemical bonds.",
         explanation:
-          "Stomach churning physically breaks food into smaller pieces (mechanical digestion), giving a larger surface area, while protease uses enzymes to break chemical bonds in molecules (chemical digestion). Students frequently think mechanical digestion only happens with the teeth and forget that stomach churning is mechanical too.",
+          "Stomach churning physically breaks food into smaller pieces (mechanical digestion), giving a larger surface area, while protease is an enzyme that breaks chemical bonds in molecules (chemical digestion). Students frequently think mechanical digestion only happens with the teeth and forget that stomach churning is mechanical too.",
         guideRef: "why-digest",
       },
       {

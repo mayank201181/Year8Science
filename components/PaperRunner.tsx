@@ -8,7 +8,7 @@ import { scoreSelfAssessment, claimAssessment } from "@/lib/selfAssessment";
 import { MAX_STUDENT_ANSWER_CHARS, requestAiMark, type AiMarkResult } from "@/lib/aiMark";
 import { optionOrder } from "@/lib/optionOrder";
 import { shouldHideVoiceAnswer } from "@/lib/useSpeechToText";
-import { MarkdownLite } from "./MarkdownLite";
+import { InlineMd, MarkdownLite } from "./MarkdownLite";
 import { AskAI } from "./AskAI";
 import { VoiceAnswerButton } from "./VoiceAnswerButton";
 
@@ -410,7 +410,7 @@ function PaperAttempt(props: Props) {
           ) : (
             <div className="rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm text-amber-800">
               <span className="font-semibold">Hint: </span>
-              {q.hint}
+              <InlineMd text={q.hint} />
             </div>
           )}
         </div>
@@ -462,7 +462,7 @@ function PaperAttempt(props: Props) {
                 </span>
               )}
             </p>
-            <p className="font-normal">{(q as MCQ).explanation}</p>
+            <p className="font-normal"><InlineMd text={(q as MCQ).explanation} /></p>
           </div>
         )}
 

@@ -114,6 +114,10 @@ def build(topic, variant, out=None, timeline=None, fonts=None, audio=None, mp3=N
     if variant == "artifact":
         doc = head + body
     else:
+        # sitcom episodes: the scene-by-scene key words and questions live in a separate add-on file
+        cp = f"checkpoints-{topic.removeprefix('sitcom-')}.js"
+        if variant == "app" and topic.startswith("sitcom-") and os.path.exists(os.path.join(REPO, "public", "lessons", cp)):
+            body += f'\n<script src="{cp}"></script>'
         doc = ('<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
                '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
                + head + "\n</head>\n<body>\n" + body + "\n</body>\n</html>\n")

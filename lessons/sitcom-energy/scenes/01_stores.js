@@ -117,12 +117,12 @@ scene('stores', S => {
     E('path', { d: 'M0,416 Q-8,440 4,470', fill: 'none', stroke: '#C9D3DC', 'stroke-width': 3 }, g);
     E('ellipse', { cx: 0, cy: 360, rx: 44, ry: 54, fill: ball('#4CC9F0', '#1D84A6'), stroke: INK, 'stroke-width': 3 }, g);
     E('path', { d: 'M-6,414 L6,414 L0,422 Z', fill: '#1D84A6' }, g);
-    T(g, -14, 352, '+', { size: 30, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
-    T(g, 16, 378, '+', { size: 30, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
+    T(g, -14, 352, '−', { size: 30, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
+    T(g, 16, 378, '−', { size: 30, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
     E('circle', { cx: 0, cy: 590, r: 40, fill: '#B9784E', stroke: INK, 'stroke-width': 3 }, g);
     E('path', { d: 'M-40,586 Q-38,546 0,546 Q38,546 40,586 Q20,566 0,566 Q-20,566 -40,586 Z', fill: '#1E1410' }, g); }
   const hair = E('path', { d: '', fill: 'none', stroke: '#1E1410', 'stroke-width': 4, 'stroke-linecap': 'round' }, inside[6]);
-  const hairM = T(inside[6], 30, 528, '−', { size: 30, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
+  const hairM = T(inside[6], 30, 528, '+', { size: 30, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
   // 7 magnetic: two magnets pulling together
   const magA = magnet(inside[7], 60, 26), magB = magnet(inside[7], 60, 26);
   // Gerald on the high shelf beside GRAVITATIONAL

@@ -5,7 +5,7 @@ import type { TopicExtras } from "../types";
 export const breathingExtras: TopicExtras = {
   lesson: { href: "/lessons/breathing.html", minutes: 13, chapters: 11 },
   interactive: "breathing-lab",
-  hook: "You breathe about 22,000 times a day without ever deciding to — but your lungs have no muscles of their own and can't pull in a single breath by themselves. So what is the hidden muscle that sucks the air in, and why would your lungs be useless on the surface of the Moon?",
+  hook: "You breathe about 20,000 times a day without ever deciding to — but your lungs have no muscles of their own and can't pull in a single breath by themselves. So what is the hidden muscle that makes air rush in, and why would your lungs be useless on the surface of the Moon?",
   didYouKnow: [
     "If you unfolded all the tiny air sacs (alveoli) in your lungs and laid them out flat, they would cover an area about the size of a badminton court.",
     "Your lungs are not symmetrical — the left lung is smaller and has only two sections instead of three, to leave room for your heart.",
@@ -25,7 +25,7 @@ export const breathingExtras: TopicExtras = {
         "Modelling clay or sticky tack",
       ],
       steps: [
-        "Push one balloon a little way into the bottle and stretch its neck over the top of the straw, sealing with the rubber band so the balloon hangs inside like a lung.",
+        "Stretch the neck of one balloon over the bottom end of the straw and seal it tightly with the rubber band, so the balloon will hang inside the bottle like a lung.",
         "Lower the straw through the bottle's neck so the balloon dangles inside, and seal around the straw with modelling clay to make it airtight.",
         "Cut the second balloon in half and stretch the wide part tightly across the open bottom of the bottle — this is your diaphragm.",
         "Gently pull the stretched bottom balloon downwards and watch the balloon-lung inside.",
@@ -53,7 +53,7 @@ export const breathingExtras: TopicExtras = {
       ],
       science:
         "The air you breathe out pushes water out of the bottle and takes its place, so the size of the air pocket shows roughly how much air your lungs can move in one breath — your 'vital capacity'. Bigger or fitter lungs can usually shift more air, which is why athletes often record larger volumes.",
-      safety: "Don't breathe IN through the tube — only blow out gently.",
+      safety: "Don't breathe IN through the tube — only blow out gently. Use a clean tube for each person, stop if you feel dizzy, and check with an adult first if you have asthma.",
     },
   ],
   bonusDiagrams: [
@@ -62,9 +62,9 @@ export const breathingExtras: TopicExtras = {
       svg: `<svg viewBox="0 0 420 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two diagrams comparing the lungs and diaphragm when breathing in and breathing out">
   <rect x="0" y="0" width="420" height="230" fill="#eef4fb"/>
   <text x="105" y="25" font-size="13" text-anchor="middle" fill="#1f4e79">Breathing IN</text>
-  <ellipse cx="80" cy="95" rx="28" ry="45" fill="#a8d0f0" stroke="#1f6aa8" stroke-width="2"/>
-  <ellipse cx="130" cy="95" rx="28" ry="45" fill="#a8d0f0" stroke="#1f6aa8" stroke-width="2"/>
-  <path d="M45 155 q60 25 120 0" fill="none" stroke="#b03a3a" stroke-width="5"/>
+  <ellipse cx="75" cy="97" rx="29" ry="53" fill="#a8d0f0" stroke="#1f6aa8" stroke-width="2"/>
+  <ellipse cx="135" cy="97" rx="29" ry="53" fill="#a8d0f0" stroke="#1f6aa8" stroke-width="2"/>
+  <path d="M45 155 q60 -4 120 0" fill="none" stroke="#b03a3a" stroke-width="5"/>
   <line x1="105" y1="175" x2="105" y2="200" stroke="#b03a3a" stroke-width="3" marker-end="url(#d)"/>
   <text x="105" y="218" font-size="10" text-anchor="middle" fill="#b03a3a">diaphragm flattens (down)</text>
   <text x="315" y="25" font-size="13" text-anchor="middle" fill="#1f4e79">Breathing OUT</text>
@@ -74,8 +74,8 @@ export const breathingExtras: TopicExtras = {
   <line x1="315" y1="170" x2="315" y2="148" stroke="#b03a3a" stroke-width="3" marker-end="url(#d)"/>
   <text x="315" y="200" font-size="10" text-anchor="middle" fill="#b03a3a">diaphragm domes (up)</text>
   <defs>
-    <marker id="d" markerWidth="9" markerHeight="9" refX="4" refY="7" orient="auto">
-      <path d="M0,0 L8,0 L4,8 Z" fill="#b03a3a"/>
+    <marker id="d" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#b03a3a"/>
     </marker>
   </defs>
 </svg>`,
@@ -91,9 +91,9 @@ export const breathingExtras: TopicExtras = {
   <rect x="230" y="40" width="55" height="140" rx="25" fill="#f3a6a6" stroke="#b03a3a" stroke-width="3"/>
   <text x="320" y="115" font-size="12" text-anchor="middle" fill="#b03a3a">Blood</text>
   <line x1="180" y1="95" x2="235" y2="95" stroke="#1f6aa8" stroke-width="3" marker-end="url(#g)"/>
-  <text x="200" y="85" font-size="11" text-anchor="middle" fill="#1f6aa8">O2 in</text>
+  <text x="200" y="85" font-size="11" text-anchor="middle" fill="#1f6aa8">O₂ in</text>
   <line x1="235" y1="135" x2="180" y2="135" stroke="#444" stroke-width="3" marker-end="url(#g)"/>
-  <text x="205" y="155" font-size="11" text-anchor="middle" fill="#444">CO2 out</text>
+  <text x="205" y="155" font-size="11" text-anchor="middle" fill="#444">CO₂ out</text>
   <defs>
     <marker id="g" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto">
       <path d="M0,0 L8,4 L0,8 Z" fill="#444"/>

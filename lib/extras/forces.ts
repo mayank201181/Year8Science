@@ -10,7 +10,7 @@ export const forcesExtras: TopicExtras = {
     "On the airless Moon a hammer and a feather fall side by side and land at exactly the same time, because with no air resistance gravity speeds up everything at the same rate.",
     "Your weight would be about six times smaller on the Moon, so an Earth high-jump champion could clear a small house there, yet their mass would be completely unchanged.",
     "A single ice skate blade presses on the ice with such a tiny area that the pressure underneath it is enormous, many times greater than under an ordinary shoe.",
-    "Geckos can hang from glass using billions of microscopic hairs on their feet that grip with tiny attractive forces between molecules, a very weak effect scaled up by sheer numbers.",
+    "Geckos can hang from glass using millions of microscopic hairs on their feet, each split into hundreds of even tinier tips, that grip with tiny attractive forces between molecules, a very weak effect scaled up by sheer numbers.",
     "Without friction you could not even strike a match, tie a knot or walk across the room, so a totally frictionless world would be impossible to live in.",
   ],
   experiments: [
@@ -25,7 +25,7 @@ export const forcesExtras: TopicExtras = {
         "Sticky tape and a pencil",
       ],
       steps: [
-        "Hang the rubber band from a fixed point (like a pencil taped across the top of a doorway or shelf) and attach the cup to the bottom with the paper clip.",
+        "Hang the rubber band from a fixed point (like a pencil taped to a table so that it sticks out over the edge) and attach the cup to the bottom with the paper clip.",
         "Hold the ruler next to the band and mark the starting position of the bottom of the cup.",
         "Add one coin and measure how far the band has stretched (the extension).",
         "Add the coins one at a time, measuring the extension each time, and write the numbers in a table.",
@@ -43,7 +43,7 @@ export const forcesExtras: TopicExtras = {
         "Two identical balloons, blown up",
         "One drawing pin",
         "A board with lots of pins or nails pushed through (optional, ask an adult)",
-        "A wooden skewer and a little cooking oil (optional)",
+        "Safety glasses or sunglasses, to protect your eyes when the balloon pops",
       ],
       steps: [
         "Gently press a single balloon against the point of one drawing pin and push lightly.",
@@ -73,13 +73,13 @@ export const forcesExtras: TopicExtras = {
   <text x="118" y="150" font-family="sans-serif" font-size="10" fill="#991b1b">weight</text>
   <text x="85" y="195" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#374151">weight &gt; drag</text>
   <text x="235" y="48" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#166534">Terminal speed</text>
-  <circle cx="235" cy="105" r="14" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
-  <line x1="235" y1="45" x2="235" y2="90" stroke="#2563eb" stroke-width="3"/>
-  <polygon points="235,45 230,56 240,56" fill="#2563eb"/>
-  <text x="268" y="70" font-family="sans-serif" font-size="10" fill="#1e3a8a">big drag</text>
-  <line x1="235" y1="120" x2="235" y2="165" stroke="#dc2626" stroke-width="3"/>
-  <polygon points="235,165 230,154 240,154" fill="#dc2626"/>
-  <text x="268" y="150" font-family="sans-serif" font-size="10" fill="#991b1b">weight</text>
+  <circle cx="235" cy="116" r="14" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+  <line x1="235" y1="56" x2="235" y2="101" stroke="#2563eb" stroke-width="3"/>
+  <polygon points="235,56 230,67 240,67" fill="#2563eb"/>
+  <text x="268" y="81" font-family="sans-serif" font-size="10" fill="#1e3a8a">big drag</text>
+  <line x1="235" y1="131" x2="235" y2="176" stroke="#dc2626" stroke-width="3"/>
+  <polygon points="235,176 230,165 240,165" fill="#dc2626"/>
+  <text x="268" y="161" font-family="sans-serif" font-size="10" fill="#991b1b">weight</text>
   <text x="235" y="195" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#374151">weight = drag (balanced)</text>
 </svg>`,
       caption:
@@ -98,7 +98,7 @@ export const forcesExtras: TopicExtras = {
   <text x="75" y="180" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#374151">small area: sinks</text>
   <rect x="205" y="45" width="40" height="40" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
   <text x="225" y="40" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#1e3a8a">500 N</text>
-  <rect x="195" y="85" width="60" height="14" fill="#9ca3af" stroke="#6b7280"/>
+  <rect x="195" y="85" width="60" height="35" fill="#9ca3af" stroke="#6b7280"/>
   <rect x="180" y="120" width="90" height="40" fill="#fde68a"/>
   <text x="225" y="180" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#374151">large area: rests on top</text>
 </svg>`,

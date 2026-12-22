@@ -696,7 +696,7 @@
    "short": "Recap",
    "card": true,
    "start": 744.057,
-   "end": 804.579,
+   "end": 804.6,
    "lines": [
     {
      "id": "lock",
@@ -737,31 +737,31 @@
     {
      "id": "t1",
      "start": 774.969,
-     "end": 783.439,
-     "cap": "One: two capitals means a compound. Cobalt is **Co**, but **CO** is carbon monoxide."
+     "end": 783.46,
+     "cap": "One: two capitals mean two elements. Cobalt is **Co**, but **CO** is carbon monoxide."
     },
     {
      "id": "t2",
-     "start": 783.939,
-     "end": 788.483,
+     "start": 783.96,
+     "end": 788.504,
      "cap": "Two: you **can't filter** salt out of salt water. Evaporate it, or distil it."
     },
     {
      "id": "t3",
-     "start": 788.983,
-     "end": 793.079,
+     "start": 789.004,
+     "end": 793.1,
      "cap": "Three: **evaporation** keeps the solid; **distillation** keeps the liquid."
     },
     {
      "id": "t4",
-     "start": 793.579,
-     "end": 797.589,
+     "start": 793.6,
+     "end": 797.61,
      "cap": "Four: impurities **lower** the melting point, and spread it over a range."
     },
     {
      "id": "t5",
-     "start": 798.089,
-     "end": 803.679,
+     "start": 798.11,
+     "end": 803.7,
      "cap": "Five: a dissolved solute isn't destroyed. It's still there, and its mass is **conserved**."
     }
    ]
@@ -771,83 +771,83 @@
    "title": "Quick-fire quiz",
    "short": "Quiz",
    "card": true,
-   "start": 804.579,
-   "end": 873.932,
+   "start": 804.6,
+   "end": 873.953,
    "lines": [
     {
      "id": "intro",
-     "start": 806.379,
-     "end": 810.027,
+     "start": 806.4,
+     "end": 810.048,
      "cap": "Quick-fire quiz! Say each answer out loud before it appears."
     },
     {
      "id": "q1",
-     "start": 810.527,
-     "end": 812.617,
+     "start": 810.548,
+     "end": 812.638,
      "cap": "What's the chemical formula for water?"
     },
     {
      "id": "a1",
-     "start": 817.117,
-     "end": 821.32,
+     "start": 817.138,
+     "end": 821.341,
      "cap": "**H₂O**: two hydrogen atoms bonded to one oxygen atom."
     },
     {
      "id": "q2",
-     "start": 821.82,
-     "end": 824.743,
+     "start": 821.841,
+     "end": 824.764,
      "cap": "Air: is it an element, a compound or a mixture?"
     },
     {
      "id": "a2",
-     "start": 829.243,
-     "end": 832.336,
+     "start": 829.264,
+     "end": 832.357,
      "cap": "A **mixture**. Its gases are mixed, but not bonded."
     },
     {
      "id": "q3",
-     "start": 832.836,
-     "end": 836.1,
+     "start": 832.857,
+     "end": 836.121,
      "cap": "How does an impurity change a substance's melting point?"
     },
     {
      "id": "a3",
-     "start": 840.6,
-     "end": 842.968,
+     "start": 840.621,
+     "end": 842.989,
      "cap": "It **lowers** it, and spreads it over a **range**."
     },
     {
      "id": "q4",
-     "start": 843.468,
-     "end": 846.156,
+     "start": 843.489,
+     "end": 846.177,
      "cap": "Which method separates the different dyes in an ink?"
     },
     {
      "id": "a4",
-     "start": 850.656,
-     "end": 851.851,
+     "start": 850.677,
+     "end": 851.872,
      "cap": "**Chromatography.**"
     },
     {
      "id": "q5",
-     "start": 852.351,
-     "end": 856.297,
+     "start": 852.372,
+     "end": 856.318,
      "cap": "True or false: when sugar dissolves in water, it's destroyed."
     },
     {
      "id": "a5",
-     "start": 860.797,
-     "end": 865.832,
+     "start": 860.818,
+     "end": 865.853,
      "cap": "**False.** Its particles spread out among the water particles, and the mass stays the same."
     },
     {
      "id": "outro",
-     "start": 866.332,
-     "end": 872.732,
+     "start": 866.353,
+     "end": 872.753,
      "cap": "Brilliant work. Now try the Elements, Compounds and Mixtures quiz in your Science Lab, to lock it in."
     }
    ]
   }
  ],
- "total": 873.932
+ "total": 873.953
 }

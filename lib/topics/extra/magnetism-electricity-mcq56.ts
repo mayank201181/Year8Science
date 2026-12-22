@@ -56,7 +56,7 @@ export const magnetismElectricityExtraMcqPapers: Paper<MCQ>[] = [
       {
         id: "magnetism-electricity-mcq-p5-q4",
         question:
-          "A hiker checks a pocket compass whose north-seeking end is painted red and whose south-seeking end is painted white. Which magnetic pole of the Earth attracts the white south end of the compass needle?",
+          "A hiker checks a pocket compass whose north-seeking end is painted red and whose south-seeking end is painted white. Thinking of the Earth as a giant bar magnet, which of its magnetic poles attracts the white south end of the compass needle?",
         options: [
           "The Earth's magnetic south pole, located near the geographic South Pole",
           "The Earth's magnetic north pole, located near the geographic South Pole",
@@ -82,7 +82,7 @@ export const magnetismElectricityExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 0,
         hint: "Think about which magnetic field a compass needle lines up with when two fields are present at once.",
         explanation:
-          "A compass needle always lines up with the strongest magnetic field at its location, so nearby iron machinery or current-carrying cables can overpower Earth's field and deflect the needle. A common misconception is believing a compass always points to geographic north regardless of nearby magnets or currents.",
+          "A compass needle lines up with the overall magnetic field at its location, so nearby iron machinery or current-carrying cables can overpower Earth's weak field and deflect the needle. A common misconception is believing a compass always points to geographic north regardless of nearby magnets or currents.",
         guideRef: "earth-as-magnet",
       },
       {
@@ -552,7 +552,7 @@ export const magnetismElectricityExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 0,
         hint: "Recall how changing resistance affects current for the same power supply: more resistance makes charge harder to push through.",
         explanation:
-          "Turning up a variable resistor increases resistance, which reduces the current and dims the lamp — exactly how a dimmer switch works. A common student trap is assuming higher resistance produces a larger current, or forgetting that dimming a bulb means lowering the current.",
+          "Turning up a variable resistor increases resistance, which reduces the current and dims the lamp — the idea behind a simple dimmer switch. A common student trap is assuming higher resistance produces a larger current, or forgetting that dimming a bulb means lowering the current.",
         guideRef: "resistance",
       },
       {

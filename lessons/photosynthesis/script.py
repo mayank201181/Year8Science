@@ -25,7 +25,7 @@ CHAPTERS = [
         "lines": [
             {"id": "hook", "cap": "Almost every carbon atom in your body was once floating in the air, as an invisible gas."},
             {"id": "grab", "cap": "Then a plant grabbed it, using the energy of sunlight. No mouth, no muscles and no machinery."},
-            {"id": "def", "cap": "It's called **photosynthesis**: the way green plants make their own food from carbon dioxide, water and light."},
+            {"id": "def", "cap": "It's called **photosynthesis**: the way green plants make their own food from carbon dioxide and water, using light."},
             {"id": "plan", "cap": "Let's see how a leaf builds sugar out of air and water, what it does with that sugar, and how to prove it happened."},
         ],
     },

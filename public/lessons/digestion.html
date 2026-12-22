@@ -5149,7 +5149,7 @@ scene('villi', S => {
   T(smLab, 600, 520, 'small intestine', { size: 29, weight: 600, fill: C.muted });
   // the two notes stack under the label, left-aligned with it (beside it they ran off the stage)
   const wChip = G(Dg); let WCW = 0;
-  { const c = noteChip(wChip, 'most of the water absorbed', { size: 25, color: '#9FE3F8', padX: 48 }); c.label.setAttribute('x', 13); const d = E('path', { d: dropD(8.5), fill: ball(C.water, C.waterDk) }, wChip); tr(d, -c.w / 2 + 26, 3); WCW = c.w; }
+  { const c = noteChip(wChip, 'most remaining water absorbed', { size: 25, color: '#9FE3F8', padX: 48 }); c.label.setAttribute('x', 13); const d = E('path', { d: dropD(8.5), fill: ball(C.water, C.waterDk) }, wChip); tr(d, -c.w / 2 + 26, 3); WCW = c.w; }
   const fChip = noteChip(Dg, 'solid faeces', { color: '#E3C2A6' });
   const WCX = 600 + WCW / 2, FCX = 600 + fChip.w / 2;
   tr(wChip, WCX, 642); tr(fChip, FCX, 696);

@@ -38,7 +38,7 @@ scene('newflat', S => {
     let ticks = '';
     for (let i = 0; i < 12; i++) { const a = i / 12 * TAU, r0 = i % 3 ? r * 0.82 : r * 0.7; ticks += `M${(Math.sin(a) * r0).toFixed(1)},${(-Math.cos(a) * r0).toFixed(1)} L${(Math.sin(a) * r * 0.94).toFixed(1)},${(-Math.cos(a) * r * 0.94).toFixed(1)} `; }
     E('path', { d: ticks, stroke: SC_INK, 'stroke-width': 3.5, 'stroke-linecap': 'round' }, g);
-    E('line', { x1: 0, y1: 0, x2: r * 0.5, y2: -r * 0.29, stroke: SC_INK, 'stroke-width': 7, 'stroke-linecap': 'round' }, g);   // 1 o'clock
+    E('line', { x1: 0, y1: 0, x2: r * 0.29, y2: -r * 0.5, stroke: SC_INK, 'stroke-width': 7, 'stroke-linecap': 'round' }, g);   // 1 o'clock
     E('line', { x1: 0, y1: 0, x2: 0, y2: -r * 0.8, stroke: SC_INK, 'stroke-width': 4.5, 'stroke-linecap': 'round' }, g);
     E('circle', { r: 5, fill: '#E8424F' }, g);
     return g;

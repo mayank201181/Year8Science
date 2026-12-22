@@ -148,7 +148,7 @@ scene('mixing', S => {
   E('line', { x1: LENSR * 0.72, y1: LENSR * 0.72, x2: LENSR * 0.72 + 96, y2: LENSR * 0.72 + 96, stroke: '#6B4A33', 'stroke-width': 24, 'stroke-linecap': 'round' }, magFrame);
   E('circle', { r: LENSR, fill: 'none', stroke: '#E4EDF2', 'stroke-width': 11 }, magFrame);
   E('path', { d: `M${-LENSR * 0.62},${-LENSR * 0.36} A${LENSR * 0.72},${LENSR * 0.72} 0 0 1 ${-LENSR * 0.2},${-LENSR * 0.7}`, stroke: '#FFFFFF', 'stroke-width': 6, fill: 'none', opacity: 0.45, 'stroke-linecap': 'round' }, magFrame);
-  const noteNo = G(B); { const c = chip(noteNo, 'no yellow or white lights', { size: 28, fill: '#3A1820', stroke: C.bad, color: '#FFB0B8' }); tr(cross(noteNo, 11), -c.w / 2 - 26, 0); }
+  const noteNo = G(B); { const c = chip(noteNo, 'no yellow or white dots', { size: 28, fill: '#3A1820', stroke: C.bad, color: '#FFB0B8' }); tr(cross(noteNo, 11), -c.w / 2 - 26, 0); }
   const noteRGB = G(B); rich(noteRGB, 0, 0, [['just tiny '], ['red', COL.R], [', ', C.muted], ['green', COL.G], [' and ', C.muted], ['blue', '#6FA3FF'], [' dots']], { size: 30, anchor: 'middle' });
   // one pixel, close up, with sliders; and the colour you see
   const mixG = G(B);

@@ -1747,7 +1747,7 @@ function pioSheet(parent, w) {
   for (let b = 0; b <= bars; b++) E('line', { x1: 20 + b * bw, y1: 44, x2: 20 + b * bw, y2: 100, stroke: '#7A6B55', 'stroke-width': 3 }, g);
   for (let b = 0; b < bars - 1; b++) {
     E('rect', { x: 20 + b * bw + bw / 2 - 12, y: 58, width: 24, height: 9, fill: '#3A2E20' }, g);   // a whole-bar rest
-    T(g, 20 + b * bw + bw / 2, 132, String(41 + b), { size: 22, weight: 700, anchor: 'middle', fill: '#7A6B55' });
+    T(g, 20 + b * bw + bw / 2, 132, String(42 + b), { size: 22, weight: 700, anchor: 'middle', fill: '#7A6B55' });
   }
   const nx = 20 + (bars - 1) * bw + bw / 2;
   E('ellipse', { cx: nx, cy: 80, rx: 11, ry: 8, fill: '#3A2E20', transform: `rotate(-20 ${nx} 80)` }, g);

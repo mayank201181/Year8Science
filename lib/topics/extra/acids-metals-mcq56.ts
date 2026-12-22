@@ -8,7 +8,7 @@ export const acidsMetalsExtraMcqPapers: Paper<MCQ>[] = [
       {
         id: "acids-metals-mcq-p5-q1",
         question:
-          "A student stirs black copper oxide powder into pure water and sees it sink without dissolving, whereas sodium hydroxide dissolves completely to form a soapy solution. Why does copper oxide still count as a base even though it is not an alkali?",
+          "A student stirs black copper oxide powder into pure water and sees it sink without dissolving, whereas sodium hydroxide dissolves completely to form a clear, colourless solution. Why does copper oxide still count as a base even though it is not an alkali?",
         options: [
           "Because it releases hydrogen ions when stirred into pure water",
           "Because every dark metal compound is automatically classified as a base",
@@ -136,7 +136,7 @@ export const acidsMetalsExtraMcqPapers: Paper<MCQ>[] = [
       {
         id: "acids-metals-mcq-p5-q9",
         question:
-          "In industry, heating iron oxide with carbon produces pure iron, yet heating aluminium oxide with carbon yields no aluminium metal. Where must carbon sit in the reactivity series?",
+          "In industry, heating iron oxide with carbon produces iron metal, yet heating aluminium oxide with carbon yields no aluminium metal. Where must carbon sit in the reactivity series?",
         options: [
           "Below aluminium but above iron",
           "Above both aluminium and iron",
@@ -366,7 +366,7 @@ export const acidsMetalsExtraMcqPapers: Paper<MCQ>[] = [
       {
         id: "acids-metals-mcq-p6-q3",
         question:
-          "Two unlabelled jars hold white powders: Jar A is powdered magnesium metal and Jar B is powdered calcium carbonate. Both fizz when added to dilute hydrochloric acid. Which pair of gas tests reliably tells them apart?",
+          "Two unlabelled jars hold powders: Jar A is powdered magnesium metal and Jar B is powdered calcium carbonate. Both fizz when added to dilute hydrochloric acid. Which pair of gas tests reliably tells them apart?",
         options: [
           "Bubble each gas through limewater (turns milky only for Jar B) and hold a lit splint at the mouth (squeaky pop only for Jar A)",
           "Watch which jar produces bubbles, because only metal carbonates fizz when added to acid",

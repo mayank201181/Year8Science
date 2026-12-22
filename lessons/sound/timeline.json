@@ -608,7 +608,7 @@
    "short": "Describing waves",
    "card": true,
    "start": 594.647,
-   "end": 658.904,
+   "end": 658.84,
    "lines": [
     {
      "id": "measure",
@@ -637,31 +637,31 @@
     {
      "id": "five",
      "start": 620.121,
-     "end": 629.337,
-     "cap": "It's the opposite of frequency. At **5 Hz**, five waves pass each second, so each one takes **one fifth of a second**: 0.2 s."
+     "end": 629.273,
+     "cap": "It's the inverse of frequency. At **5 Hz**, five waves pass each second, so each one takes **one fifth of a second**: 0.2 s."
     },
     {
      "id": "formula",
-     "start": 629.837,
-     "end": 635.384,
+     "start": 629.773,
+     "end": 635.32,
      "cap": "So **T = 1 ÷ f**: the period is one divided by the frequency."
     },
     {
      "id": "equation",
-     "start": 635.884,
-     "end": 640.876,
+     "start": 635.82,
+     "end": 640.812,
      "cap": "And it all links up in the **wave equation**: **speed = frequency × wavelength**."
     },
     {
      "id": "metre",
-     "start": 641.376,
-     "end": 651.061,
+     "start": 641.312,
+     "end": 650.997,
      "cap": "So if a speaker sends out **340** waves a second, and sound covers **340 metres** in that second, each wave must be **1 metre** long."
     },
     {
      "id": "shorter",
-     "start": 651.561,
-     "end": 658.004,
+     "start": 651.497,
+     "end": 657.94,
      "cap": "In air, sound has the same speed whatever its pitch. So a **higher frequency** must mean a **shorter wavelength**."
     }
    ]
@@ -671,49 +671,49 @@
    "title": "Longitudinal and transverse waves",
    "short": "Two kinds of wave",
    "card": true,
-   "start": 658.904,
-   "end": 712.604,
+   "start": 658.84,
+   "end": 712.54,
    "lines": [
     {
      "id": "families",
-     "start": 660.704,
-     "end": 667.488,
+     "start": 660.64,
+     "end": 667.424,
      "cap": "Waves come in two families, sorted by the direction of the **vibration** compared with the direction the wave travels."
     },
     {
      "id": "long",
-     "start": 667.988,
-     "end": 676.095,
+     "start": 667.924,
+     "end": 676.031,
      "cap": "In a **longitudinal** wave, the vibrations go **back and forth, along** the direction of travel, making compressions and rarefactions."
     },
     {
      "id": "slinky",
-     "start": 676.595,
-     "end": 682.995,
+     "start": 676.531,
+     "end": 682.931,
      "cap": "Push a slinky spring in and out, and squashes and stretches travel along it. **Sound is longitudinal**."
     },
     {
      "id": "trans",
-     "start": 683.495,
-     "end": 688.487,
+     "start": 683.431,
+     "end": 688.423,
      "cap": "In a **transverse** wave, the vibrations are **at right angles** to the direction of travel."
     },
     {
      "id": "rope",
-     "start": 688.987,
-     "end": 696.624,
+     "start": 688.923,
+     "end": 696.56,
      "cap": "Flick a rope up and down: the wobble travels along, but each bit of rope just moves up and down, making **crests** and **troughs**."
     },
     {
      "id": "light",
-     "start": 697.124,
-     "end": 702.415,
+     "start": 697.06,
+     "end": 702.351,
      "cap": "**Light** is transverse, like all electromagnetic waves. So are the **ripples** on water."
     },
     {
      "id": "key",
-     "start": 702.915,
-     "end": 711.704,
+     "start": 702.851,
+     "end": 711.64,
      "cap": "Both kinds carry **energy** without carrying the material along. The difference is the direction of vibration: **along** the wave, or **across** it."
     }
    ]
@@ -723,43 +723,43 @@
    "title": "Infrasound: below our hearing",
    "short": "Infrasound",
    "card": true,
-   "start": 712.604,
-   "end": 758.7,
+   "start": 712.54,
+   "end": 758.636,
    "lines": [
     {
      "id": "below",
-     "start": 714.404,
-     "end": 720.484,
+     "start": 714.34,
+     "end": 720.42,
      "cap": "At the other end from ultrasound is **infrasound**: sound **below 20 Hz**, too **low** for us to hear."
     },
     {
      "id": "elephant",
-     "start": 720.984,
-     "end": 728.301,
+     "start": 720.92,
+     "end": 728.237,
      "cap": "**Elephants** use deep infrasound rumbles to keep in touch with herds kilometres away, and can even sense them through their feet."
     },
     {
      "id": "whale",
-     "start": 728.801,
-     "end": 733.281,
+     "start": 728.737,
+     "end": 733.217,
      "cap": "**Whales** make very low calls that carry across huge distances of ocean."
     },
     {
      "id": "quake",
-     "start": 733.781,
-     "end": 742.08,
+     "start": 733.717,
+     "end": 742.016,
      "cap": "**Earthquakes**, **volcanoes** and big **storms** make infrasound too, and scientists use special detectors to pick it up and help give warnings."
     },
     {
      "id": "animals",
-     "start": 742.58,
-     "end": 749.428,
+     "start": 742.516,
+     "end": 749.364,
      "cap": "Some animals seem to sense it before people notice anything, which may be why they act strangely before an earthquake."
     },
     {
      "id": "slice",
-     "start": 749.928,
-     "end": 757.8,
+     "start": 749.864,
+     "end": 757.736,
      "cap": "So between infrasound below **20 Hz** and ultrasound above **20,000 Hz**, the sound we hear is just a **slice** of it all."
     }
    ]
@@ -769,73 +769,73 @@
    "title": "Recap: memory hooks and exam traps",
    "short": "Recap",
    "card": true,
-   "start": 758.7,
-   "end": 811.499,
+   "start": 758.636,
+   "end": 811.435,
    "lines": [
     {
      "id": "lock",
-     "start": 760.5,
-     "end": 761.844,
+     "start": 760.436,
+     "end": 761.78,
      "cap": "Let's lock it all in."
     },
     {
      "id": "fast",
-     "start": 762.344,
-     "end": 767.357,
+     "start": 762.28,
+     "end": 767.293,
      "cap": "**Fast Pitch, Big Bang**: frequency sets the pitch; amplitude sets the loudness."
     },
     {
      "id": "aware",
-     "start": 767.857,
-     "end": 770.46,
+     "start": 767.793,
+     "end": 770.396,
      "cap": "**No air, no aware**: no medium, no sound."
     },
     {
      "id": "solids",
-     "start": 770.96,
-     "end": 773.2,
+     "start": 770.896,
+     "end": 773.136,
      "cap": "**Solids Speed, Gases Go slow.**"
     },
     {
      "id": "twenty",
-     "start": 773.7,
-     "end": 776.601,
+     "start": 773.636,
+     "end": 776.537,
      "cap": "**20 to 20k**: our hearing range, in hertz."
     },
     {
      "id": "traps",
-     "start": 777.101,
-     "end": 779.363,
+     "start": 777.037,
+     "end": 779.299,
      "cap": "Now, five exam traps to avoid."
     },
     {
      "id": "t1",
-     "start": 779.863,
-     "end": 784.3,
+     "start": 779.799,
+     "end": 784.236,
      "cap": "One: sound **can't** travel through a vacuum. There are no particles to vibrate."
     },
     {
      "id": "t2",
-     "start": 784.8,
-     "end": 790.197,
+     "start": 784.736,
+     "end": 790.133,
      "cap": "Two: **pitch** depends on **frequency**, and **loudness** depends on **amplitude**. Don't mix them up."
     },
     {
      "id": "t3",
-     "start": 790.697,
-     "end": 796.265,
+     "start": 790.633,
+     "end": 796.201,
      "cap": "Three: the particles **don't travel** with the wave. They vibrate; it's the **energy** that travels."
     },
     {
      "id": "t4",
-     "start": 796.765,
-     "end": 804.275,
+     "start": 796.701,
+     "end": 804.211,
      "cap": "Four: sound is about **340 m/s**, and light about **300,000,000 m/s**. They're not similar at all!"
     },
     {
      "id": "t5",
-     "start": 804.775,
-     "end": 810.599,
+     "start": 804.711,
+     "end": 810.535,
      "cap": "Five: in echo and sonar sums, the sound goes **there and back**, so cut the distance **in half**."
     }
    ]
@@ -845,83 +845,83 @@
    "title": "Quick-fire quiz",
    "short": "Quiz",
    "card": true,
-   "start": 811.499,
-   "end": 879.849,
+   "start": 811.435,
+   "end": 879.785,
    "lines": [
     {
      "id": "intro",
-     "start": 813.299,
-     "end": 816.947,
+     "start": 813.235,
+     "end": 816.883,
      "cap": "Quick-fire quiz! Say each answer out loud before it appears."
     },
     {
      "id": "q1",
-     "start": 817.447,
-     "end": 819.623,
+     "start": 817.383,
+     "end": 819.559,
      "cap": "Why can't sound travel through a vacuum?"
     },
     {
      "id": "a1",
-     "start": 824.123,
-     "end": 827.557,
+     "start": 824.059,
+     "end": 827.493,
      "cap": "A vacuum has **no particles** to pass the vibration along."
     },
     {
      "id": "q2",
-     "start": 828.057,
-     "end": 832.047,
+     "start": 827.993,
+     "end": 831.983,
      "cap": "A sound gets louder, but its pitch stays the same. What has changed?"
     },
     {
      "id": "a2",
-     "start": 836.547,
-     "end": 839.768,
+     "start": 836.483,
+     "end": 839.704,
      "cap": "Its **amplitude** is bigger. Its frequency is the same."
     },
     {
      "id": "q3",
-     "start": 840.268,
-     "end": 842.956,
+     "start": 840.204,
+     "end": 842.892,
      "cap": "Is sound fastest through air, water or steel?"
     },
     {
      "id": "a3",
-     "start": 847.456,
-     "end": 849.845,
+     "start": 847.392,
+     "end": 849.781,
      "cap": "**Steel.** Sound is fastest in solids."
     },
     {
      "id": "q4",
-     "start": 850.345,
-     "end": 851.625,
+     "start": 850.281,
+     "end": 851.561,
      "cap": "What is ultrasound?"
     },
     {
      "id": "a4",
-     "start": 856.125,
-     "end": 859.88,
+     "start": 856.061,
+     "end": 859.816,
      "cap": "Sound **above 20,000 Hz**: too high for humans to hear."
     },
     {
      "id": "q5",
-     "start": 860.38,
-     "end": 865.884,
+     "start": 860.316,
+     "end": 865.82,
      "cap": "You see lightning, then hear the thunder 3 seconds later. About how far away is the storm?"
     },
     {
      "id": "a5",
-     "start": 870.384,
-     "end": 873.733,
+     "start": 870.32,
+     "end": 873.669,
      "cap": "About **1 kilometre**: three seconds, divided by three."
     },
     {
      "id": "outro",
-     "start": 874.233,
-     "end": 878.649,
+     "start": 874.169,
+     "end": 878.585,
      "cap": "Brilliant work. Now try the Sound quiz in your Science Lab, to lock it in."
     }
    ]
   }
  ],
- "total": 879.849
+ "total": 879.785
 }

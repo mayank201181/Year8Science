@@ -173,7 +173,7 @@ CHAPTERS = [
         "id": "electro", "title": "The magnet with an off switch", "short": "Electromagnet",
         "lines": [
             L("friday", "narr", "Friday. The **electromagnet**.", 0.2),
-            L("sol", "sol", "Hey. Sol. **Solenoid**. A coil of wire round an iron nail. Right now? A nail in a scarf.", 0.5),
+            L("sol", "sol", "Hey. Sol. **Solenoid**. A coil of wire. Mine's round an iron nail. Right now? A nail in a scarf.", 0.5),
             L("wire", "narr", "Current in a wire makes a **magnetic field**. Coil the wire, and the loops' fields add up."),
             L("on", "sol", "Current's ON! North pole! South pole! I'm a MAGNET!", 0.3),
             L("thsol", "cecil", "Switched on, Sol is unbearable. Switched off, he's a nail.", 0.6),

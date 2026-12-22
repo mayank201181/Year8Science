@@ -255,7 +255,7 @@ scene('couple', S => {
   const hiArrowC = arrow(FG.higher, 560, 470, 120, 470, { color: '#FF8A7A', width: 7 });
   const hiChipC = chip(FG.higher, 'more ACIDIC', { size: 32, fill: 'rgba(10,27,39,0.92)', stroke: '#FF8A7A', sw: 3, color: '#FFB0A0' });
   const natEnd = chip(FG.higher, "Natalie's end", { size: 28, fill: ngPH(13), color: '#FFFFFF', stroke: '#FFFFFF', sw: 2 });
-  const halEnd = chip(FG.higher, 'most acidic', { size: 28, fill: ngPH(1), color: '#FFFFFF', stroke: '#FFFFFF', sw: 2 });
+  const halEnd = chip(FG.higher, 'very acidic', { size: 28, fill: ngPH(1), color: '#FFFFFF', stroke: '#FFFFFF', sw: 2 });
 
   /* ---------- one: the foam finger ---------- */
   const foam = G(FG.one);

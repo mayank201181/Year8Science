@@ -7,7 +7,7 @@ export const respirationExtras: TopicExtras = {
   lesson: { href: "/lessons/respiration.html", minutes: 14, chapters: 12 },
   hook: "Right now, inside trillions of your cells, something is quietly burning your breakfast — without any flames, smoke or heat that could cook you. How does your body release the energy locked inside a piece of toast as gently as a candle, and what happens to that energy when you sprint until your legs burn?",
   didYouKnow: [
-    "Most of your cells contain hundreds of tiny 'power stations' called mitochondria, and a busy liver cell can have more than a thousand. Red blood cells are the odd ones out: they have none at all, so they rely on anaerobic respiration.",
+    "Most types of cell in your body contain hundreds of tiny 'power stations' called mitochondria, and a busy liver cell can have more than a thousand. Red blood cells are the odd ones out: they have none at all, so they rely on anaerobic respiration.",
     "Respiration and burning are almost the same chemical reaction (glucose + oxygen → carbon dioxide + water + energy) — your cells just do it in tiny, controlled steps instead of one fiery burst.",
     "The burning ache in your muscles during a hard sprint isn't from lactic acid alone, as people used to think — it's a build-up of several chemicals when your cells respire WITHOUT enough oxygen (anaerobic respiration).",
     "Yeast carries out anaerobic respiration too, but it makes alcohol and carbon dioxide instead. That carbon dioxide is what makes bread dough rise.",
@@ -78,16 +78,7 @@ export const respirationExtras: TopicExtras = {
     },
     {
       title: "A mitochondrion: the cell's power station",
-      svg: `<svg viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cross-section of a mitochondrion showing its smooth outer membrane and folded inner membrane">
-  <rect x="0" y="0" width="360" height="200" fill="#fbf0f4"/>
-  <ellipse cx="180" cy="100" rx="150" ry="70" fill="#f4b9cf" stroke="#b03a66" stroke-width="4"/>
-  <path d="M40 100 q30 -45 60 0 q30 45 60 0 q30 -45 60 0 q30 45 60 0" fill="none" stroke="#7a1f42" stroke-width="4"/>
-  <text x="180" y="28" font-size="13" text-anchor="middle" fill="#7a1f42">Mitochondrion</text>
-  <text x="20" y="185" font-size="11" fill="#b03a66">Outer membrane</text>
-  <line x1="55" y1="174" x2="60" y2="150" stroke="#b03a66" stroke-width="2"/>
-  <text x="225" y="185" font-size="11" fill="#7a1f42">Folded inner membrane</text>
-  <line x1="270" y1="174" x2="240" y2="120" stroke="#7a1f42" stroke-width="2"/>
-</svg>`,
+      svg: `<svg viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cross-section of a mitochondrion showing its smooth outer membrane and folded inner membrane"><rect x="0" y="0" width="360" height="200" fill="#fbf0f4"/><text x="180" y="20" font-size="13" text-anchor="middle" fill="#7a1f42">Mitochondrion</text><ellipse cx="180" cy="96" rx="150" ry="66" fill="#f4b9cf" stroke="#b03a66" stroke-width="4"/><path d="M42 96A138 55 0 0 1 82.5 57.1V98.5Q82.5 104 88 104Q93.5 104 93.5 98.5V53.1A138 55 0 0 1 122.5 46V106.5Q122.5 112 128 112Q133.5 112 133.5 106.5V44.2A138 55 0 0 1 162.5 41.4V106.5Q162.5 112 168 112Q173.5 112 173.5 106.5V41.1A138 55 0 0 1 202.5 41.7V106.5Q202.5 112 208 112Q213.5 112 213.5 106.5V42.6A138 55 0 0 1 242.5 47V104.5Q242.5 110 248 110Q253.5 110 253.5 104.5V49.5A138 55 0 0 1 318 96A138 55 0 0 1 273.5 136.5V93.5Q273.5 88 268 88Q262.5 88 262.5 93.5V140.1A138 55 0 0 1 233.5 146.7V85.5Q233.5 80 228 80Q222.5 80 222.5 85.5V148.3A138 55 0 0 1 193.5 150.7V85.5Q193.5 80 188 80Q182.5 80 182.5 85.5V151A138 55 0 0 1 153.5 150V85.5Q153.5 80 148 80Q142.5 80 142.5 85.5V148.9A138 55 0 0 1 113.5 144.2V85.5Q113.5 80 108 80Q102.5 80 102.5 85.5V141.5A138 55 0 0 1 42 96Z" fill="#f9d3e0" stroke="#7a1f42" stroke-width="3" stroke-linejoin="round"/><text x="16" y="190" font-size="11" fill="#b03a66">Outer membrane</text><path d="M58 178L70 142" stroke="#b03a66" stroke-width="1.5"/><text x="222" y="190" font-size="11" fill="#7a1f42">Folded inner membrane</text><path d="M254 178L248 112" stroke="#7a1f42" stroke-width="1.3"/><circle cx="248" cy="110" r="2.6" fill="#7a1f42"/></svg>`,
       caption:
         "Most respiration happens inside mitochondria. The inner membrane is folded to pack in a huge surface area for releasing energy.",
     },

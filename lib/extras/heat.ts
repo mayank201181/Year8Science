@@ -15,7 +15,7 @@ export const heatExtras: TopicExtras = {
   ],
   experiments: [
     {
-      title: "Which surface steals heat fastest?",
+      title: "Which surface conducts heat fastest?",
       emoji: "🧊",
       materials: [
         "Two or three ice cubes the same size",
@@ -39,7 +39,7 @@ export const heatExtras: TopicExtras = {
       materials: [
         "A sheet of paper",
         "Scissors",
-        "A pencil and a length of thread",
+        "A pencil, a length of thread and sticky tape",
         "A warm radiator or a safely placed lamp",
       ],
       steps: [
@@ -85,20 +85,7 @@ export const heatExtras: TopicExtras = {
     },
     {
       title: "Why a vacuum flask keeps drinks hot",
-      svg: `<svg viewBox="0 0 320 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cross-section of a vacuum flask showing the vacuum gap and shiny silvered walls that block heat loss">
-  <rect x="0" y="0" width="320" height="220" fill="#ffffff"/>
-  <text x="160" y="22" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#1f2937">Inside a vacuum flask</text>
-  <rect x="90" y="40" width="140" height="160" rx="12" fill="#e5e7eb" stroke="#6b7280" stroke-width="2"/>
-  <rect x="110" y="55" width="100" height="130" rx="8" fill="#cbd5e1" stroke="#94a3b8" stroke-width="2"/>
-  <rect x="125" y="70" width="70" height="100" rx="6" fill="#fca5a5" stroke="#dc2626" stroke-width="2"/>
-  <text x="160" y="125" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#7f1d1d">hot drink</text>
-  <line x1="203" y1="120" x2="285" y2="120" stroke="#374151" stroke-width="1"/>
-  <text x="288" y="116" font-family="sans-serif" font-size="9" fill="#374151">vacuum</text>
-  <text x="288" y="128" font-family="sans-serif" font-size="9" fill="#374151">gap</text>
-  <line x1="125" y1="190" x2="40" y2="190" stroke="#374151" stroke-width="1"/>
-  <text x="6" y="186" font-family="sans-serif" font-size="9" fill="#374151">shiny</text>
-  <text x="6" y="198" font-family="sans-serif" font-size="9" fill="#374151">walls</text>
-</svg>`,
+      svg: `<svg viewBox="0 0 320 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cross-section of a vacuum flask showing the vacuum gap between two shiny silvered walls, with a stopper on top and the hot drink inside"><rect x="0" y="0" width="320" height="190" fill="#ffffff"/><rect x="110" y="52" width="100" height="126" rx="10" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5"/><path d="M122 46V152Q122 168 138 168H182Q198 168 198 152V46H186V148Q186 156 178 156H142Q134 156 134 148V46Z" fill="#ffffff" stroke="#8494a8" stroke-width="3" stroke-linejoin="round"/><path d="M136 70H184V148Q184 154 178 154H142Q136 154 136 148Z" fill="#fca5a5"/><path d="M136 70H184" stroke="#dc2626" stroke-width="1"/><path d="M131 36H189V44.5H184.5V62H135.5V44.5H131Z" fill="#d6b38a" stroke="#92400e" stroke-width="1"/><text x="160" y="22" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#1f2937">Inside a vacuum flask</text><g font-family="sans-serif" font-size="10"><text x="160" y="124" font-size="11" text-anchor="middle" fill="#7f1d1d">hot drink</text><text x="160" y="55" text-anchor="middle" fill="#5b3410">stopper</text><text x="238" y="98" fill="#374151">vacuum gap</text><text x="82" y="138" text-anchor="end" fill="#374151">shiny walls</text></g><path d="M234 95H192M85 135L121.5 128M85 137L133.5 150" stroke="#374151" stroke-width="1" fill="none"/><circle cx="192" cy="95" r="1.9" fill="#374151"/><circle cx="122.4" cy="127.8" r="1.9" fill="#374151"/><circle cx="134.3" cy="150.2" r="1.9" fill="#374151"/></svg>`,
       caption:
         "The vacuum gap stops conduction and convection while the shiny silvered walls reflect radiation back, so the drink stays hot far longer.",
     },

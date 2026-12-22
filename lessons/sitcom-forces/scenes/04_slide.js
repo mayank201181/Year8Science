@@ -138,7 +138,7 @@ scene('slide', S => {
   const clock = G(Lfg);
   E('rect', { x: -112, y: -40, width: 224, height: 80, rx: 18, fill: 'rgba(10,27,39,0.9)', stroke: C.line, 'stroke-width': 2.5 }, clock);
   E('circle', { cx: -66, cy: 0, r: 26, fill: '#FFF6E8', stroke: SC_INK, 'stroke-width': 4 }, clock);
-  E('path', { d: 'M-66,0 L-66,-18 M-66,0 L-80,-4', stroke: SC_INK, 'stroke-width': 4, 'stroke-linecap': 'round' }, clock);
+  E('path', { d: 'M-66,0 L-66,-18 M-66,0 L-73,-12', stroke: SC_INK, 'stroke-width': 4, 'stroke-linecap': 'round' }, clock);
   T(clock, 22, 12, '11:00 AM', { size: 34, weight: 800, anchor: 'middle' });
   const sockIn = G(Lfg);
   E('circle', { r: 112, fill: '#0F2C3A', stroke: '#FFFFFF', 'stroke-width': 6 }, sockIn);

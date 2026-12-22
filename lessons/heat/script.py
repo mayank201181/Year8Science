@@ -127,7 +127,7 @@ CHAPTERS = [
             {"id": "white", "cap": "It's why houses in hot countries are often painted **white**: to reflect it."},
             {"id": "foil", "cap": "And it's why marathon runners wrap up in **shiny foil blankets**, which reflect their body's radiation back to them."},
             {"id": "three", "cap": "So that's all three ways: **conduction** through solids, **convection** in fluids, and **radiation**, even across empty space."},
-            {"id": "cats", "cap": "To remember them: **Cats Can't Radiate**. Conduction, convection, radiation."},
+            {"id": "cats", "cap": "To remember them: **Cool Cats Radiate**. Conduction, convection, radiation."},
         ],
     },
     {
@@ -212,7 +212,7 @@ CHAPTERS = [
         "lines": [
             {"id": "lock", "cap": "Let's lock it all in."},
             {"id": "jiggle", "cap": "**Joules Jiggle, Celsius Counts hotness**: heat is thermal energy, in joules. Temperature is how hot, in degrees Celsius."},
-            {"id": "cats", "cap": "**Cats Can't Radiate**: conduction, convection and radiation."},
+            {"id": "cats", "cap": "**Cool Cats Radiate**: conduction, convection and radiation."},
             {"id": "lifts", "cap": "**Hot Air Lifts**: a heated fluid expands, becomes less dense, and rises."},
             {"id": "drinks", "cap": "**Dark Drinks, Shiny Reflects**: dark, matt surfaces absorb and emit best. Shiny surfaces reflect."},
             {"id": "traps", "cap": "Now, five exam traps to avoid."},

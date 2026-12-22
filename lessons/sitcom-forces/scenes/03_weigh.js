@@ -50,7 +50,7 @@ scene('weigh', S => {
     const g = G(parent);
     E('rect', { x: -112, y: -40, width: 224, height: 80, rx: 18, fill: 'rgba(10,27,39,0.9)', stroke: C.line, 'stroke-width': 2.5 }, g);
     E('circle', { cx: -66, cy: 0, r: 26, fill: '#FFF6E8', stroke: SC_INK, 'stroke-width': 4 }, g);
-    E('path', { d: 'M-66,0 L-66,-18 M-66,0 L-80,0', stroke: SC_INK, 'stroke-width': 4, 'stroke-linecap': 'round' }, g);
+    E('path', { d: 'M-66,0 L-66,-18 M-66,0 L-78,-7', stroke: SC_INK, 'stroke-width': 4, 'stroke-linecap': 'round' }, g);
     T(g, 22, 12, label, { size: 34, weight: 800, anchor: 'middle' });
     return g;
   }

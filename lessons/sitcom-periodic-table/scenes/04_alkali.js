@@ -246,7 +246,7 @@ scene('alkali', S => {
   { const id = 'alkUI', lg = E('linearGradient', { id, x1: 0, x2: 1, y1: 0, y2: 0 }, defs());
     ['#E8424F', '#FF8A3D', '#FFE45C', '#5BD27A', '#2E9BD8', '#3F5BD9', '#7A3FC4'].forEach((c, i) => E('stop', { offset: i / 6, 'stop-color': c }, lg));
     E('rect', { x: 600, y: 560, width: 520, height: 44, rx: 8, fill: `url(#${id})`, stroke: '#FFFFFF', 'stroke-width': 3 }, pH);
-    T(pH, 612, 640, 'pH 1', { size: 26, weight: 700, fill: C.muted }); T(pH, 860, 640, '7', { size: 26, weight: 700, anchor: 'middle', fill: C.muted }); T(pH, 1120, 640, '14', { size: 26, weight: 700, anchor: 'end', fill: C.muted }); }
+    T(pH, 612, 640, 'pH 0', { size: 26, weight: 700, fill: C.muted }); T(pH, 860, 640, '7', { size: 26, weight: 700, anchor: 'middle', fill: C.muted }); T(pH, 1120, 640, '14', { size: 26, weight: 700, anchor: 'end', fill: C.muted }); }
   const pHarrow = G(pH);
   E('path', { d: 'M0,0 L-16,-26 L16,-26 Z', fill: '#FFFFFF', stroke: SC_INK, 'stroke-width': 3, 'stroke-linejoin': 'round' }, pHarrow);
   const cAlk = alkChip(gBoard, 'ALKALINE', { size: 40, fill: '#7A3FC4', stroke: '#E6D4FF', color: '#FFFFFF' });

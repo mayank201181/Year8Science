@@ -632,7 +632,7 @@
    "short": "Electromagnet",
    "card": true,
    "start": 405.037,
-   "end": 493.24,
+   "end": 493.816,
    "lines": [
     {
      "id": "friday",
@@ -644,119 +644,119 @@
     {
      "id": "sol",
      "start": 409.491,
-     "end": 414.803,
-     "cap": "**Sol:** Hey. Sol. **Solenoid**. A coil of wire round an iron nail. Right now? A nail in a scarf.",
+     "end": 415.379,
+     "cap": "**Sol:** Hey. Sol. **Solenoid**. A coil of wire. Mine's round an iron nail. Right now? A nail in a scarf.",
      "who": "sol"
     },
     {
      "id": "wire",
-     "start": 415.623,
-     "end": 421.34,
+     "start": 416.199,
+     "end": 421.916,
      "cap": "**Narrator:** Current in a wire makes a **magnetic field**. Coil the wire, and the loops' fields add up.",
      "who": "narr"
     },
     {
      "id": "on",
-     "start": 421.66,
-     "end": 424.348,
+     "start": 422.236,
+     "end": 424.924,
      "cap": "**Sol:** Current's ON! North pole! South pole! I'm a MAGNET!",
      "who": "sol"
     },
     {
      "id": "thsol",
-     "start": 424.968,
-     "end": 428.424,
+     "start": 425.544,
+     "end": 429.0,
      "cap": "**Cecil:** Switched on, Sol is unbearable. Switched off, he's a nail.",
      "who": "cecil"
     },
     {
      "id": "switch",
-     "start": 429.344,
-     "end": 434.165,
+     "start": 429.92,
+     "end": 434.741,
      "cap": "**Narrator:** That's an electromagnet's big advantage: you can switch it **on and off**.",
      "who": "narr"
     },
     {
      "id": "off",
-     "start": 434.485,
-     "end": 435.573,
+     "start": 435.061,
+     "end": 436.149,
      "cap": "**Sol:** And... I'm a nail again.",
      "who": "sol"
     },
     {
      "id": "reverse",
-     "start": 436.693,
-     "end": 439.744,
+     "start": 437.269,
+     "end": 440.32,
      "cap": "**Narrator:** Reverse the current, and the **poles swap** over.",
      "who": "narr"
     },
     {
      "id": "tic",
-     "start": 440.064,
-     "end": 443.755,
+     "start": 440.64,
+     "end": 444.331,
      "cap": "**Sol:** Want me stronger? **TIC**. More **turns**. **Increase** the current. Iron **core**.",
      "who": "sol"
     },
     {
      "id": "more",
-     "start": 444.075,
-     "end": 445.504,
+     "start": 444.651,
+     "end": 446.08,
      "cap": "**Eddie:** More current? That's more of us!",
      "who": "eddie"
     },
     {
      "id": "bigger",
-     "start": 446.124,
-     "end": 450.86,
+     "start": 446.7,
+     "end": 451.436,
      "cap": "**Cecil:** And a bigger cell won't help Nora and Stan. **Permanent magnets** don't run on cells.",
      "who": "cecil"
     },
     {
      "id": "iron",
-     "start": 451.58,
-     "end": 457.553,
+     "start": 452.156,
+     "end": 458.129,
      "cap": "**Narrator:** Sol's core is **pure iron**: a **temporary magnet**. It loses its magnetism easily.",
      "who": "narr"
     },
     {
      "id": "steel",
-     "start": 457.873,
-     "end": 461.649,
+     "start": 458.449,
+     "end": 462.225,
      "cap": "**Stan:** We're made of **steel**. **Permanent**. We keep our magnetism for years.",
      "who": "stan"
     },
     {
      "id": "domains",
-     "start": 461.969,
-     "end": 465.468,
+     "start": 462.545,
+     "end": 466.044,
      "cap": "**Nora:** Inside us, tiny regions called **domains** all point the same way.",
      "who": "nora"
     },
     {
      "id": "stroke",
-     "start": 465.988,
-     "end": 473.113,
+     "start": 466.564,
+     "end": 473.689,
      "cap": "**Narrator:** To **magnetise** steel, stroke it with a magnet **in one direction**, again and again. The domains line up.",
      "who": "narr"
     },
     {
      "id": "heat",
-     "start": 473.433,
-     "end": 478.212,
+     "start": 474.009,
+     "end": 478.788,
      "cap": "**Nora:** **Heat** us or **hammer** us, and they jumble. We'd be **demagnetised**. So stop dropping us, Year Eight.",
      "who": "nora"
     },
     {
      "id": "crane",
-     "start": 478.932,
-     "end": 487.572,
+     "start": 479.508,
+     "end": 488.148,
      "cap": "**Narrator:** Scrapyard cranes lift cars with electromagnets, and switch off to drop them. **Bells**, **loudspeakers** and **motors** use them too.",
      "who": "narr"
     },
     {
      "id": "cousin",
-     "start": 487.892,
-     "end": 491.54,
+     "start": 488.468,
+     "end": 492.116,
      "cap": "**Sol:** My cousin drops a car every day. On purpose. Living the dream.",
      "who": "sol"
     }
@@ -767,118 +767,118 @@
    "title": "Test day, bad hair day",
    "short": "Static",
    "card": true,
-   "start": 493.24,
-   "end": 572.923,
+   "start": 493.816,
+   "end": 573.499,
    "lines": [
     {
      "id": "monday",
-     "start": 495.04,
-     "end": 500.693,
+     "start": 495.616,
+     "end": 501.269,
      "cap": "**Narrator:** Monday. Test day. Kavya combs her hair with a plastic comb. Thirty-one times.",
      "who": "narr"
     },
     {
      "id": "hair",
-     "start": 501.313,
-     "end": 503.724,
+     "start": 501.889,
+     "end": 504.3,
      "cap": "**Kavya:** Why is my hair standing up? Why TODAY?!",
      "who": "kavya"
     },
     {
      "id": "friction",
-     "start": 504.444,
-     "end": 508.625,
+     "start": 505.02,
+     "end": 509.201,
      "cap": "**Eddie:** That was us! Rubbing two **insulators** together moves electrons, by **friction**!",
      "who": "eddie"
     },
     {
      "id": "static",
-     "start": 508.945,
-     "end": 514.748,
+     "start": 509.521,
+     "end": 515.324,
      "cap": "**Narrator:** This is **static electricity**: charge that builds up and **stays put**, instead of flowing.",
      "who": "narr"
     },
     {
      "id": "gained",
-     "start": 515.068,
-     "end": 521.959,
+     "start": 515.644,
+     "end": 522.535,
      "cap": "**Narrator:** The comb **gained** electrons, so it's **negatively** charged. Her hair **lost** electrons, so it's **positive**.",
      "who": "narr"
     },
     {
      "id": "only",
-     "start": 522.279,
-     "end": 525.756,
+     "start": 522.855,
+     "end": 526.332,
      "cap": "**Eddie:** Only electrons move! The positive charges just sit there.",
      "who": "eddie"
     },
     {
      "id": "like",
-     "start": 526.476,
-     "end": 529.953,
+     "start": 527.052,
+     "end": 530.529,
      "cap": "**Narrator:** **Like charges repel**. **Unlike charges attract**.",
      "who": "narr"
     },
     {
      "id": "strands",
-     "start": 530.273,
-     "end": 534.049,
+     "start": 530.849,
+     "end": 534.625,
      "cap": "**Kavya:** So all my hairs have the same charge, and they're repelling each other.",
      "who": "kavya"
     },
     {
      "id": "same",
-     "start": 534.669,
-     "end": 536.803,
+     "start": 535.245,
+     "end": 537.379,
      "cap": "**Nora:** Likes repel, sweetie. We've been saying.",
      "who": "nora"
     },
     {
      "id": "paper",
-     "start": 537.623,
-     "end": 542.359,
+     "start": 538.199,
+     "end": 542.935,
      "cap": "**Narrator:** The charged comb can even pick up tiny bits of **uncharged** paper.",
      "who": "narr"
     },
     {
      "id": "earth",
-     "start": 542.679,
-     "end": 550.785,
+     "start": 543.255,
+     "end": 551.361,
      "cap": "**Narrator:** **Earthing** removes charge: a conductor to the ground lets the electrons flow away. Fuel tankers are earthed for safety.",
      "who": "narr"
     },
     {
      "id": "lightning",
-     "start": 551.105,
-     "end": 554.028,
+     "start": 551.681,
+     "end": 554.604,
      "cap": "**Kavya:** And lightning? We get it almost every afternoon here.",
      "who": "kavya"
     },
     {
      "id": "sky",
-     "start": 554.548,
-     "end": 559.369,
+     "start": 555.124,
+     "end": 559.945,
      "cap": "**Cecil:** A giant static spark, between a cloud and the ground. Very big sky static.",
      "who": "cecil"
     },
     {
      "id": "test",
-     "start": 560.189,
-     "end": 564.563,
+     "start": 560.765,
+     "end": 565.139,
      "cap": "**Narrator:** Ten a.m. Amy in series, Vic across the lamp. It lights.",
      "who": "narr"
     },
     {
      "id": "marks",
-     "start": 565.283,
-     "end": 568.269,
+     "start": 565.859,
+     "end": 568.845,
      "cap": "**Kavya:** Full marks. I'd like to thank... nobody. It's a drawer.",
      "who": "kavya"
     },
     {
      "id": "thanks",
-     "start": 569.089,
-     "end": 571.223,
+     "start": 569.665,
+     "end": 571.799,
      "cap": "**Dimitri:** I'd like to thank... me.",
      "who": "dimitri"
     }
@@ -889,95 +889,95 @@
    "title": "The drawer saves you some marks",
    "short": "Exam traps",
    "card": true,
-   "start": 572.923,
-   "end": 631.936,
+   "start": 573.499,
+   "end": 632.512,
    "lines": [
     {
      "id": "intro",
-     "start": 574.723,
-     "end": 578.989,
+     "start": 575.299,
+     "end": 579.565,
      "cap": "**Narrator:** Before the drawer closes, the cast would like to save you some marks.",
      "who": "narr"
     },
     {
      "id": "t1",
-     "start": 579.609,
-     "end": 582.255,
+     "start": 580.185,
+     "end": 582.831,
      "cap": "**Nora:** One. **Like** poles **repel**. **Unlike** poles **attract**.",
      "who": "nora"
     },
     {
      "id": "t2",
-     "start": 582.875,
-     "end": 588.592,
+     "start": 583.451,
+     "end": 589.168,
      "cap": "**Stan:** Two. Field lines go **north to south**, never crossing. Earth's magnetic **south** pole is up north.",
      "who": "stan"
     },
     {
      "id": "t3",
-     "start": 589.212,
-     "end": 594.737,
+     "start": 589.788,
+     "end": 595.313,
      "cap": "**Amy:** Three. **Ammeter** in **series**, measuring **amps**. **Voltmeter** **across**, in **parallel**, measuring **volts**.",
      "who": "amy"
     },
     {
      "id": "t4",
-     "start": 595.357,
-     "end": 599.688,
+     "start": 595.933,
+     "end": 600.264,
      "cap": "**Dimitri:** Four. More lamps in **series** means **dimmer**. Never brighter. Trust me.",
      "who": "dimitri"
     },
     {
      "id": "t5",
-     "start": 600.308,
-     "end": 604.66,
+     "start": 600.884,
+     "end": 605.236,
      "cap": "**Sol:** Five. Switch off the current, and an electromagnet's magnetism **disappears**.",
      "who": "sol"
     },
     {
      "id": "t6",
-     "start": 605.28,
-     "end": 608.075,
+     "start": 605.856,
+     "end": 608.651,
      "cap": "**Eddie:** Six! Current is **not** used up! Every Eddie comes back!",
      "who": "eddie"
     },
     {
      "id": "t7",
-     "start": 608.695,
-     "end": 613.815,
+     "start": 609.271,
+     "end": 614.391,
      "cap": "**Cecil:** Seven. Metals **conduct**. Plastic and rubber **insulate**. A rubber band is not a wire.",
      "who": "cecil"
     },
     {
      "id": "return",
-     "start": 614.735,
-     "end": 617.124,
+     "start": 615.311,
+     "end": 617.7,
      "cap": "**Narrator:** Drawer 8B will return.",
      "who": "narr"
     },
     {
      "id": "vic",
-     "start": 618.444,
-     "end": 622.092,
+     "start": 619.02,
+     "end": 622.668,
      "cap": "**Cecil:** Vic. Ten years in a drawer together. Anything you'd like to say?",
      "who": "cecil"
     },
     {
      "id": "volts",
-     "start": 623.812,
-     "end": 626.18,
+     "start": 624.388,
+     "end": 626.756,
      "cap": "**Vic:** ...**1.4 V**.",
      "who": "vic"
     },
     {
      "id": "camera",
-     "start": 627.7,
-     "end": 629.236,
+     "start": 628.276,
+     "end": 629.812,
      "cap": "**Cecil:** ...Turn the camera off.",
      "who": "cecil"
     }
    ]
   }
  ],
- "total": 631.936
+ "total": 632.512
 }

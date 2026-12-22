@@ -76,17 +76,7 @@ export const energyExtras: TopicExtras = {
     },
     {
       title: "A Sankey diagram for a light bulb",
-      svg: `<svg viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A Sankey diagram showing 100 joules in, 10 joules useful light and 90 joules wasted heat for a filament bulb">
-  <rect x="0" y="0" width="360" height="200" fill="#ffffff"/>
-  <text x="180" y="22" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#1f2937">Sankey diagram: filament bulb</text>
-  <rect x="20" y="55" width="40" height="90" fill="#fde68a" stroke="#d97706" stroke-width="1"/>
-  <text x="40" y="50" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#92400e">100 J in</text>
-  <polygon points="60,58 240,68 240,78 60,68" fill="#86efac" stroke="#16a34a" stroke-width="1"/>
-  <text x="250" y="74" font-family="sans-serif" font-size="9" fill="#14532d">useful light 10 J</text>
-  <polygon points="60,68 200,68 200,175 120,175" fill="#fca5a5" stroke="#dc2626" stroke-width="1"/>
-  <text x="205" y="150" font-family="sans-serif" font-size="9" fill="#991b1b">wasted heat 90 J</text>
-  <text x="180" y="195" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#374151">Thin useful branch, fat wasted branch = inefficient.</text>
-</svg>`,
+      svg: `<svg viewBox="0 0 360 216" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A Sankey diagram drawn to scale: 100 joules in, a thin branch of 10 joules useful light and a wide branch of 90 joules wasted heat"><rect x="0" y="0" width="360" height="216" fill="#ffffff"/><g font-family="sans-serif"><text x="180" y="22" font-size="14" font-weight="bold" text-anchor="middle" fill="#1f2937">Sankey diagram: filament bulb</text><rect x="24" y="44" width="54" height="100" fill="#fde68a" stroke="#d97706"/><path d="M78 44H252L260 49L252 54H78Z" fill="#86efac" stroke="#16a34a"/><path d="M78 54H222V166L177 188L132 166V144H78Z" fill="#fca5a5" stroke="#dc2626"/><text x="51" y="91" font-size="10" text-anchor="middle" fill="#92400e">100 J</text><text x="51" y="104" font-size="10" text-anchor="middle" fill="#92400e">in</text><text x="266" y="53" font-size="10" fill="#14532d">useful light 10 J</text><text x="150" y="104" font-size="10" text-anchor="middle" fill="#7f1d1d">wasted heat 90 J</text><text x="180" y="207" font-size="10" text-anchor="middle" fill="#374151">Thin useful branch, fat wasted branch = inefficient.</text></g></svg>`,
       caption:
         "The width of each arrow shows the amount of energy. A filament bulb wastes most energy as heat (a fat wasted branch), so it is very inefficient.",
     },

@@ -7,7 +7,7 @@ import { lookup } from "@/lib/questionIndex";
 import type { MCQ, QA } from "@/lib/types";
 import { optionOrder } from "@/lib/optionOrder";
 import { shouldHideVoiceAnswer } from "@/lib/useSpeechToText";
-import { MarkdownLite } from "@/components/MarkdownLite";
+import { InlineMd, MarkdownLite } from "@/components/MarkdownLite";
 import { VoiceAnswerButton } from "@/components/VoiceAnswerButton";
 
 export default function ReviewPage() {
@@ -178,7 +178,7 @@ function McqReview({ mcq, picked, onPick, onNext }: { mcq: MCQ; picked: number |
           <div className={`rounded-xl border p-4 text-sm ${right ? "border-emerald-200 bg-emerald-50 text-emerald-900" : "border-rose-200 bg-rose-50 text-rose-900"}`}>
             <p className="font-bold">{right ? "✅ Correct! ⭐1" : "Not quite — this one will come back soon."}</p>
             {!right && <p className="mt-1"><span className="font-semibold">Answer: </span>{mcq.options[mcq.answerIndex]}</p>}
-            <p className="mt-1">{mcq.explanation}</p>
+            <p className="mt-1"><InlineMd text={mcq.explanation} /></p>
           </div>
           <button onClick={onNext} className="w-full rounded-xl bg-indigo-600 px-5 py-2.5 font-semibold text-white hover:bg-indigo-700">
             Next →

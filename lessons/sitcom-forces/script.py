@@ -83,7 +83,7 @@ CHAPTERS = [
             L("graham", "graham", "Hello! Graham! **Gravity**! My pull on you is your **weight**. I work remotely.", 0.3),
             L("cousins", "graham", "So do my cousins, **magnetic** and **electrostatic** forces. Never touch anybody.", 0.3),
             L("thgraham", "rex", "Graham pulls everything down, towards the centre of the Earth. He's very clingy.", 0.5),
-            L("upthrust", "narr", "**Upthrust**, the upward push of water, has the day off. No swimming pool in this episode.", 0.5),
+            L("upthrust", "narr", "**Upthrust**, the upward push of a liquid or gas, has the day off. No swimming pool in this episode.", 0.5),
         ],
     },
     {
@@ -210,7 +210,7 @@ CHAPTERS = [
         "lines": [
             L("intro", "narr", "Before the credits, the crew would like to save you some marks.", 0.2),
             L("t1", "graham", "One! **Mass** is in **kilograms**. **Weight** is a force, so it's in **newtons**!", 0.2),
-            L("t2", "pushpa", "Two! Moving things don't need a forward force to keep going. Balanced forces mean a **steady speed**!", 0.2),
+            L("t2", "pushpa", "Two! Moving things don't need a forward resultant force to keep going. Balanced forces mean a **steady speed**!", 0.2),
             L("t3", "frieda", "Three. Friction and drag always **oppose** the motion. And drag **grows** with speed.", 0.2),
             L("t4", "rex", "Four. Speed is distance **divided by** time. Pressure is force **divided by** area. Don't multiply!", 0.2),
             L("t5", "tess", "Five! Hooke's law only works up to the **elastic limit**! Ask my uncle!", 0.2),

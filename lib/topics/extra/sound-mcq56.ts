@@ -350,17 +350,17 @@ export const soundExtraMcqPapers: Paper<MCQ>[] = [
       {
         id: "sound-mcq-p6-q2",
         question:
-          "Two astronauts floating a metre apart on a spacewalk cannot hear each other shout, yet when they press the solid glass visors of their helmets firmly together, they can hear muffled voices. Why does touching helmets allow sound to pass?",
+          "Two astronauts floating a metre apart on a spacewalk cannot hear each other shout, yet when they press the solid visors of their helmets firmly together, they can hear muffled voices. Why does touching helmets allow sound to pass?",
         options: [
           "Touching visors converts light waves directly into audible sound waves",
-          "Pressing the glass together heats the helmets and creates sound energy",
+          "Pressing the visors together heats the helmets and creates sound energy",
           "Moving closer removes the delay caused by the slow speed of light",
           "The touching helmets create a continuous path of particles instead of a vacuum gap",
         ],
         answerIndex: 3,
         hint: "Think about what separates the astronauts before and after their helmets touch.",
         explanation:
-          "Empty space is a vacuum with no particles, so shouted vibrations cannot cross the gap between helmets. Pressing the solid visors together gives vibrations a continuous medium of particles (air inside helmet → solid glass → air inside the other helmet) to pass through. A frequent mistake is thinking shouting fails in space only because of distance.",
+          "Empty space is a vacuum with no particles, so shouted vibrations cannot cross the gap between helmets. Pressing the solid visors together gives vibrations a continuous medium of particles (air inside helmet → solid visors → air inside the other helmet) to pass through. A frequent mistake is thinking shouting fails in space only because of distance.",
         guideRef: "vacuum",
       },
       {

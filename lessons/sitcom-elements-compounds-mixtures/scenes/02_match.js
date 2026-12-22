@@ -293,7 +293,7 @@ scene('match', S => {
   const cmB1 = E('path', { d: 'M-80,-8 L-30,-8 M-80,8 L-30,8 M30,-8 L80,-8 M30,8 L80,8', stroke: '#FFFFFF', 'stroke-width': 6 }, cmol);
   const cmB2 = E('path', { d: 'M-24,-12 L24,-12 M-24,0 L24,0 M-24,12 L24,12', stroke: '#FFFFFF', 'stroke-width': 5 }, cmol);
   const cmC = mtBall(cmol, 'C', 40), cmO1 = mtBall(cmol, 'O', 40), cmO2 = mtBall(cmol, 'O', 40);
-  const cName = G(CB); const cNameT = mtRich(cName, 600, 546, '**CO_2** = carbon dioxide', { size: 36, weight: 700, fill: '#DDE6EE', boldFill: '#FFFFFF' });
+  const cName = G(CB); const cNameT = mtRich(cName, 600, 546, 'carbon dioxide', { size: 36, weight: 700, fill: '#DDE6EE', boldFill: '#FFFFFF' });
   const cStrike = strike(CB, 470, 534, 740, C.bad);
   const cX = cross(CB, 18); tr(cX, 770, 534);
   const cNew = mtChip(Lfg, 'CO = carbon monoxide: a DIFFERENT compound!', { size: 30, color: '#FF8A7A', stroke: '#FF6070' });

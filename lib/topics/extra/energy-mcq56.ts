@@ -8,7 +8,7 @@ export const energyExtraMcqPapers: Paper<MCQ>[] = [
       {
         id: "energy-mcq-p5-q1",
         question:
-          "A cereal bar label states that one bite supplies 0.85 kJ of energy, while a biscuit bite supplies 750 J. Which bite transfers more energy, and by how much?",
+          "A tiny crumb of cereal bar supplies 0.85 kJ of energy, while a crumb of biscuit supplies 750 J. Which crumb transfers more energy, and by how much?",
         options: [
           "The biscuit, by 749.15 J",
           "The cereal bar, by 10 J",
@@ -357,7 +357,7 @@ export const energyExtraMcqPapers: Paper<MCQ>[] = [
       {
         id: "energy-mcq-p6-q4",
         question:
-          "A teacher demonstrates two setups: Setup X shows a storm thundercloud holding electric charge above the ground, and Setup Y shows an electromagnet holding two iron bars apart. Which energy stores are mainly involved?",
+          "A teacher demonstrates two setups: Setup X shows a storm thundercloud holding electric charge above the ground, and Setup Y shows an electromagnet pulling on an iron bar held just above it. Which energy stores are mainly involved?",
         options: [
           "Setup X: magnetic store; Setup Y: nuclear store",
           "Setup X: thermal store; Setup Y: electrostatic store",
@@ -367,7 +367,7 @@ export const energyExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 2,
         hint: "Match attracting or repelling electric charges to one store, and magnets or magnetic materials to the other.",
         explanation:
-          "A thundercloud holds energy in the electrostatic store (electric charges attracting or repelling), whereas an electromagnet and iron bars hold energy in the magnetic store. Students frequently swap electrostatic and magnetic because both involve invisible attraction and repulsion.",
+          "A thundercloud holds energy in the electrostatic store (electric charges attracting or repelling), whereas an electromagnet and iron bar hold energy in the magnetic store. Students frequently swap electrostatic and magnetic because both involve invisible attraction and repulsion.",
         guideRef: "energy-stores",
       },
       {

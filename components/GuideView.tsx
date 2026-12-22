@@ -7,7 +7,7 @@ import Link from "next/link";
 import { getExtras } from "@/lib/extras";
 import { ListenButton } from "./ListenButton";
 import { AskAI } from "./AskAI";
-import { MarkdownLite } from "./MarkdownLite";
+import { InlineMd, MarkdownLite } from "./MarkdownLite";
 
 export function GuideView({ topic, onWatch }: { topic: Topic; onWatch?: () => void }) {
   const { guidesRead, markGuideRead, award } = useStore();
@@ -62,7 +62,7 @@ export function GuideView({ topic, onWatch }: { topic: Topic; onWatch?: () => vo
       )}
 
       <div className="flex items-center justify-between gap-3">
-        <p className="flex-1 rounded-2xl border border-indigo-100 bg-indigo-50/60 p-4 text-slate-700">{topic.intro}</p>
+        <p className="flex-1 rounded-2xl border border-indigo-100 bg-indigo-50/60 p-4 text-slate-700"><InlineMd text={topic.intro} /></p>
       </div>
       <div className="-mt-2 flex flex-wrap gap-2">
         <ListenButton getText={fullText} label="Read this guide aloud" />
@@ -124,7 +124,7 @@ export function GuideView({ topic, onWatch }: { topic: Topic; onWatch?: () => vo
           {s.thinkDeeper && (
             <div className="mt-4 rounded-xl border-l-4 border-violet-400 bg-violet-50 p-4">
               <p className="text-sm font-bold text-violet-800">🧠 Think deeper</p>
-              <p className="mt-1 text-sm text-violet-900">{s.thinkDeeper}</p>
+              <p className="mt-1 text-sm text-violet-900"><InlineMd text={s.thinkDeeper} /></p>
             </div>
           )}
         </section>

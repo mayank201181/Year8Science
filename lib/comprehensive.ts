@@ -11,7 +11,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           question: "Which gas do plants take in from the air during photosynthesis?",
           options: ["Oxygen", "Carbon dioxide", "Nitrogen", "Hydrogen"],
           answerIndex: 1,
-          hint: "It is the gas we breathe out and the one that builds the plant's sugars.",
+          hint: "It is a waste gas that we breathe out, and plants use it to build sugars.",
           explanation: "Carbon dioxide is absorbed and combined with water to make glucose. Oxygen is wrong because that is released as a waste product, not taken in.",
         },
         {
@@ -99,7 +99,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           question: "Which enzyme breaks down starch?",
           options: ["Protease", "Lipase", "Amylase", "Catalase"],
           answerIndex: 2,
-          hint: "Its name starts like the word for starch (amylose).",
+          hint: "It is in your saliva, which is why bread tastes sweeter the longer you chew it.",
           explanation: "Amylase digests starch into sugars. Protease is wrong because it digests proteins, not starch.",
         },
         {
@@ -160,11 +160,11 @@ export const COMPREHENSIVE: ComprehensiveExam = {
         },
         {
           id: "exam-mcq-p1-q20",
-          question: "Which method separates sand from water?",
+          question: "Which is the simplest way to separate sand from water and keep both?",
           options: ["Filtration", "Chromatography", "Distillation", "Evaporation"],
           answerIndex: 0,
           hint: "Sand is insoluble and stays on the paper.",
-          explanation: "Filtration traps insoluble sand while water passes through. Evaporation is wrong because it would remove the water rather than recover the sand cleanly.",
+          explanation: "Filtration traps insoluble sand while water passes through. Evaporation is wrong because the water would be lost into the air as vapour.",
         },
         {
           id: "exam-mcq-p1-q21",
@@ -352,10 +352,10 @@ export const COMPREHENSIVE: ComprehensiveExam = {
         },
         {
           id: "exam-mcq-p1-q44",
-          question: "Which substance does a plant gain from the soil?",
+          question: "Which of these does a plant take from the soil to help it make proteins?",
           options: ["Sunlight", "Carbon dioxide", "Mineral ions such as nitrates", "Oxygen"],
           answerIndex: 2,
-          hint: "These help make proteins and healthy leaves.",
+          hint: "They are dissolved in the soil water that the roots take in.",
           explanation: "Plants absorb mineral ions like nitrates from soil. Sunlight is wrong because that is captured by leaves from the sky, not taken from soil.",
         },
         {
@@ -438,18 +438,18 @@ export const COMPREHENSIVE: ComprehensiveExam = {
         },
         {
           id: "exam-mcq-p2-q4",
-          question: "Respiration takes place in which part of the cell?",
+          question: "Aerobic respiration takes place in which part of the cell?",
           options: ["Chloroplast", "Mitochondria", "Cell wall", "Vacuole"],
           answerIndex: 1,
           hint: "Often called the powerhouse of the cell.",
-          explanation: "Mitochondria release energy by respiration. Chloroplast is wrong because that carries out photosynthesis, not respiration.",
+          explanation: "Mitochondria release energy by aerobic respiration. Chloroplast is wrong because that carries out photosynthesis, not respiration.",
         },
         {
           id: "exam-mcq-p2-q5",
           question: "Which gas is needed for aerobic respiration?",
           options: ["Carbon dioxide", "Oxygen", "Nitrogen", "Hydrogen"],
           answerIndex: 1,
-          hint: "It is the gas you breathe in.",
+          hint: "It makes up about 21 percent of the air you breathe in.",
           explanation: "Aerobic respiration needs oxygen. Carbon dioxide is wrong because that is a waste product, not a reactant.",
         },
         {
@@ -681,7 +681,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           question: "In a transverse wave, the particles vibrate:",
           options: ["Along the wave direction", "At right angles to the wave direction", "In circles", "Not at all"],
           answerIndex: 1,
-          hint: "Light is a transverse wave; think up and down.",
+          hint: "Think of a flicked rope: the wave runs along it while each bit of rope moves up and down.",
           explanation: "In a transverse wave the vibration is at right angles to travel. Along the wave direction is wrong because that describes a longitudinal wave like sound.",
         },
         {
@@ -1008,7 +1008,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           options: ["Solid block", "Salt solution", "Magnetic field", "Gas form"],
           answerIndex: 1,
           hint: "Think of iron added to copper sulfate.",
-          explanation: "A reactive metal displaces a less reactive one from a salt solution. A solid block is wrong because displacement happens in solution between the metal and a dissolved compound.",
+          explanation: "A reactive metal displaces a less reactive one from a salt solution. A solid block is wrong because a metal can only be displaced from one of its compounds, not from a block of the pure metal.",
         },
         {
           id: "exam-mcq-p3-q25",
@@ -1084,7 +1084,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
         },
         {
           id: "exam-mcq-p3-q34",
-          question: "Which list places electromagnetic waves and sound correctly?",
+          question: "Which statement correctly compares light (an electromagnetic wave) with sound?",
           options: ["Light is a sound wave", "Light can travel through a vacuum but sound cannot", "Both need a medium", "Sound is faster than light"],
           answerIndex: 1,
           hint: "Only one of them can cross empty space.",
@@ -1188,7 +1188,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
         },
         {
           id: "exam-mcq-p3-q47",
-          question: "Which equation is balanced correctly for burning hydrogen?",
+          question: "Which word equation correctly shows hydrogen burning?",
           options: ["hydrogen + oxygen gives water", "water gives hydrogen", "hydrogen gives oxygen", "oxygen gives water"],
           answerIndex: 0,
           hint: "Combustion needs a fuel and oxygen.",
@@ -1554,7 +1554,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
         },
         {
           id: "exam-mcq-p4-q42",
-          question: "Which circuit symbol component stores no charge but resists current flow?",
+          question: "Which component is put in a circuit to resist (limit) the flow of current?",
           options: ["Cell", "Resistor", "Switch", "Lamp filament only"],
           answerIndex: 1,
           hint: "It limits how much current flows.",
@@ -1650,12 +1650,12 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           question: "Explain two ways a leaf is adapted to carry out photosynthesis efficiently.",
           marks: 4,
           hint: "Think about its shape and what is inside the cells.",
-          modelAnswer: "A leaf is broad and flat to give a large surface area to absorb light. It is thin so gases can diffuse in and out quickly. Leaf cells contain many chloroplasts full of chlorophyll to trap light. Stomata on the underside let carbon dioxide enter and oxygen leave.",
+          modelAnswer: "Any two of these, each with its reason. A leaf is broad and flat to give a large surface area to absorb light. It is thin so gases can diffuse in and out quickly. Leaf cells contain many chloroplasts full of chlorophyll to trap light. Stomata on the underside let carbon dioxide enter and oxygen leave.",
           markScheme: [
-            { point: "Large surface area", keywords: ["surface area", "broad", "flat", "wide"] },
-            { point: "Many chloroplasts/chlorophyll", keywords: ["chloroplast", "chlorophyll"] },
-            { point: "Stomata for gas exchange", keywords: ["stomata", "stoma", "pores"] },
-            { point: "Thin for diffusion", keywords: ["thin", "diffusion", "short distance"] },
+            { point: "First adaptation, e.g. broad and flat, thin, many chloroplasts or stomata", keywords: ["surface area","broad","flat","wide","thin","chloroplast","chlorophyll","stomata"] },
+            { point: "How it helps, e.g. absorbs more light, or gases diffuse in and out quickly", keywords: ["absorb","more light","trap light","diffuse","diffusion","short distance","carbon dioxide"] },
+            { point: "Second, different adaptation", keywords: ["thin","stomata","stoma","pores","chloroplast","chlorophyll","palisade","cuticle","veins"] },
+            { point: "How the second adaptation helps", keywords: ["diffuse","diffusion","gases","carbon dioxide","trap light","absorb","short distance","water"] },
           ],
           commonError: "Describing the adaptation without explaining how it helps photosynthesis.",
         },
@@ -1670,11 +1670,11 @@ export const COMPREHENSIVE: ComprehensiveExam = {
             { point: "Correct products", keywords: ["carbon dioxide", "water"] },
             { point: "Occurs in mitochondria", keywords: ["mitochondria", "mitochondrion"] },
           ],
-          commonError: "Forgetting that energy is released (it is not a product written in the equation) or naming the chloroplast instead of the mitochondria.",
+          commonError: "Forgetting that energy is released (write it in brackets at the end, because it is not a substance) or naming the chloroplast instead of the mitochondria.",
         },
         {
           id: "exam-qa-p1-q4",
-          question: "Compare aerobic and anaerobic respiration in humans, giving two differences.",
+          question: "Compare aerobic and anaerobic respiration in humans. For each one, say whether oxygen is used, how much energy is released and what is produced.",
           marks: 4,
           hint: "Think about oxygen, energy and the products.",
           modelAnswer: "Aerobic respiration uses oxygen, while anaerobic respiration does not. Aerobic respiration releases much more energy than anaerobic. Aerobic produces carbon dioxide and water, while anaerobic in muscle produces lactic acid.",
@@ -1688,14 +1688,14 @@ export const COMPREHENSIVE: ComprehensiveExam = {
         },
         {
           id: "exam-qa-p1-q5",
-          question: "Describe how oxygen passes from the alveoli into the blood, and name the process.",
+          question: "Describe how oxygen passes from the alveoli into the blood. Name the process and give one feature of the alveoli that makes it fast.",
           marks: 3,
           hint: "Think about concentration and the type of movement.",
           modelAnswer: "Oxygen moves from the alveoli, where it is at a high concentration, into the blood, where it is at a lower concentration. This movement from high to low concentration is called diffusion. The thin alveolar walls and large surface area make this fast.",
           markScheme: [
             { point: "High to low concentration", keywords: ["high concentration", "low concentration", "concentration gradient", "high to low"] },
             { point: "Process is diffusion", keywords: ["diffusion", "diffuse"] },
-            { point: "Aided by thin walls/large area", keywords: ["thin", "surface area", "short distance"] },
+            { point: "One feature that makes it fast, e.g. thin walls, large surface area, moist lining or rich blood supply", keywords: ["thin","surface area","short distance","moist","blood supply"] },
           ],
           commonError: "Confusing diffusion with breathing - breathing moves air in bulk, diffusion moves single gas molecules across the alveolar wall.",
         },
@@ -1716,7 +1716,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           id: "exam-qa-p1-q7",
           question: "Name the enzyme that digests starch and state the smaller molecule it produces.",
           marks: 2,
-          hint: "The enzyme name hints at starch (amylose).",
+          hint: "It is in your saliva, and it turns starch into something that tastes sweet.",
           modelAnswer: "Amylase digests starch. It breaks it down into the sugar maltose (a simple sugar).",
           markScheme: [
             { point: "Enzyme is amylase", keywords: ["amylase"] },
@@ -1733,7 +1733,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           markScheme: [
             { point: "Large surface area/villi", keywords: ["villi", "surface area", "folded", "long"] },
             { point: "Thin walls/short diffusion distance", keywords: ["thin", "thin walls", "short distance"] },
-            { point: "Good blood supply", keywords: ["blood supply", "capillaries", "blood vessels"] },
+            { point: "Good blood supply carries nutrients away (or: a lacteal absorbs fats)", keywords: ["blood supply","capillaries","blood vessels","lacteal"] },
           ],
           commonError: "Listing villi without explaining that they increase surface area and so speed up absorption.",
         },
@@ -1777,7 +1777,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
         },
         {
           id: "exam-qa-p1-q12",
-          question: "Describe how you would obtain pure water from a sample of salty water.",
+          question: "Describe how you would obtain pure water from a sample of salty water, and name the process.",
           marks: 3,
           hint: "You need to boil and then cool the steam.",
           modelAnswer: "Heat the salty water so the water boils and turns to vapour, leaving the salt behind. Pass the vapour through a condenser (a cooled tube) where it cools and condenses back to liquid pure water, which is collected. This process is called distillation.",
@@ -1804,7 +1804,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           id: "exam-qa-p1-q14",
           question: "Write the general word equation for the neutralisation of an acid by a base.",
           marks: 2,
-          hint: "Two products are always made.",
+          hint: "Two products are made.",
           modelAnswer: "Acid + base gives salt + water.",
           markScheme: [
             { point: "Reactants acid and base", keywords: ["acid", "base", "alkali"] },
@@ -2107,7 +2107,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           modelAnswer: "From least bent to most bent: red, orange, yellow, green, blue, indigo, violet. Red has the longest wavelength and bends least; violet has the shortest wavelength and bends most.",
           markScheme: [
             { point: "Correct spectrum order red to violet", keywords: ["red", "orange", "yellow", "green", "blue", "violet"] },
-            { point: "Red bends least, violet most", keywords: ["red least", "violet most", "red bends least"] },
+            { point: "Starts with red (bends least) and ends with violet (bends most)", keywords: ["red orange","indigo violet","blue violet","violet most","red bends least"] },
           ],
           commonError: "Putting violet first; red bends least and comes first in this order.",
         },
@@ -2130,9 +2130,9 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           hint: "Loudness links to amplitude, pitch to frequency.",
           modelAnswer: "Hitting the drum harder makes the skin vibrate with a larger amplitude, giving a louder sound. Tightening the drum skin makes it vibrate at a higher frequency, giving a higher pitch. Loudness depends on amplitude and pitch depends on frequency.",
           markScheme: [
-            { point: "Hit harder = larger amplitude = louder", keywords: ["harder", "amplitude", "louder"] },
+            { point: "Hit harder = larger amplitude = louder (or softer = quieter)", keywords: ["harder","softer","gently","amplitude","louder"] },
             { point: "Loudness depends on amplitude", keywords: ["loudness", "amplitude", "volume"] },
-            { point: "Tighten skin = higher frequency = higher pitch", keywords: ["tighten", "tension", "higher pitch", "frequency"] },
+            { point: "Tighten skin = higher frequency = higher pitch (or loosen it = lower)", keywords: ["tighten","tighter","loosen","tension","higher pitch","frequency"] },
             { point: "Pitch depends on frequency", keywords: ["pitch", "frequency", "vibrations per second"] },
           ],
           commonError: "Mixing the two up; hitting harder changes loudness, not pitch.",
@@ -2144,8 +2144,8 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           hint: "These are unlike poles.",
           modelAnswer: "North and south are unlike (opposite) poles, so they attract each other and pull together. Only like poles (two norths or two souths) would repel.",
           markScheme: [
-            { point: "Unlike poles attract", keywords: ["attract", "pull together", "unlike poles"] },
-            { point: "Reference to like poles repelling", keywords: ["like poles repel", "same poles", "opposite poles"] },
+            { point: "They attract (pull together)", keywords: ["attract","pull together"] },
+            { point: "Because they are unlike (opposite) poles", keywords: ["unlike","opposite","different poles"] },
           ],
           commonError: "Saying opposite poles repel; unlike (opposite) poles attract, like poles repel.",
         },
@@ -2168,9 +2168,9 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           hint: "Think about how the voltage is shared.",
           modelAnswer: "In a series circuit the supply voltage is shared between all the bulbs. Adding more bulbs means the voltage across each one is smaller, and the current through the circuit falls. With less voltage and current, each bulb glows more dimly.",
           markScheme: [
-            { point: "Voltage shared between bulbs", keywords: ["voltage shared", "shared", "split"] },
+            { point: "Voltage shared between bulbs (or: more bulbs means more resistance)", keywords: ["voltage shared","shared","split","resistance"] },
             { point: "Each bulb gets less voltage", keywords: ["less voltage", "smaller voltage", "lower"] },
-            { point: "Current falls so bulbs dimmer", keywords: ["current falls", "less current", "dimmer"] },
+            { point: "Current falls so bulbs dimmer", keywords: ["current falls","less current","smaller current","dimmer","dimly"] },
           ],
           commonError: "Thinking each extra bulb adds brightness; in series adding bulbs reduces the current and dims them all.",
         },
@@ -2258,7 +2258,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           markScheme: [
             { point: "Stroke one way with one pole", keywords: ["stroke", "one direction", "one pole", "same way"] },
             { point: "Repeat many times to magnetise", keywords: ["many times", "repeat", "magnetise", "lines up"] },
-            { point: "Test by picking up pins or pointing north", keywords: ["pick up", "pins", "paperclips", "points north"] },
+            { point: "Valid test, e.g. picks up steel pins, turns to point north-south, or repels one end of another magnet", keywords: ["pick up","pins","paperclips","points north","point north","repel"] },
           ],
           commonError: "Stroking back and forth in both directions, which cancels out the magnetism instead of building it up.",
         },
@@ -2273,7 +2273,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           question: "Describe an experiment to show that light is needed for a plant to make starch.",
           marks: 4,
           hint: "Destarch the plant first, then cover part of a leaf.",
-          modelAnswer: "First leave the plant in the dark for two days to destarch it. Cover part of a leaf with foil to block light, then leave the plant in light. Remove the leaf, boil it in ethanol to remove chlorophyll, then test it with iodine. The covered part stays orange-brown (no starch) and the uncovered part turns blue-black, showing starch only formed where light reached.",
+          modelAnswer: "First leave the plant in the dark for two days to destarch it. Cover part of a leaf with foil to block light, then leave the plant in light. Remove the leaf and dip it in boiling water to kill it. Heat it in ethanol in a hot water bath with the Bunsen off (ethanol is flammable) to remove the chlorophyll, rinse it, then test it with iodine. The covered part stays orange-brown (no starch) and the uncovered part turns blue-black, showing starch only formed where light reached.",
           markScheme: [
             { point: "Destarch in the dark first", keywords: ["destarch", "dark", "two days"] },
             { point: "Cover part of leaf to block light", keywords: ["cover", "foil", "block light"] },
@@ -2290,8 +2290,8 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           modelAnswer: "Glucose is used in respiration to release energy, converted to starch for storage, and used to make substances like cellulose for cell walls. The oxygen produced is released into the air through the stomata, though some is used in respiration.",
           markScheme: [
             { point: "Glucose used in respiration", keywords: ["respiration", "energy"] },
-            { point: "Glucose stored as starch", keywords: ["starch", "storage", "stored"] },
-            { point: "Oxygen released/used", keywords: ["oxygen released", "released", "cellulose"] },
+            { point: "Glucose stored as starch or built into other substances, e.g. cellulose", keywords: ["starch","storage","stored","cellulose","protein"] },
+            { point: "Oxygen released/used", keywords: ["oxygen released","released","oxygen"] },
           ],
           commonError: "Saying the plant only uses glucose for energy; it is also stored and built into other molecules.",
         },
@@ -2323,7 +2323,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
         },
         {
           id: "exam-qa-p2-q5",
-          question: "Give two differences between the composition of inhaled and exhaled air, and explain them.",
+          question: "How do the amounts of oxygen and carbon dioxide in exhaled air differ from inhaled air? Explain each difference.",
           marks: 4,
           hint: "Think about oxygen and carbon dioxide.",
           modelAnswer: "Exhaled air contains less oxygen because oxygen has been used in respiration. Exhaled air contains more carbon dioxide because it is produced as a waste product of respiration. Exhaled air also contains more water vapour.",
@@ -2340,10 +2340,10 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           question: "Explain how smoking can damage the gas exchange system.",
           marks: 3,
           hint: "Think about cilia, mucus and the alveoli.",
-          modelAnswer: "Smoking damages the cilia that sweep mucus and dirt out of the airways, so mucus builds up and causes a smoker's cough. Tar coats the alveoli and can destroy their walls, reducing the surface area for gas exchange. This makes it harder to absorb oxygen.",
+          modelAnswer: "Smoking damages the cilia that sweep mucus and dirt out of the airways, so mucus builds up and causes a smoker's cough. Chemicals in the smoke can also break down the walls of the alveoli (emphysema), reducing the surface area for gas exchange. This makes it harder to absorb oxygen.",
           markScheme: [
-            { point: "Damages cilia", keywords: ["cilia", "damages cilia"] },
-            { point: "Mucus builds up", keywords: ["mucus", "build up", "cough"] },
+            { point: "One correct effect, e.g. damages the cilia, or tar can cause lung cancer", keywords: ["cilia","cancer"] },
+            { point: "A second effect or result, e.g. mucus builds up and causes a cough, or bronchitis", keywords: ["mucus","build up","cough","bronchitis","infections"] },
             { point: "Damages alveoli/reduces surface area", keywords: ["alveoli", "surface area", "tar"] },
           ],
           commonError: "Only mentioning the cough without explaining the loss of surface area in the alveoli.",
@@ -2370,7 +2370,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           markScheme: [
             { point: "Carbohydrate provides energy", keywords: ["carbohydrate energy", "energy"] },
             { point: "Protein for growth and repair", keywords: ["growth", "repair", "protein"] },
-            { point: "Fat for energy store/insulation", keywords: ["energy store", "insulation", "stored energy", "warmth"] },
+            { point: "Fat: an energy store, insulation or protecting organs", keywords: ["energy store","store of energy","stored energy","insulation","insulate","warmth","protect"] },
           ],
           commonError: "Saying protein is the main energy source; carbohydrates are the main energy source, protein is mainly for growth.",
         },
@@ -2407,7 +2407,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           modelAnswer: "In brass the copper and zinc are not chemically bonded together; they are simply mixed. The proportions of copper and zinc can vary, and the metals keep their own properties. A compound, by contrast, would have its elements chemically bonded in fixed proportions.",
           markScheme: [
             { point: "Not chemically bonded", keywords: ["not bonded", "not chemically", "no chemical bond"] },
-            { point: "Proportions can vary", keywords: ["proportions vary", "variable", "can change"] },
+            { point: "Proportions can vary, or the metals keep their own properties", keywords: ["proportions","vary","variable","can change","own properties"] },
             { point: "Compound would be bonded in fixed ratio", keywords: ["fixed proportions", "fixed ratio", "compound bonded"] },
           ],
           commonError: "Calling any combination of two elements a compound; only chemically bonded combinations are compounds.",
@@ -2446,7 +2446,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           markScheme: [
             { point: "New substance formed", keywords: ["new substance", "iron sulfide formed"] },
             { point: "Different properties", keywords: ["different properties", "not magnetic", "cannot separate"] },
-            { point: "Mixture before could be separated", keywords: ["mixture", "magnet", "separated before"] },
+            { point: "The elements are now chemically joined, so a magnet can no longer separate the iron", keywords: ["magnet","chemically joined","chemically bonded","bonded","compound"] },
           ],
           commonError: "Saying it is still a mixture; once heated the elements are chemically bonded in a compound.",
         },
@@ -2497,8 +2497,8 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           hint: "Think about luminous and non-luminous objects.",
           modelAnswer: "The Moon is a non-luminous object, meaning it does not make its own light. It reflects light from the Sun, and this reflected light travels to our eyes, so we can see it.",
           markScheme: [
-            { point: "Moon is non-luminous", keywords: ["non-luminous", "does not make light", "no own light"] },
-            { point: "Reflects sunlight to our eyes", keywords: ["reflects", "sunlight", "reflected light"] },
+            { point: "The Moon reflects light from the Sun", keywords: ["reflects","reflected light","sunlight","bounces"] },
+            { point: "The reflected light travels to our eyes", keywords: ["our eyes","the eye","into our eyes"] },
           ],
           commonError: "Saying the Moon glows or makes its own light; it only reflects sunlight.",
         },
@@ -2533,10 +2533,10 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           question: "A note from a guitar string is made higher in pitch. Describe two ways the player could do this.",
           marks: 2,
           hint: "Higher pitch means higher frequency.",
-          modelAnswer: "The player could press the string down to make it shorter, or tighten (tune up) the string to increase its tension. Both make the string vibrate at a higher frequency, giving a higher pitch.",
+          modelAnswer: "Any two of these: press the string down to make it shorter, tighten (tune up) the string to increase its tension, or play a thinner string. Each one gives a higher frequency, so the pitch is higher.",
           markScheme: [
-            { point: "Shorten the string", keywords: ["shorter", "press down", "shorten"] },
-            { point: "Tighten/increase tension", keywords: ["tighten", "tension", "tune up"] },
+            { point: "One way: a shorter, tighter or thinner string", keywords: ["shorter","shorten","press the string down","press down","thinner"] },
+            { point: "A second, different way from the same list", keywords: ["tighten","tighter","tension","tune up","thinner"] },
           ],
           commonError: "Suggesting plucking harder; that makes the note louder, not higher in pitch.",
         },
@@ -2561,7 +2561,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           modelAnswer: "In a series circuit adding more bulbs makes each bulb dimmer because the same voltage is shared between more bulbs. In a parallel circuit each bulb is on its own branch and gets the full voltage, so adding more bulbs keeps each one bright and they work independently.",
           markScheme: [
             { point: "Series: bulbs get dimmer", keywords: ["dimmer", "less bright"] },
-            { point: "Series: voltage shared", keywords: ["voltage shared", "shared", "split"] },
+            { point: "Series: because the voltage is shared (or: more resistance, so less current)", keywords: ["voltage shared","shared","split","resistance","less current"] },
             { point: "Parallel: each gets full voltage", keywords: ["full voltage", "same voltage", "each branch"] },
             { point: "Parallel: stays bright/independent", keywords: ["bright", "independent", "stay the same"] },
           ],
@@ -2576,18 +2576,18 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           markScheme: [
             { point: "Electromagnet needs a current", keywords: ["current", "coil", "wire"] },
             { point: "Permanent magnet always magnetic", keywords: ["permanent", "always magnetic"] },
-            { point: "Advantage: can switch on/off or vary strength", keywords: ["switch off", "turn on and off", "vary strength", "control"] },
+            { point: "Advantage: can be switched on and off, changed in strength, or have its poles reversed", keywords: ["switched on and off","switch off","turn on and off","on and off","vary strength","strength","reversed","control"] },
           ],
           commonError: "Saying an electromagnet stays magnetic without current; it loses its magnetism when the current stops.",
         },
         {
           id: "exam-qa-p2-q25",
-          question: "A student investigates how temperature affects the rate of a reaction between marble chips and acid. Suggest how rate could be measured and predict the effect of raising the temperature.",
+          question: "A student investigates how temperature affects the rate of a reaction between marble chips and acid. Suggest how the rate could be measured, then predict and explain the effect of raising the temperature.",
           marks: 3,
           hint: "Carbon dioxide gas is given off.",
           modelAnswer: "The reaction gives off carbon dioxide, so the rate could be measured by collecting the gas and timing how much is made each minute, or by measuring the loss in mass over time. Raising the temperature gives particles more energy so they collide more often and harder, so the reaction goes faster.",
           markScheme: [
-            { point: "Measure gas given off or mass loss", keywords: ["gas", "carbon dioxide", "mass loss", "volume"] },
+            { point: "Valid way to measure rate, e.g. gas made or mass lost each minute, counting bubbles, or timing how long the chips take to disappear", keywords: ["gas","carbon dioxide","mass","volume","bubbles","how long"] },
             { point: "Higher temperature increases rate", keywords: ["faster", "increases rate", "speeds up"] },
             { point: "More frequent/energetic collisions", keywords: ["collisions", "collide", "more energy", "particles move faster"] },
           ],
@@ -2598,10 +2598,10 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           question: "Write the balanced symbol equation for photosynthesis.",
           marks: 2,
           hint: "Six molecules of two reactants are needed.",
-          modelAnswer: "6CO2 + 6H2O gives C6H12O6 + 6O2. Six carbon dioxide and six water make one glucose and six oxygen, using light energy.",
+          modelAnswer: "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. Six carbon dioxide and six water make one glucose and six oxygen, using light energy.",
           markScheme: [
-            { point: "Correct reactants 6CO2 and 6H2O", keywords: ["6co2", "6h2o", "carbon dioxide", "water"] },
-            { point: "Correct products C6H12O6 and 6O2", keywords: ["c6h12o6", "6o2", "glucose", "oxygen"] },
+            { point: "Correct reactants 6CO₂ and 6H₂O (typing full-size numbers is fine)", keywords: ["6co2", "6h2o", "carbon dioxide", "water"] },
+            { point: "Correct products C₆H₁₂O₆ and 6O₂ (typing full-size numbers is fine)", keywords: ["c6h12o6", "6o2", "glucose", "oxygen"] },
           ],
           commonError: "Forgetting the large numbers (coefficients) so the equation is not balanced.",
         },
@@ -2623,10 +2623,10 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           question: "Write the balanced symbol equation for aerobic respiration.",
           marks: 2,
           hint: "It is the reverse of photosynthesis.",
-          modelAnswer: "C6H12O6 + 6O2 gives 6CO2 + 6H2O (releasing energy). Glucose and oxygen react to form carbon dioxide and water.",
+          modelAnswer: "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O (+ energy). Glucose and oxygen react to form carbon dioxide and water.",
           markScheme: [
-            { point: "Correct reactants C6H12O6 and 6O2", keywords: ["c6h12o6", "6o2", "glucose", "oxygen"] },
-            { point: "Correct products 6CO2 and 6H2O", keywords: ["6co2", "6h2o", "carbon dioxide", "water"] },
+            { point: "Correct reactants C₆H₁₂O₆ and 6O₂ (typing full-size numbers is fine)", keywords: ["c6h12o6", "6o2", "glucose", "oxygen"] },
+            { point: "Correct products 6CO₂ and 6H₂O (typing full-size numbers is fine)", keywords: ["6co2", "6h2o", "carbon dioxide", "water"] },
           ],
           commonError: "Writing the photosynthesis equation by mistake; respiration is the reverse.",
         },
@@ -2700,7 +2700,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           modelAnswer: "Halogens react by gaining one electron into their outer shell. Going down the group the outer shell is further from the nucleus, so the pull on an incoming electron is weaker. This makes it harder to gain an electron, so the halogens become less reactive down the group.",
           markScheme: [
             { point: "Halogens react by gaining an electron", keywords: ["gain electron", "gaining", "one electron"] },
-            { point: "Outer shell further from nucleus down group", keywords: ["further", "bigger atom", "down the group"] },
+            { point: "Outer shell further from nucleus down group (or: more inner shells shield it)", keywords: ["further","bigger atom","more shells","shield","shielding"] },
             { point: "Weaker pull so less reactive", keywords: ["weaker pull", "harder to gain", "less reactive"] },
           ],
           commonError: "Applying the metal trend; halogens get less reactive down the group, unlike Group 1 metals.",
@@ -2713,7 +2713,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           modelAnswer: "Air contains several gases such as nitrogen, oxygen and argon that are simply mixed together and not chemically bonded. The proportions can vary and the gases keep their own properties, so air is a mixture, not a compound.",
           markScheme: [
             { point: "Gases not chemically bonded", keywords: ["not bonded", "not chemically", "just mixed"] },
-            { point: "Proportions vary/keep own properties", keywords: ["proportions vary", "variable", "own properties"] },
+            { point: "Proportions vary, gases keep own properties, or they can be separated physically", keywords: ["proportions","vary","variable","own properties","separated"] },
           ],
           commonError: "Calling air a compound; its gases are mixed, not chemically joined.",
         },
@@ -2737,7 +2737,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           hint: "Compare melting wax with burning wax.",
           modelAnswer: "When the candle burns, the wax reacts with oxygen to make new substances, carbon dioxide and water, and gives out heat and light. Because new substances are formed and the change cannot easily be reversed, it is a chemical change. Melting wax, by contrast, is only a physical change.",
           markScheme: [
-            { point: "Wax reacts with oxygen", keywords: ["reacts with oxygen", "oxygen", "combustion"] },
+            { point: "Wax reacts with oxygen (or: heat and light are given out)", keywords: ["reacts with oxygen","oxygen","combustion","heat and light","gives out heat"] },
             { point: "New substances formed", keywords: ["new substances", "carbon dioxide", "water"] },
             { point: "Not easily reversed = chemical change", keywords: ["cannot be reversed", "chemical change", "irreversible"] },
           ],
@@ -2748,7 +2748,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           question: "Describe the colour of litmus paper in an acid and in an alkali.",
           marks: 2,
           hint: "Red and blue.",
-          modelAnswer: "Litmus paper turns red in an acid and blue in an alkali. In a neutral solution it stays purple.",
+          modelAnswer: "Litmus paper turns red in an acid and blue in an alkali. In a neutral solution the paper keeps its own colour (litmus solution is purple when neutral).",
           markScheme: [
             { point: "Red in acid", keywords: ["red", "acid red", "turns red"] },
             { point: "Blue in alkali", keywords: ["blue", "alkali blue", "turns blue"] },
@@ -2788,8 +2788,8 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           hint: "Think about luminous and non-luminous objects.",
           modelAnswer: "The page is a non-luminous object that does not make its own light. It reflects light from a light source such as a lamp or the Sun, and this reflected light travels into our eyes so we can see it.",
           markScheme: [
-            { point: "Page is non-luminous", keywords: ["non-luminous", "no own light", "does not make light"] },
-            { point: "Reflects light into our eyes", keywords: ["reflects", "reflected light", "into eyes"] },
+            { point: "The page reflects light from a source such as a lamp or the Sun", keywords: ["reflects","reflected light","bounces"] },
+            { point: "The reflected light travels into our eyes", keywords: ["our eyes","the eye","into eyes"] },
           ],
           commonError: "Thinking we see objects because our eyes send out light; we see reflected light entering the eye.",
         },
@@ -2882,7 +2882,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
         },
         {
           id: "exam-qa-p2-q49",
-          question: "Explain why a reaction between magnesium and dilute hydrochloric acid produces bubbles, and name the gas.",
+          question: "Explain why a reaction between magnesium and dilute hydrochloric acid produces bubbles. Name the gas and describe a test for it.",
           marks: 3,
           hint: "Acid plus metal gives a particular gas.",
           modelAnswer: "Magnesium is a metal, and a metal reacting with an acid produces a salt and hydrogen gas. The bubbles are hydrogen being given off. You could test the gas with a lit splint, which would give a squeaky pop.",
@@ -2959,7 +2959,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           modelAnswer: "Place the woodlice in a sealed container connected to limewater. Set up a control with no animal. Over time the limewater connected to the woodlice turns milky/cloudy, showing carbon dioxide is given out by respiration, while the control limewater stays clear.",
           markScheme: [
             { point: "Use limewater (or indicator)", keywords: ["limewater", "indicator", "hydrogencarbonate"] },
-            { point: "Limewater turns milky/cloudy", keywords: ["milky", "cloudy", "changes"] },
+            { point: "Limewater turns milky/cloudy (or hydrogencarbonate indicator turns yellow)", keywords: ["milky","cloudy","yellow","changes"] },
             { point: "Use a control for comparison", keywords: ["control", "comparison", "without animal", "fair test"] },
           ],
           commonError: "Forgetting a control, so you cannot be sure the change was caused by the animal.",
@@ -2992,9 +2992,9 @@ export const COMPREHENSIVE: ComprehensiveExam = {
         },
         {
           id: "exam-qa-p3-q7",
-          question: "Describe the journey of a piece of bread through the digestive system, naming three organs and what happens in each.",
+          question: "Describe the journey of a piece of bread through the digestive system. Say what happens in the mouth, stomach, small intestine and large intestine.",
           marks: 4,
-          hint: "Mouth, stomach, small intestine, large intestine.",
+          hint: "Think of chewing, acid, absorbing nutrients and absorbing water.",
           modelAnswer: "In the mouth the bread is chewed and amylase begins to digest the starch. In the stomach it is mixed with acid and protease. In the small intestine digestion is completed and the soluble nutrients are absorbed into the blood through villi. In the large intestine water is absorbed and undigested waste is removed.",
           markScheme: [
             { point: "Mouth: chewing and amylase on starch", keywords: ["mouth", "chew", "amylase", "saliva"] },
@@ -3081,7 +3081,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
         },
         {
           id: "exam-qa-p3-q14",
-          question: "Explain how a more reactive metal can displace a less reactive metal from a solution of its salt, using iron and copper sulfate as an example.",
+          question: "Explain how a more reactive metal can displace a less reactive metal from a solution of its salt, using iron and copper sulfate as an example. Include what you would see.",
           marks: 3,
           hint: "Think about which metal is more reactive.",
           modelAnswer: "Iron is more reactive than copper. When iron is added to blue copper sulfate solution, the iron takes the place of the copper, forming iron sulfate and copper metal. The blue colour fades and a reddish-brown coating of copper appears on the iron. This is a displacement reaction.",
@@ -3111,7 +3111,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           hint: "Think about how fast heat leaves your hand.",
           modelAnswer: "Both bars are at the same temperature. The metal is a good conductor, so it conducts heat away from your hand quickly, making your hand feel cooler. Wood is a poor conductor (insulator), so it removes heat slowly and does not feel as cold.",
           markScheme: [
-            { point: "Both at the same temperature", keywords: ["same temperature", "room temperature", "equal temperature"] },
+            { point: "Heat flows from your hand into the bar", keywords: ["your hand","from the hand","heat away"] },
             { point: "Metal conducts heat away quickly", keywords: ["metal conducts", "good conductor", "conducts heat away"] },
             { point: "Wood is a poor conductor/insulator", keywords: ["wood insulator", "poor conductor", "slow"] },
           ],
@@ -3133,7 +3133,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
         },
         {
           id: "exam-qa-p3-q18",
-          question: "Explain why a shadow has a sharp edge, using the idea that light travels in straight lines.",
+          question: "A small, bright lamp makes shadows with sharp edges. Explain why, using the idea that light travels in straight lines.",
           marks: 2,
           hint: "Light is blocked by an opaque object.",
           modelAnswer: "Light travels in straight lines, so when an opaque object blocks the light, no light reaches the area directly behind it. Because the light cannot bend around the object, the edge of the shadow is sharp.",
@@ -3141,7 +3141,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
             { point: "Light travels in straight lines", keywords: ["straight lines", "straight line", "rays"] },
             { point: "Opaque object blocks light/sharp edge", keywords: ["blocks", "opaque", "no light", "sharp edge"] },
           ],
-          commonError: "Saying light bends around the object; light travels straight, which is why shadows have sharp edges.",
+          commonError: "Saying light bends around the object; light travels in straight lines, which is why a small lamp makes sharp-edged shadows.",
         },
         {
           id: "exam-qa-p3-q19",
@@ -3187,13 +3187,13 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           question: "Explain how a compass uses the Earth's magnetism to show direction.",
           marks: 3,
           hint: "The needle is a small magnet.",
-          modelAnswer: "A compass needle is a small, freely turning bar magnet. The Earth behaves like a giant magnet with its own magnetic field. The needle lines up with the Earth's field, so its north-seeking pole points towards the Earth's magnetic north, showing direction.",
+          modelAnswer: "A compass needle is a small, freely turning bar magnet. The Earth behaves like a giant magnet with its own magnetic field. The needle lines up with the Earth's field, so its north pole points to magnetic north: the place near the geographic North Pole where the Earth's magnet acts as a south pole (unlike poles attract). This shows direction.",
           markScheme: [
             { point: "Needle is a small magnet", keywords: ["small magnet", "magnetised needle", "bar magnet"] },
             { point: "Earth has a magnetic field", keywords: ["earth's magnetic field", "earth is a magnet", "magnetic field"] },
             { point: "Needle aligns and points north", keywords: ["lines up", "aligns", "points north"] },
           ],
-          commonError: "Thinking the compass points to the geographic North Pole exactly; it points to magnetic north.",
+          commonError: "Thinking the compass points exactly to the geographic North Pole. It points to magnetic north, a place nearby where the Earth's magnet acts as a south pole.",
         },
         {
           id: "exam-qa-p3-q23",
@@ -3261,7 +3261,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
         },
         {
           id: "exam-qa-p3-q28",
-          question: "A scientist measures more carbon dioxide leaving a jar of living insects than entering it. Explain this result.",
+          question: "The air leaving a jar of living insects contains more carbon dioxide and less oxygen than the air going in. Explain this result.",
           marks: 3,
           hint: "Think about respiration.",
           modelAnswer: "The insects are respiring. Aerobic respiration uses oxygen and produces carbon dioxide as a waste product. So the insects take in oxygen and give out carbon dioxide, meaning more carbon dioxide leaves the jar than enters it.",
@@ -3381,7 +3381,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           modelAnswer: "On heating, green copper carbonate breaks down into black copper oxide and carbon dioxide gas. New substances with different properties are formed, including a gas, and the change is not easily reversed. Because new substances are made, it is a chemical reaction.",
           markScheme: [
             { point: "Breaks down on heating", keywords: ["heating", "breaks down", "decomposition"] },
-            { point: "New substances formed (copper oxide, CO2)", keywords: ["copper oxide", "carbon dioxide", "new substance"] },
+            { point: "New substances formed (copper oxide, CO₂)", keywords: ["copper oxide", "carbon dioxide", "new substance"] },
             { point: "Colour change/not reversed shows chemical change", keywords: ["colour change", "green to black", "chemical change"] },
           ],
           commonError: "Thinking decomposition is a physical change; new substances are formed, so it is chemical.",
@@ -3394,7 +3394,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           modelAnswer: "Universal indicator would typically be red. A pH of 1 is below 7, so the solution is acidic. Its pH alone does not show whether the acid is chemically strong or weak.",
           markScheme: [
             { point: "Universal indicator turns red", keywords: ["red", "turns red", "goes red"] },
-            { point: "Acidic solution has low pH, approximately 0–2 on this chart", keywords: ["low ph", "ph 1", "ph 0", "acidic"] },
+            { point: "pH 1 is below 7, so the solution is acidic", keywords: ["acidic","an acid","below 7","low ph"] },
           ],
           commonError: "Confusing universal indicator with litmus; universal indicator shows a full colour range, not just red or blue.",
         },
@@ -3519,7 +3519,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           hint: "Fat has useful roles in the body.",
           modelAnswer: "Fat is a concentrated store of energy and also helps to insulate the body and protect organs. Some fat is needed for these roles and to absorb certain vitamins, but too much can lead to becoming overweight, so it should be eaten in moderation.",
           markScheme: [
-            { point: "Fat stores energy/insulates", keywords: ["energy store", "insulation", "stored energy", "warmth"] },
+            { point: "A correct use of fat: energy store, insulation, protecting organs or absorbing vitamins", keywords: ["energy store","store of energy","stored energy","insulation","insulate","warmth","protect","vitamins"] },
             { point: "Needed in moderation", keywords: ["moderation", "some fat", "small amount", "too much unhealthy"] },
           ],
           commonError: "Thinking all fat is bad; some fat is essential, it is excess fat that is unhealthy.",
@@ -3625,7 +3625,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           question: "Explain why breathing and respiration are different processes, giving a clear definition of each.",
           marks: 3,
           hint: "One is movement of air, the other a chemical reaction.",
-          modelAnswer: "Breathing is the physical movement of air into and out of the lungs using the diaphragm and rib muscles. Respiration is a chemical reaction inside every cell that releases energy from glucose. They are different because breathing simply moves air, while respiration is the chemical release of energy.",
+          modelAnswer: "Breathing is the physical movement of air into and out of the lungs using the diaphragm and rib muscles. Respiration is a chemical reaction inside every living cell that releases energy from glucose. They are different because breathing simply moves air, while respiration is the chemical release of energy.",
           markScheme: [
             { point: "Breathing is movement of air", keywords: ["breathing", "movement of air", "in and out", "ventilation"] },
             { point: "Respiration releases energy in cells", keywords: ["respiration", "releases energy", "in cells", "chemical reaction"] },
@@ -3725,12 +3725,12 @@ export const COMPREHENSIVE: ComprehensiveExam = {
         },
         {
           id: "exam-qa-p4-q14",
-          question: "Explain what a salt is and name the salt formed when sulfuric acid reacts with magnesium.",
+          question: "Explain what a salt is, and name the salt and the gas formed when sulfuric acid reacts with magnesium.",
           marks: 3,
           hint: "Sulfuric acid makes sulfate salts.",
           modelAnswer: "A salt is the compound formed when the hydrogen in an acid is replaced by a metal (or when an acid is neutralised). When sulfuric acid reacts with magnesium, the salt formed is magnesium sulfate, and hydrogen gas is also released.",
           markScheme: [
-            { point: "Salt = metal replaces hydrogen of acid", keywords: ["replace hydrogen", "neutralised", "metal compound"] },
+            { point: "Compound made when an acid reacts with a metal, base or carbonate (a metal replaces the acid's hydrogen)", keywords: ["replace hydrogen","replaced by a metal","neutralised","acid reacts with","metal compound"] },
             { point: "Salt is magnesium sulfate", keywords: ["magnesium sulfate", "magnesium sulphate", "sulfate"] },
             { point: "Hydrogen also produced", keywords: ["hydrogen", "hydrogen gas", "h2"] },
           ],
@@ -3829,10 +3829,10 @@ export const COMPREHENSIVE: ComprehensiveExam = {
         },
         {
           id: "exam-qa-p4-q22",
-          question: "Explain why a steel paperclip can be picked up by a magnet but a copper coin cannot.",
+          question: "Explain why a steel paperclip can be picked up by a magnet but a piece of copper wire cannot.",
           marks: 2,
           hint: "Think about which metals are magnetic.",
-          modelAnswer: "Steel contains iron, which is a magnetic material, so the paperclip is attracted to the magnet. Copper is not a magnetic material, so the coin is not attracted, even though copper conducts electricity well.",
+          modelAnswer: "Steel contains iron, which is a magnetic material, so the paperclip is attracted to the magnet. Copper is not a magnetic material, so the wire is not attracted, even though copper conducts electricity well.",
           markScheme: [
             { point: "Steel/iron is magnetic", keywords: ["iron", "steel magnetic", "magnetic material"] },
             { point: "Copper is not magnetic", keywords: ["copper not magnetic", "non-magnetic", "not attracted"] },
@@ -3912,7 +3912,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           markScheme: [
             { point: "Yeast produces ethanol and carbon dioxide", keywords: ["ethanol", "carbon dioxide", "yeast"] },
             { point: "Human muscle produces lactic acid", keywords: ["lactic acid", "muscle", "lactate"] },
-            { point: "Both are anaerobic/without oxygen", keywords: ["anaerobic", "without oxygen", "no oxygen"] },
+            { point: "They break glucose down in different ways (different anaerobic pathways)", keywords: ["different pathways","different ways","different enzymes","anaerobic"] },
           ],
           commonError: "Saying both produce lactic acid; yeast produces ethanol and carbon dioxide, not lactic acid.",
         },
@@ -3925,7 +3925,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           markScheme: [
             { point: "Gases move high to low concentration", keywords: ["high to low", "concentration gradient", "high concentration"] },
             { point: "This movement is diffusion", keywords: ["diffusion", "diffuse", "diffuses"] },
-            { point: "Large area and thin walls speed it up", keywords: ["surface area", "thin walls", "short distance"] },
+            { point: "A feature that speeds it up, e.g. large surface area, thin walls or rich blood supply", keywords: ["surface area","thin walls","short distance","blood supply","moist"] },
           ],
           commonError: "Calling it breathing; breathing moves bulk air, diffusion moves single molecules across the alveolar wall.",
         },
@@ -3946,7 +3946,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           question: "Explain why teeth and the stomach are both important in digesting food.",
           marks: 3,
           hint: "One breaks food mechanically, the other chemically.",
-          modelAnswer: "The teeth chew food into smaller pieces, increasing its surface area so enzymes can act faster; this is mechanical digestion. The stomach produces acid and the enzyme protease, which chemically digest proteins and kill many harmful microbes. Together, mechanical and chemical digestion break food down efficiently.",
+          modelAnswer: "The teeth chew food into smaller pieces, increasing its surface area so enzymes can act faster; this is mechanical digestion. The stomach produces the enzyme protease, which chemically digests proteins, and acid, which kills many harmful microbes and gives protease the acidic conditions it needs. Together, mechanical and chemical digestion break food down efficiently.",
           markScheme: [
             { point: "Teeth chew to increase surface area", keywords: ["chew", "teeth", "surface area", "mechanical"] },
             { point: "Stomach has acid and protease", keywords: ["stomach", "acid", "protease"] },
@@ -4000,7 +4000,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           modelAnswer: "In copper sulfate solution the copper sulfate is dissolved in water but not chemically bonded to it, so it is a mixture. The copper sulfate can be recovered unchanged by evaporating the water, which shows no new compound was formed.",
           markScheme: [
             { point: "Dissolved but not chemically bonded", keywords: ["not bonded", "dissolved", "not chemically"] },
-            { point: "Can be recovered by evaporation", keywords: ["recovered", "evaporate", "unchanged"] },
+            { point: "Can be recovered by evaporation (or: can be mixed in any proportions)", keywords: ["recovered","evaporate","evaporating","unchanged","any proportion","any ratio"] },
           ],
           commonError: "Calling any uniform liquid a compound; a solution is a mixture that can be separated physically.",
         },
@@ -4034,12 +4034,12 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           question: "Explain why universal indicator is more useful than litmus for measuring how acidic a solution is.",
           marks: 2,
           hint: "Think about how much detail each gives.",
-          modelAnswer: "Litmus only shows whether a solution is acidic or alkaline by turning red or blue. Universal indicator shows a whole range of colours that match different pH values, so it tells you how strongly acidic or alkaline a solution is, not just which it is.",
+          modelAnswer: "Litmus only shows whether a solution is acidic or alkaline by turning red or blue. Universal indicator shows a whole range of colours that match different pH values, so it tells you how acidic or alkaline a solution is, not just which it is.",
           markScheme: [
             { point: "Litmus only shows acid or alkali", keywords: ["litmus", "red or blue", "only two"] },
-            { point: "Universal indicator gives pH/range of colours", keywords: ["range of colours", "ph value", "how strong", "universal indicator"] },
+            { point: "Universal indicator gives pH/range of colours", keywords: ["range of colours","ph value","how acidic","universal indicator"] },
           ],
-          commonError: "Thinking litmus gives a pH number; it only shows acid or alkali, not the strength.",
+          commonError: "Thinking litmus gives a pH number; it only shows acid or alkali, not how acidic or alkaline the solution is.",
         },
         {
           id: "exam-qa-p4-q39",
@@ -4095,7 +4095,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
           question: "Explain how the depth of water under a boat can be found using an echo of a sound pulse.",
           marks: 3,
           hint: "Sound is sent down and the echo timed.",
-          modelAnswer: "The boat sends a pulse of sound down into the water. The sound travels to the seabed, reflects off it, and the echo returns to a detector on the boat. By timing how long the echo takes and knowing the speed of sound in water, the distance to the seabed (the depth) can be calculated.",
+          modelAnswer: "The boat sends a pulse of sound down into the water. The sound travels to the seabed, reflects off it, and the echo returns to a detector on the boat. Timing how long the echo takes and multiplying by the speed of sound in water gives the total distance travelled. Halving this gives the depth, because the sound went down and back up.",
           markScheme: [
             { point: "Sound pulse sent down and reflects off seabed", keywords: ["sound pulse", "reflects", "seabed", "bounces"] },
             { point: "Echo returns and time is measured", keywords: ["echo", "time", "returns", "detector"] },
@@ -4130,7 +4130,7 @@ export const COMPREHENSIVE: ComprehensiveExam = {
         },
         {
           id: "exam-qa-p4-q46",
-          question: "Explain why a switch must be included in a circuit and how it controls the current.",
+          question: "Explain why a switch is useful in a circuit and how it controls the current.",
           marks: 2,
           hint: "A switch makes or breaks the loop.",
           modelAnswer: "A switch is used to turn a circuit on and off. When the switch is closed it completes the loop so current can flow; when it is open it leaves a gap that breaks the circuit, so no current flows and the components turn off.",

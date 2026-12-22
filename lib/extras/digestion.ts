@@ -52,21 +52,7 @@ export const digestionExtras: TopicExtras = {
   bonusDiagrams: [
     {
       title: "The Journey of Food",
-      svg: `<svg viewBox="0 0 360 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram of the digestive system showing the path of food from mouth to large intestine">
-  <rect x="0" y="0" width="360" height="240" fill="#fffdf7"/>
-  <ellipse cx="80" cy="28" rx="26" ry="14" fill="#f4b6b6" stroke="#b35858" stroke-width="2"/>
-  <text x="80" y="32" font-size="11" text-anchor="middle" fill="#5a2a2a">Mouth</text>
-  <rect x="72" y="42" width="16" height="62" rx="6" fill="#f6c9a0" stroke="#b07a3a" stroke-width="2"/>
-  <text x="120" y="78" font-size="10" fill="#6a4a1a">Oesophagus</text>
-  <path d="M80 104 q40 12 36 44 q-4 24 -34 24 q-26 0 -26 -24 q0 -28 24 -44 Z" fill="#f4a3a3" stroke="#a84747" stroke-width="2"/>
-  <text x="150" y="138" font-size="10" fill="#5a2a2a">Stomach (acid)</text>
-  <path d="M70 176 q-30 8 -30 30 q0 26 30 26 q34 0 34 -26 q0 -22 -22 -26" fill="none" stroke="#c98b3a" stroke-width="9" stroke-linecap="round"/>
-  <text x="130" y="206" font-size="10" fill="#6a4a1a">Small intestine</text>
-  <path d="M40 206 q-18 0 -18 -40 q0 -36 18 -36" fill="none" stroke="#9a7a4a" stroke-width="11" stroke-linecap="round"/>
-  <text x="250" y="226" font-size="10" fill="#4a3a1a">Large intestine wraps around</text>
-  <line x1="106" y1="28" x2="150" y2="28" stroke="#888" stroke-width="1"/>
-  <text x="155" y="32" font-size="10" fill="#444">Food enters here</text>
-</svg>`,
+      svg: `<svg viewBox="0 0 360 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram of the digestive system showing the path of food in order: mouth, oesophagus, stomach, small intestine, large intestine, then waste leaving at the anus"><rect x="0" y="0" width="360" height="270" fill="#fffdf7"/><path d="M111 119C94 116 90 130 92 146Q94 172 104 172H128a7 7 0 0 1 0 14H94a7 7 0 0 0 0 14H128a7 7 0 0 1 0 14H67" fill="none" stroke="#c2410c" stroke-width="10.7"/><path d="M111 119C94 116 90 130 92 146Q94 172 104 172H128a7 7 0 0 1 0 14H94a7 7 0 0 0 0 14H128a7 7 0 0 1 0 14H67" fill="none" stroke="#fdba74" stroke-width="8.5"/><path d="M110 24V72.3" fill="none" stroke="#b91c1c" stroke-width="10.2"/><path d="M110 24V72.3" fill="none" stroke="#fca5a5" stroke-width="8"/><path d="M105.3 72H114.7C122 62 150 66 154 88C158 112 138 128 109 124.4V113.6C124 116 132 108 126 100C120 92 106 90 105.3 72Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.1"/><path d="M106.2 72H113.8" stroke="#fca5a5" stroke-width="2.4"/><path d="M112 237V256" fill="none" stroke="#713f12" stroke-width="11.4"/><path d="M64 219V166Q64 156 74 156H150Q160 156 160 166V214Q160 228 146 228H124Q112 228 112 238" fill="none" stroke="#713f12" stroke-width="13.4"/><path d="M64 219V166Q64 156 74 156H150Q160 156 160 166V214Q160 228 146 228H124Q112 228 112 238" fill="none" stroke="#d6a15c" stroke-width="11"/><path d="M112 237V256" fill="none" stroke="#a8622a" stroke-width="9"/><path d="M58 219a6 6 0 0 0 12 0" fill="#d6a15c" stroke="#713f12" stroke-width="1.2"/><path d="M70.2 209.8V218.2" stroke="#fdba74" stroke-width="2"/><ellipse cx="110" cy="19" rx="21" ry="11" fill="#fde68a" stroke="#b45309"/><circle cx="112" cy="260" r="4" fill="#7c2d12"/><text x="110" y="22" font-size="8.5" text-anchor="middle" fill="#5a2a2a">Mouth</text><path d="M132 19H192M116 48H192M155 96H192M126 172H192M167 206H192M117 259L192 240" stroke="#6b7280" stroke-width="0.8" fill="none"/><circle cx="126" cy="172" r="1.7" fill="#6b7280"/><g font-size="10.5"><text x="196" y="23" fill="#444">1. Food enters here</text><text x="196" y="52" fill="#6a4a1a">2. Oesophagus</text><text x="196" y="100" fill="#5a2a2a">3. Stomach (acid)</text><text x="196" y="176" fill="#6a4a1a">4. Small intestine</text><text x="196" y="210" fill="#4a3a1a">5. Large intestine</text><text x="196" y="243" fill="#4a3a1a">6. Waste leaves (anus)</text></g></svg>`,
       caption: "Food travels in one direction through a long muscular tube, getting broken down a bit more at each stop.",
     },
     {
@@ -82,10 +68,10 @@ export const digestionExtras: TopicExtras = {
   <path d="M200 120 q12 -72 24 0 Z" fill="#f4a3a3" stroke="#a84747" stroke-width="1.5"/>
   <path d="M240 120 q12 -80 24 0 Z" fill="#f4a3a3" stroke="#a84747" stroke-width="1.5"/>
   <path d="M280 120 q12 -70 24 0 Z" fill="#f4a3a3" stroke="#a84747" stroke-width="1.5"/>
-  <line x1="172" y1="60" x2="172" y2="20" stroke="#444" stroke-width="1"/>
+  <line x1="172" y1="78" x2="172" y2="20" stroke="#444" stroke-width="1"/>
   <text x="178" y="24" font-size="10" fill="#444">Each fold is a villus</text>
-  <line x1="296" y1="80" x2="330" y2="80" stroke="#2a7a2a" stroke-width="1.5"/>
-  <text x="200" y="95" font-size="9" fill="#2a7a2a">food soaks in here</text>
+  <text x="284" y="50" font-size="10" text-anchor="middle" fill="#2a7a2a">food soaks in here</text>
+  <path d="M268 55L257 82M284 55L288 82" stroke="#2a7a2a" stroke-width="1.5"/><path d="M255.6 88.5L254.1 78.5L262.1 81.8ZM289 90L283.4 81.6L292 80.4Z" fill="#2a7a2a"/>
 </svg>`,
       caption: "Millions of finger-like villi give the gut a massive surface area, so digested food can be absorbed into the blood quickly.",
     },

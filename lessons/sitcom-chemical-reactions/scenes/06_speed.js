@@ -138,7 +138,7 @@ scene('speed', S => {
   E('path', { d: 'M-80,50 L-80,-50 M80,50 L80,-50 M-80,-40 L80,-40 M-80,40 L80,40 M-50,-40 L-50,40 M-20,-40 L-20,40 M10,-40 L10,40 M40,-40 L40,40', stroke: '#8C97A3', 'stroke-width': 8, 'stroke-linecap': 'round' }, gate);
   [[-50, -10], [10, 20], [40, -30], [-80, 30], [80, -20], [-20, 36]].forEach(([x, y], i) => E('ellipse', { cx: x, cy: y, rx: 10 + (i % 2) * 5, ry: 8, fill: '#C9692A' }, gate));
   T(panR, 0, 76, 'rusting: years', { size: 28, weight: 800, anchor: 'middle', fill: '#FF9A50' });
-  const sigh = lbl(Lfg, '*sigh*', { size: 28, color: C.muted });
+  const sigh = lbl(Lfg, '(sigh)', { size: 28, color: C.muted });
 
   /* ===== B: rate ===== */
   const rateT = lbl(Lfg, 'RATE = how fast reactants turn into products', { size: 34, color: C.energy, stroke: C.energy, sw: 4, fill: 'rgba(16,10,32,0.94)' });

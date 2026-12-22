@@ -12,7 +12,7 @@ export const photosynthesisExtraMcqPapers: Paper<MCQ>[] = [
         options: [
           "Roots absorb carbon dioxide from soil air pockets and turn it into glucose underground.",
           "Tomato plants absorb ready-made glucose from rainwater rather than from soil compost.",
-          "Plants make glucose in their leaves from light, CO2 and water, taking only water and minerals from soil.",
+          "Plants make glucose in their leaves from light, CO₂ and water, taking only water and minerals from soil.",
           "Compost supplies ready-made starch that travels upward through the xylem vessels to feed the leaves.",
         ],
         answerIndex: 2,
@@ -72,7 +72,7 @@ export const photosynthesisExtraMcqPapers: Paper<MCQ>[] = [
       {
         id: "photosynthesis-mcq-p5-q5",
         question:
-          "On a bright morning, a leaf cell builds 3 molecules of glucose (C6H12O6) by photosynthesis. Using the balanced symbol equation, how many molecules of carbon dioxide were used and how many oxygen molecules (O2) were released?",
+          "On a bright morning, a leaf cell builds 3 molecules of glucose (C₆H₁₂O₆) by photosynthesis. Using the balanced symbol equation, how many molecules of carbon dioxide were used and how many oxygen molecules (O₂) were released?",
         options: [
           "3 molecules of carbon dioxide used and 3 molecules of oxygen released.",
           "6 molecules of carbon dioxide used and 18 molecules of oxygen released.",
@@ -82,7 +82,7 @@ export const photosynthesisExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 2,
         hint: "Start from the balanced equation for 1 glucose molecule, then multiply every coefficient by 3.",
         explanation:
-          "The balanced equation 6CO2 + 6H2O → C6H12O6 + 6O2 shows that 6 carbon dioxide molecules make 1 glucose molecule and release 6 oxygen molecules. Scaling up by 3 gives 3 × 6 = 18 molecules of CO2 used and 3 × 6 = 18 molecules of O2 released. A frequent mistake is remembering the unbalanced equation and picking 3 and 3, or scaling only one side.",
+          "The balanced equation 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ shows that 6 carbon dioxide molecules make 1 glucose molecule and release 6 oxygen molecules. Scaling up by 3 gives 3 × 6 = 18 molecules of CO₂ used and 3 × 6 = 18 molecules of O₂ released. A frequent mistake is remembering the unbalanced equation and picking 3 and 3, or scaling only one side.",
         guideRef: "equations",
       },
       {
@@ -98,7 +98,7 @@ export const photosynthesisExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 1,
         hint: "Think about two needs at the top of a leaf: keeping water inside while still letting energy reach the cells below.",
         explanation:
-          "The waxy cuticle is a clear, waterproof layer that stops excess water loss while transparency in the cuticle and upper epidermis allows sunlight to pass straight through to the chloroplast-packed palisade mesophyll underneath. Students sometimes wrongly think the waxy layer lets CO2 through or blocks light.",
+          "The waxy cuticle is a clear, waterproof layer that stops excess water loss while transparency in the cuticle and upper epidermis allows sunlight to pass straight through to the chloroplast-packed palisade mesophyll underneath. Students sometimes wrongly think the waxy layer lets CO₂ through or blocks light.",
         guideRef: "leaf-structure",
       },
       {
@@ -114,7 +114,7 @@ export const photosynthesisExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 0,
         hint: "A steady rate of 40 bubbles per minute means the reaction is still going fast — just not any faster.",
         explanation:
-          "Between 800 and 1200 units the rate has reached a plateau: photosynthesis is still running steadily at 40 bubbles per minute, so light is no longer limiting and another factor (CO2 or temperature) has taken over. A classic exam mistake is saying a plateau means the plant is 'full' or has stopped photosynthesising altogether.",
+          "Between 800 and 1200 units the rate has reached a plateau: photosynthesis is still running steadily at 40 bubbles per minute, so light is no longer limiting and another factor (CO₂ or temperature) has taken over. A classic exam mistake is saying a plateau means the plant is 'full' or has stopped photosynthesising altogether.",
         guideRef: "limiting-factors",
       },
       {
@@ -124,7 +124,7 @@ export const photosynthesisExtraMcqPapers: Paper<MCQ>[] = [
         options: [
           "Carbon dioxide drops in Chamber 1 and stays unchanged in Chamber 2 because all gas exchange stops in darkness.",
           "Carbon dioxide rises in both chambers because sealed plants can only respire inside glass containers.",
-          "Carbon dioxide drops in both chambers because green leaves continuously absorb CO2 day and night.",
+          "Carbon dioxide drops in both chambers because green leaves continuously absorb CO₂ day and night.",
           "Carbon dioxide drops in Chamber 1 because photosynthesis outpaces respiration, and rises in Chamber 2 because only respiration occurs.",
         ],
         answerIndex: 3,
@@ -140,7 +140,7 @@ export const photosynthesisExtraMcqPapers: Paper<MCQ>[] = [
         options: [
           "Heat the boiling tube of ethanol directly over a lit Bunsen burner flame until the green colour dissolves.",
           "Boil the leaf in a beaker of water for two minutes to kill the cells and break down membranes.",
-          "Dip the brittle, decolorised leaf into warm water to soften it before spreading it on a white tile.",
+          "Dip the brittle, decolourised leaf into warm water to soften it before spreading it on a white tile.",
           "Add several drops of orange-brown iodine solution across the softened leaf to check for blue-black areas.",
         ],
         answerIndex: 0,
@@ -210,7 +210,7 @@ export const photosynthesisExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 0,
         hint: "Remember that both water vapour leaving and carbon dioxide entering share the same leaf pores.",
         explanation:
-          "Guard cells close the stomata to conserve water during dry conditions, but because carbon dioxide also enters through those pores by diffusion, closing them restricts CO2 supply and slows photosynthesis. Students often forget this two-way trade-off and assume stomata control only water loss or only gas entry.",
+          "Guard cells close the stomata to conserve water during dry conditions, but because carbon dioxide also enters through those pores by diffusion, closing them restricts CO₂ supply and slows photosynthesis. Students often forget this two-way trade-off and assume stomata control only water loss or only gas entry.",
         guideRef: "leaf-structure",
       },
       {
@@ -226,7 +226,7 @@ export const photosynthesisExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 2,
         hint: "Which element do nitrate ions supply, and what growth molecules require it?",
         explanation:
-          "Nitrate ions supply nitrogen, which plants combine with glucose to make proteins for growth; a nitrate shortage therefore leads to stunted growth and yellowing older leaves. A common misconception is thinking glucose alone is enough for full growth, forgetting that glucose (C6H12O6) contains no nitrogen.",
+          "Nitrate ions supply nitrogen, which plants combine with glucose to make proteins for growth; a nitrate shortage therefore leads to stunted growth and yellowing older leaves. A common misconception is thinking glucose alone is enough for full growth, forgetting that glucose (C₆H₁₂O₆) contains no nitrogen.",
         guideRef: "products",
       },
       {
@@ -252,19 +252,19 @@ export const photosynthesisExtraMcqPapers: Paper<MCQ>[] = [
         options: [
           "Carbon dioxide was the limiting factor even when the light was very dim.",
           "Extra carbon dioxide lowers the temperature needed to denature the plant's enzymes.",
-          "Light intensity stops having any effect on photosynthesis once extra CO2 is added.",
+          "Light intensity stops having any effect on photosynthesis once extra CO₂ is added.",
           "At the plateau of Curve X, carbon dioxide concentration was limiting the rate of photosynthesis.",
         ],
         answerIndex: 3,
         hint: "Look at what changed between Curve X's flat top and Curve Y's much higher flat top.",
         explanation:
-          "At low light both curves overlap because light is limiting for both. Once Curve X flattens, adding extra CO2 (Curve Y) raises the rate much higher, proving CO2 was the limiting factor at Curve X's plateau. A common error is claiming CO2 limited the rate even along the dim, overlapping section where light was actually in shortest supply.",
+          "At low light both curves overlap because light is limiting for both. Once Curve X flattens, adding extra CO₂ (Curve Y) raises the rate much higher, proving CO₂ was the limiting factor at Curve X's plateau. A common error is claiming CO₂ limited the rate even along the dim, overlapping section where light was actually in shortest supply.",
         guideRef: "limiting-factors",
       },
       {
         id: "photosynthesis-mcq-p5-q17",
         question:
-          "In a test, Sam writes the photosynthesis equation as 'CO2 + H2O → C6H12O6 + O2' and argues it is right because every chemical formula is spelled accurately. Why does the teacher mark it incomplete?",
+          "In a test, Sam writes the photosynthesis equation as 'CO₂ + H₂O → C₆H₁₂O₆ + O₂' and argues it is right because every chemical formula is spelled accurately. Why does the teacher mark it incomplete?",
         options: [
           "Oxygen must be placed on the left side of the arrow as a reactant alongside water.",
           "It is unbalanced: there are far fewer carbon, hydrogen and oxygen atoms on the left than on the right.",
@@ -274,7 +274,7 @@ export const photosynthesisExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 1,
         hint: "Count the carbon, hydrogen and oxygen atoms on each side of Sam's arrow.",
         explanation:
-          "Sam's equation has only 1 carbon, 2 hydrogen and 3 oxygen atoms on the left versus 6 carbon, 12 hydrogen and 8 oxygen atoms on the right; it must be balanced as 6CO2 + 6H2O → C6H12O6 + 6O2 so atoms match on both sides. Beware the extra exam trap of adding 'sunlight' with a plus sign as a reactant — light is an energy source written over the arrow.",
+          "Sam's equation has only 1 carbon, 2 hydrogen and 3 oxygen atoms on the left versus 6 carbon, 12 hydrogen and 8 oxygen atoms on the right; it must be balanced as 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ so atoms match on both sides. Beware the extra exam trap of adding 'sunlight' with a plus sign as a reactant — light is an energy source written over the arrow.",
         guideRef: "equations",
       },
       {
@@ -322,7 +322,7 @@ export const photosynthesisExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 2,
         hint: "Zero 'net' change does not mean zero activity — think about two opposite processes balancing out.",
         explanation:
-          "At 05:30 the leaf has reached its compensation point, where photosynthesis and respiration happen at equal rates: all oxygen made by photosynthesis is used in respiration and all CO2 released by respiration is used in photosynthesis. A frequent misconception is interpreting zero net gas exchange as meaning both processes have stopped.",
+          "At 05:30 the leaf has reached its compensation point, where photosynthesis and respiration happen at equal rates: all oxygen made by photosynthesis is used in respiration and all CO₂ released by respiration is used in photosynthesis. A frequent misconception is interpreting zero net gas exchange as meaning both processes have stopped.",
         guideRef: "importance-respiration",
       },
     ],
@@ -337,20 +337,20 @@ export const photosynthesisExtraMcqPapers: Paper<MCQ>[] = [
           "When a sunlit sunflower leaf consumes carbon dioxide rapidly inside its palisade cells, how does this fast usage affect further carbon dioxide entering through the stomata?",
         options: [
           "Guard cells begin spending energy from respiration to actively pump carbon dioxide in from the air.",
-          "It keeps the internal CO2 concentration low, maintaining a steep gradient so more CO2 diffuses in passively.",
-          "It raises the internal CO2 concentration so excess carbon dioxide pushes outward through the waxy cuticle.",
+          "It keeps the internal CO₂ concentration low, maintaining a steep gradient so more CO₂ diffuses in passively.",
+          "It raises the internal CO₂ concentration so excess carbon dioxide pushes outward through the waxy cuticle.",
           "It halts transpiration in the xylem so water vapour can carry dissolved carbon dioxide up from the roots.",
         ],
         answerIndex: 1,
         hint: "Think about how diffusion works between a higher concentration outside and a lower concentration inside.",
         explanation:
-          "Rapid photosynthesis uses up CO2 inside the leaf, keeping its internal concentration lower than in the outside air; this steep concentration gradient drives more CO2 to diffuse in passively through the stomata with no energy needed. A common trap is thinking the leaf must expend energy to pump CO2 inward.",
+          "Rapid photosynthesis uses up CO₂ inside the leaf, keeping its internal concentration lower than in the outside air; this steep concentration gradient drives more CO₂ to diffuse in passively through the stomata with no energy needed. A common trap is thinking the leaf must expend energy to pump CO₂ inward.",
         guideRef: "leaf-structure",
       },
       {
         id: "photosynthesis-mcq-p6-q2",
         question:
-          "A pupil checks the balanced photosynthesis equation 6CO2 + 6H2O → C6H12O6 + 6O2 by totalling the atoms of each element on the reactants side. Which count is accurate?",
+          "A pupil checks the balanced photosynthesis equation 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ by totalling the atoms of each element on the reactants side. Which count is accurate?",
         options: [
           "6 carbon atoms, 6 hydrogen atoms and 12 oxygen atoms.",
           "6 carbon atoms, 12 hydrogen atoms and 12 oxygen atoms.",
@@ -360,7 +360,7 @@ export const photosynthesisExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 3,
         hint: "Multiply each molecule's coefficient (6) by the small subscript numbers, and remember oxygen appears in BOTH reactants.",
         explanation:
-          "In 6CO2 there are 6 C atoms and 6 × 2 = 12 O atoms; in 6H2O there are 6 × 2 = 12 H atoms and 6 × 1 = 6 O atoms, giving 6 C, 12 H and 12 + 6 = 18 O atoms in total (matching C6H12O6 + 6O2). Students commonly make the slip of forgetting the 6 O atoms in 6H2O or not doubling the H in H2O.",
+          "In 6CO₂ there are 6 C atoms and 6 × 2 = 12 O atoms; in 6H₂O there are 6 × 2 = 12 H atoms and 6 × 1 = 6 O atoms, giving 6 C, 12 H and 12 + 6 = 18 O atoms in total (matching C₆H₁₂O₆ + 6O₂). Students commonly make the slip of forgetting the 6 O atoms in 6H₂O or not doubling the H in H₂O.",
         guideRef: "equations",
       },
       {
@@ -368,7 +368,7 @@ export const photosynthesisExtraMcqPapers: Paper<MCQ>[] = [
         question:
           "A tomato grower installs brighter lamps in a greenhouse, yet measurements show the photosynthesis rate does not increase at all. Which test best identifies whether carbon dioxide or temperature is now the limiting factor?",
         options: [
-          "Keep temperature constant while raising CO2; if the rate climbs, CO2 was limiting, otherwise test warming the air slightly.",
+          "Keep temperature constant while raising CO₂; if the rate climbs, CO₂ was limiting, otherwise test warming the air slightly.",
           "Switch off all the lamps for a full day to test whether the tomato leaves produce starch in total darkness.",
           "Increase both carbon dioxide and temperature at the same time so any rise proves both were limiting equally.",
           "Double the soil fertiliser immediately because nitrate ions are always the main limiting factor under bright lamps.",
@@ -376,7 +376,7 @@ export const photosynthesisExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 0,
         hint: "To identify one cause in a fair scientific test, how many variables should you change at a time?",
         explanation:
-          "Since extra light had no effect, either CO2 or temperature must be limiting. Changing one factor at a time — adding CO2 while holding temperature steady, then testing temperature separately — isolates which factor lifts the plateau. Raising both together is a classic experimental-control trap because you cannot tell which one caused the increase.",
+          "Since extra light had no effect, either CO₂ or temperature must be limiting. Changing one factor at a time — adding CO₂ while holding temperature steady, then testing temperature separately — isolates which factor lifts the plateau. Raising both together is a classic experimental-control trap because you cannot tell which one caused the increase.",
         guideRef: "limiting-factors",
       },
       {
@@ -392,7 +392,7 @@ export const photosynthesisExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 2,
         hint: "Ask yourself when a plant's living cells need energy to stay alive.",
         explanation:
-          "Plants respire all the time — day and night — to release energy from glucose for living processes; on a bright day photosynthesis simply outpaces respiration so overall the plant takes in CO2 and releases O2. Claiming that plants only respire at night (or photosynthesise instead of respiring) is one of the top Year 8 biology traps.",
+          "Plants respire all the time — day and night — to release energy from glucose for living processes; on a bright day photosynthesis simply outpaces respiration so overall the plant takes in CO₂ and releases O₂. Claiming that plants only respire at night (or photosynthesise instead of respiring) is one of the top Year 8 biology traps.",
         guideRef: "importance-respiration",
       },
       {
@@ -400,15 +400,15 @@ export const photosynthesisExtraMcqPapers: Paper<MCQ>[] = [
         question:
           "Two destarched potted plants are sealed inside identical clear glass bell jars in bright sunlight for 8 hours. Jar P contains a dish of soda lime, whereas Jar Q contains an empty dish. When a leaf from each jar is tested with iodine, what results should be expected?",
         options: [
-          "The leaf from Jar P stays orange-brown because soda lime removed CO2, while the leaf from Jar Q turns blue-black.",
+          "The leaf from Jar P stays orange-brown because soda lime removed CO₂, while the leaf from Jar Q turns blue-black.",
           "Both leaves turn blue-black because bright sunlight alone produces starch even without carbon dioxide.",
-          "The leaf from Jar P turns blue-black because soda lime supplies extra CO2, while the leaf from Jar Q stays orange-brown.",
+          "The leaf from Jar P turns blue-black because soda lime supplies extra CO₂, while the leaf from Jar Q stays orange-brown.",
           "Both leaves stay orange-brown because sealing a plant inside clear glass blocks red and blue light.",
         ],
         answerIndex: 0,
         hint: "Recall what soda lime does to air in a sealed flask and why a second jar with an empty dish is included.",
         explanation:
-          "Soda lime absorbs carbon dioxide, so the plant in Jar P lacks CO2, cannot photosynthesise, and its leaf stays orange-brown with iodine. Jar Q acts as the control with CO2 still present, so its leaf makes starch and turns blue-black. A common trap is confusing soda lime with a CO2 source rather than a CO2 absorber.",
+          "Soda lime absorbs carbon dioxide, so the plant in Jar P lacks CO₂, cannot photosynthesise, and its leaf stays orange-brown with iodine. Jar Q acts as the control with CO₂ still present, so its leaf makes starch and turns blue-black. A common trap is confusing soda lime with a CO₂ source rather than a CO₂ absorber.",
         guideRef: "starch-test",
       },
       {
@@ -472,7 +472,7 @@ export const photosynthesisExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 3,
         hint: "Light and warmth are already plentiful — which of the three limiting factors is left holding back the rate?",
         explanation:
-          "When light intensity and temperature are already generous, carbon dioxide in normal air is often in shortest supply and acts as the main limiting factor; adding extra CO2 removes that bottleneck and raises the rate. Students sometimes forget that CO2 concentration in normal air frequently limits outdoor crops on sunny days.",
+          "When light intensity and temperature are already generous, carbon dioxide in normal air is often in shortest supply and acts as the main limiting factor; adding extra CO₂ removes that bottleneck and raises the rate. Students sometimes forget that CO₂ concentration in normal air frequently limits outdoor crops on sunny days.",
         guideRef: "limiting-factors",
       },
       {
@@ -534,7 +534,7 @@ export const photosynthesisExtraMcqPapers: Paper<MCQ>[] = [
           "Starch and cellulose are built from glucose alone, whereas building proteins also requires nitrogen from soil nitrate ions.",
         ],
         answerIndex: 3,
-        hint: "Look at the formula of glucose (C6H12O6) — which one of those three products needs an extra element from the soil?",
+        hint: "Look at the formula of glucose (C₆H₁₂O₆) — which one of those three products needs an extra element from the soil?",
         explanation:
           "Spare glucose alone is joined into insoluble starch for storage or tough cellulose for strong cell walls, whereas building proteins requires combining glucose with nitrogen supplied by nitrate ions from the soil. A common student trap is either forgetting that proteins need nitrates or mixing up starch (storage) and cellulose (cell walls).",
         guideRef: "products",
@@ -542,7 +542,7 @@ export const photosynthesisExtraMcqPapers: Paper<MCQ>[] = [
       {
         id: "photosynthesis-mcq-p6-q14",
         question:
-          "In bright light with plenty of CO2, pondweed produces 12 bubbles/min at 15 °C, 26 bubbles/min at 25 °C, 38 bubbles/min at 35 °C, and only 2 bubbles/min at 50 °C. What best explains both the rise up to 35 °C and the crash at 50 °C?",
+          "In bright light with plenty of CO₂, pondweed produces 12 bubbles/min at 15 °C, 26 bubbles/min at 25 °C, 38 bubbles/min at 35 °C, and only 2 bubbles/min at 50 °C. What best explains both the rise up to 35 °C and the crash at 50 °C?",
         options: [
           "Brighter light penetrates warm water up to 35 °C, then carbon dioxide runs out completely at 50 °C.",
           "Warmer temperatures speed up the enzymes controlling photosynthesis up to around 35 °C, but above 40–45 °C the enzymes denature.",
@@ -552,7 +552,7 @@ export const photosynthesisExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 1,
         hint: "Photosynthesis relies on biological catalysts that work faster when gently warmed but lose their shape when overheated.",
         explanation:
-          "Because photosynthesis relies on enzymes, raising temperature from 15 °C to 35 °C speeds the reaction up, but above roughly 40–45 °C heat destroys the shape of the enzymes (denaturation) so the rate crashes to almost zero at 50 °C. Students often wrongly assume warmer always means faster or blame a sudden CO2 shortage at 50 °C.",
+          "Because photosynthesis relies on enzymes, raising temperature from 15 °C to 35 °C speeds the reaction up, but above roughly 40–45 °C heat destroys the shape of the enzymes (denaturation) so the rate crashes to almost zero at 50 °C. Students often wrongly assume warmer always means faster or blame a sudden CO₂ shortage at 50 °C.",
         guideRef: "limiting-factors",
       },
       {
@@ -574,17 +574,17 @@ export const photosynthesisExtraMcqPapers: Paper<MCQ>[] = [
       {
         id: "photosynthesis-mcq-p6-q16",
         question:
-          "Scientists attach a harmless tracking marker to the oxygen atoms inside water molecules (H2O) and give that water to a sunlit leaf alongside unlabelled carbon dioxide (CO2). Where does most of the tracked oxygen end up?",
+          "Scientists attach a harmless tracking marker to the oxygen atoms inside water molecules (H₂O) and give that water to a sunlit leaf alongside unlabelled carbon dioxide (CO₂). Where does most of the tracked oxygen end up?",
         options: [
           "Locked permanently inside the waterproof waxy cuticle on the top of the leaf.",
           "Combined with soil nitrate ions in the roots to construct protein molecules.",
-          "Released into the air as oxygen gas (O2), because the oxygen released comes from water, not CO2.",
-          "Stored entirely inside the glucose molecule (C6H12O6), with none released into the air as oxygen gas.",
+          "Released into the air as oxygen gas (O₂), because the oxygen released comes from water, not CO₂.",
+          "Stored entirely inside the glucose molecule (C₆H₁₂O₆), with none released into the air as oxygen gas.",
         ],
         answerIndex: 2,
-        hint: "Recall which of the two raw materials supplies most of the oxygen gas released by photosynthesis.",
+        hint: "Recall which of the two raw materials supplies the oxygen gas released by photosynthesis.",
         explanation:
-          "All 6 oxygen molecules (O2) released in photosynthesis come from splitting water molecules, not from the carbon dioxide. A very widespread misconception is assuming the released O2 comes directly from CO2 simply because both formulas contain O2.",
+          "All 6 oxygen molecules (O₂) released in photosynthesis come from splitting water molecules, not from the carbon dioxide. A very widespread misconception is assuming the released O₂ comes directly from CO₂ simply because both formulas contain O₂.",
         guideRef: "equations",
       },
       {
@@ -648,7 +648,7 @@ export const photosynthesisExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 1,
         hint: "Think about which gas photosynthesis removes from the atmosphere and which gas it adds.",
         explanation:
-          "Photosynthesis removes carbon dioxide (a greenhouse gas) from the atmosphere and supplies oxygen; clearing huge forests means less CO2 is taken out and less O2 is released, worsening the greenhouse effect. A sneaky distractor trap is thinking fewer trees reduces atmospheric CO2 because they stop respiring at night — in reality healthy trees absorb more CO2 by day than they release by night.",
+          "Photosynthesis removes carbon dioxide (a greenhouse gas) from the atmosphere and supplies oxygen; clearing huge forests means less CO₂ is taken out and less O₂ is released, worsening the greenhouse effect. A sneaky distractor trap is thinking fewer trees reduces atmospheric CO₂ because they stop respiring at night — in reality healthy trees absorb more CO₂ by day than they release by night.",
         guideRef: "importance-respiration",
       },
     ],

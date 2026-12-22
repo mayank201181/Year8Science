@@ -2,6 +2,7 @@
 
 import type { Topic } from "@/lib/types";
 import { Flashcards } from "./Flashcards";
+import { InlineMd } from "./MarkdownLite";
 
 function Card({ children, className = "" }: { children: React.ReactNode; className?: string }) {
   return <div className={`rounded-2xl border bg-white p-5 shadow-sm ${className}`}>{children}</div>;
@@ -123,7 +124,7 @@ export function LearnSmart({ topic }: { topic: Topic }) {
             {topic.expertDebates.map((d, i) => (
               <Card key={i} className="border-violet-200 bg-violet-50/40">
                 <p className="font-semibold text-violet-900">{d.question}</p>
-                <p className="mt-1 text-sm text-slate-600">{d.detail}</p>
+                <p className="mt-1 text-sm text-slate-600"><InlineMd text={d.detail} /></p>
               </Card>
             ))}
           </div>

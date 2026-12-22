@@ -2611,8 +2611,8 @@ scene('menu', S => {
   { const a = textWidth('magnesium', WS, FD, 800), b = textWidth('+', WS, FD, 800), c = textWidth('oxygen', WS, FD, 800), gap = 14, tot = a + b + c + 2 * gap;
     let x = LCX - tot / 2; attr(wMg, 'x', x + a / 2); x += a + gap; attr(wPlus, 'x', x + b / 2); x += b + gap; attr(wO, 'x', x + c / 2);
     [wMg, wPlus, wO].forEach(e => attr(e, 'y', 352)); }
-  const icWL = G(bw); { const m = mnMg(icWL, 22); tr(m, LCX - 60, 412); const o2 = molO2(icWL, 17, { letter: true }); tr(o2, LCX + 70, 412); T(icWL, LCX + 6, 422, '+', { size: 30, weight: 800, anchor: 'middle', fill: C.muted }); }
-  const icWR = G(bw); tr(mnMgO(icWR, 22), RCX, 412);
+  const icWL = G(bw); { const m = mnMg(icWL, 20); tr(m, LCX - 110, 412); tr(mnMg(icWL, 20), LCX - 62, 412); const o2 = molO2(icWL, 17, { letter: true }); tr(o2, LCX + 70, 412); T(icWL, LCX - 4, 422, '+', { size: 30, weight: 800, anchor: 'middle', fill: C.muted }); }
+  const icWR = G(bw); tr(mnMgO(icWR, 20), RCX - 58, 412); tr(mnMgO(icWR, 20), RCX + 62, 412);
   // symbol equation
   const sL = tkFormula(bw, LCX, 360, '2Mg + O2', { size: 58 });
   const sR = tkFormula(bw, RCX, 360, '2MgO', { size: 58 });
@@ -3592,7 +3592,7 @@ scene('heat', S => {
   E('path', { d: 'M-70,-30 L-20,0 L-70,30 Z M-16,-30 L34,0 L-16,30 Z', fill: '#FFFFFF' }, ffIcon);
   T(ffIcon, 74, 12, '×100', { size: 30, weight: 800, anchor: 'middle', fill: C.energy });
   const chWarm = htLabel(Lfg, 'hand warmer = iron rusting, FAST', { size: 30, color: C.heat, stroke: C.heat });
-  const chRust = htLabel(Lfg, 'iron + oxygen → iron oxide + heat', { size: 28 });
+  const chRust = htLabel(Lfg, 'iron + oxygen + water → rust (heat out)', { size: 28 });
 
   /* ---------- Kavya's cold pack ---------- */
   const armG = G(Lfg);
@@ -3642,7 +3642,7 @@ scene('heat', S => {
   E('circle', { r: 24, fill: 'none', stroke: '#E8424F', 'stroke-width': 7 }, wheel);
   E('path', { d: 'M-24,0 L24,0 M0,-24 L0,24', stroke: '#E8424F', 'stroke-width': 5 }, wheel);
   const valveChip = htLabel(valve, 'oxygen supply', { size: 26 }); tr(valveChip, 0, 46);
-  const shut = htLabel(Lfg, 'CLOSED', { size: 28, color: C.bad, stroke: C.bad });
+  const shut = htLabel(Lfg, 'LIMITED', { size: 28, color: C.bad, stroke: C.bad });
   const hChips = [['plenty of oxygen', C.good], ['complete combustion', C.good], ['incomplete combustion', '#FFB13B'], ['yellow flame', '#FFB13B'], ['less energy', '#FFB13B'], ['soot (carbon)', '#B9C6D2']].map(([s, c]) => htLabel(Lfg, s, { size: 30, color: c, stroke: c }));
   // the blue close-up
   const bChips = [['complete combustion', C.good], ['blue flame', '#5AB4FF'], ['most energy', C.energy]].map(([s, c]) => htLabel(Lfg, s, { size: 32, color: c, stroke: c }));
@@ -4658,7 +4658,7 @@ scene('speed', S => {
   E('path', { d: 'M-80,50 L-80,-50 M80,50 L80,-50 M-80,-40 L80,-40 M-80,40 L80,40 M-50,-40 L-50,40 M-20,-40 L-20,40 M10,-40 L10,40 M40,-40 L40,40', stroke: '#8C97A3', 'stroke-width': 8, 'stroke-linecap': 'round' }, gate);
   [[-50, -10], [10, 20], [40, -30], [-80, 30], [80, -20], [-20, 36]].forEach(([x, y], i) => E('ellipse', { cx: x, cy: y, rx: 10 + (i % 2) * 5, ry: 8, fill: '#C9692A' }, gate));
   T(panR, 0, 76, 'rusting: years', { size: 28, weight: 800, anchor: 'middle', fill: '#FF9A50' });
-  const sigh = lbl(Lfg, '*sigh*', { size: 28, color: C.muted });
+  const sigh = lbl(Lfg, '(sigh)', { size: 28, color: C.muted });
 
   /* ===== B: rate ===== */
   const rateT = lbl(Lfg, 'RATE = how fast reactants turn into products', { size: 34, color: C.energy, stroke: C.energy, sw: 4, fill: 'rgba(16,10,32,0.94)' });

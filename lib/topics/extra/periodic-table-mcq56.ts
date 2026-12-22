@@ -194,7 +194,7 @@ export const periodicTableExtraMcqPapers: Paper<MCQ>[] = [
         answerIndex: 3,
         hint: "Recall which great family of elements occupies the left and centre versus the right of the staircase.",
         explanation:
-          "Metals sit on the left and centre of the staircase (typically shiny, malleable and good conductors), while non-metals sit on the right (often dull, brittle when solid, and poor conductors). A common trap is reversing which side of the staircase holds metals and non-metals.",
+          "Metals sit to the left of the staircase, on the left and in the centre of the table (typically shiny, malleable and good conductors), while non-metals sit to its right (often dull, brittle when solid, and poor conductors). A common trap is reversing which side of the staircase holds metals and non-metals.",
         guideRef: "metals-nonmetals",
       },
       {
@@ -285,12 +285,12 @@ export const periodicTableExtraMcqPapers: Paper<MCQ>[] = [
           "Helium is the only Group 0 gas with a full outer shell, whereas neon and argon can catch fire",
           "Helium glows bright orange-red in the sky so pilots can spot the airship from afar",
           "Helium reacts slowly with air to release hydrogen gas that pushes the airship upwards",
-          "Helium is both unreactive (inert) and lighter than air, providing lift safely without burning",
+          "Helium is unreactive (inert) and much less dense than neon or argon, so it gives the most lift without any risk of burning",
         ],
         answerIndex: 3,
         hint: "Match the lifting job of an airship to the specific physical and chemical properties of helium.",
         explanation:
-          "Helium combines unreactivity (full first shell of 2 electrons) with being lighter than air, so it safely lifts balloons and airships without burning. A frequent trap is thinking neon or argon are flammable, or mixing up helium's properties with neon's orange-red glow in lighting signs.",
+          "Helium is unreactive (full first shell of 2 electrons), so it cannot burn, and it is far lighter than air, so it gives plenty of lift. Neon and argon cannot burn either, but argon is denser than air, so it would not lift anything, and neon has about two-thirds of air's density, so it lifts much less than helium. A frequent trap is thinking neon or argon are flammable, or mixing up helium's properties with neon's orange-red glow in lighting signs.",
         guideRef: "group-0",
       },
       {
@@ -430,7 +430,7 @@ export const periodicTableExtraMcqPapers: Paper<MCQ>[] = [
       {
         id: "periodic-table-mcq-p6-q7",
         question:
-          "Graphite is a non-metal form of carbon, yet it conducts electricity well enough to be used in electrodes and pencil leads. How should a scientist treat the general rule that 'non-metals are electrical insulators'?",
+          "Graphite (the 'lead' in pencils) is a non-metal form of carbon, yet it conducts electricity well enough to be used in electrodes. How should a scientist treat the general rule that 'non-metals are electrical insulators'?",
         options: [
           "Keep it as a reliable general pattern for predicting non-metal behaviour, while explicitly noting graphite as a known exception",
           "Abandon the distinction between metals and non-metals because a single exception makes a scientific rule useless",

@@ -214,7 +214,7 @@ scene('recipe', S => {
   const spot = E('path', { d: 'M560,40 L640,40 L760,520 L440,520 Z', fill: '#FFF3A0', opacity: 0.3 }, null); root.insertBefore(spot, Lcast);   // over the board, under the cast
   const spotSun = sun(Lfg, 24);
   const spotLbl = T(Lfg, 0, 0, 'light', { size: 34, weight: 800, anchor: 'middle', fill: '#FFE45C' });
-  const cTalent = rcpChip(Lfg, 'needed, but **not used up**', { size: 36 });
+  const cTalent = rcpChip(Lfg, 'chlorophyll: **not used up**', { size: 36 });
 
   /* ================= the cast ================= */
   const guards = cast(Lcast, 'guards', { mood: 'deadpan' });

@@ -89,7 +89,7 @@ CHAPTERS = [
             L("fourteen", "hal", "So if I get to pH FOURTEEN, I'm the most acidic acid EVER!", 0.9,
               say="So if I get to p H FOURTEEN, I'm the most acidic acid EVER!"),
             L("no", "indi", "No.", 0.5),
-            L("higher", "indi", "**Higher** means more **alkaline**, Hal. Fourteen is Natalie's end. One is the most acidic.", 0.3),
+            L("higher", "indi", "**Higher** means more **alkaline**, Hal. Fourteen is Natalie's end. One is very acidic.", 0.3),
             L("one", "hal", "One. Number ONE. I'll take it.", 0.8),
         ],
     },

@@ -123,7 +123,7 @@ CHAPTERS = [
               say="Cars Won't Go On Grass. Carbon dioxide, water, glucose, oxygen."),
             L("sun", "kavya", "So the ingredients are carbon dioxide, water... and sunlight?", 1.0),
             L("arrow", "clive", "No. Light isn't an ingredient. It's the **energy source**. Light and chlorophyll go **over the arrow**."),
-            L("talent", "phyllis", "We're needed, darling, but never used up. I'm not an ingredient. I'm the talent.", 0.6),
+            L("talent", "phyllis", "I'm needed, darling, but never used up. I'm not an ingredient. I'm the talent.", 0.6),
             L("eq", "clive", "The balanced **symbol equation**: **6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂**",
               say="The balanced symbol equation: six C O two, plus six H two O, gives C six H twelve O six, plus six O two.", pause=0.4),
             L("six", "cosmo", "Six of me..."),

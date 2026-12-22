@@ -11,7 +11,7 @@ export const lightExtras: TopicExtras = {
     "When you look at the stars you are looking into the past: the light from some stars set off so long ago that the star may have already died before its glow reaches you.",
     "Sunlight takes roughly 8 minutes and 20 seconds to reach Earth, so you always see the Sun where it was, not where it is now.",
     "The sky is blue because air scatters short blue wavelengths much more than red ones; at sunset the light travels through more air, the blue is scattered away, and the leftover reds and oranges reach your eyes.",
-    "Your eye does not see colour the way a screen makes it — it has just three kinds of colour-detecting cone cells (red, green and blue), and your brain mixes their signals into every shade you experience.",
+    "Your eye sees colour in much the same way as a screen makes it: it has just three kinds of colour-detecting cone cells (red, green and blue), and your brain mixes their signals into every shade you experience. That is why a screen needs only red, green and blue dots.",
   ],
   experiments: [
     {
@@ -32,7 +32,7 @@ export const lightExtras: TopicExtras = {
       emoji: "🌈",
       materials: ["An old CD or DVD", "A bright lamp or sunlight from a window"],
       steps: [
-        "Hold the shiny side of the CD up towards a bright light.",
+        "Hold the shiny side of the CD up towards a bright light. SAFETY: never look straight at the Sun or at its dazzling reflection in the CD, and don't flash it into anyone's eyes.",
         "Tilt it slowly back and forth until you see bands of colour appear.",
         "Move the CD to spread the colours across a wall or your hand.",
       ],
@@ -49,34 +49,21 @@ export const lightExtras: TopicExtras = {
   <line x1="0" y1="100" x2="300" y2="100" stroke="#3b6ea5" stroke-width="2" />
   <line x1="150" y1="0" x2="150" y2="200" stroke="#888" stroke-width="1" stroke-dasharray="4 4" />
   <line x1="60" y1="20" x2="150" y2="100" stroke="#e07b00" stroke-width="3" />
-  <polygon points="150,100 144,90 138,98" fill="#e07b00" />
+  <polygon points="150,100 138.5,96.4 145.1,89" fill="#e07b00" />
   <line x1="150" y1="100" x2="210" y2="190" stroke="#e07b00" stroke-width="3" />
-  <polygon points="210,190 200,186 204,178" fill="#e07b00" />
+  <polygon points="210,190 199.7,183.6 208.1,178.1" fill="#e07b00" />
   <text x="20" y="40" font-size="12" fill="#333">Air</text>
   <text x="20" y="130" font-size="12" fill="#333">Water</text>
   <text x="155" y="20" font-size="11" fill="#555">normal</text>
-  <text x="70" y="65" font-size="11" fill="#e07b00">incoming ray</text>
-  <text x="160" y="160" font-size="11" fill="#e07b00">bent ray</text>
+  <text x="98" y="78" font-size="11" text-anchor="end" fill="#b45309">incoming ray</text>
+  <text x="200" y="150" font-size="11" fill="#b45309">bent ray</text>
 </svg>`,
       caption:
         "Light slows down as it enters the denser water and bends towards the normal line. This bending is refraction.",
     },
     {
       title: "Splitting white light with a prism",
-      svg: `<svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A prism splitting white light into a rainbow of colours">
-  <line x1="0" y1="80" x2="110" y2="80" stroke="#444" stroke-width="3" />
-  <text x="10" y="70" font-size="11" fill="#444">white light</text>
-  <polygon points="120,40 120,140 175,90" fill="#dfe9f5" stroke="#7f9cc0" stroke-width="2" />
-  <text x="125" y="100" font-size="11" fill="#555">prism</text>
-  <line x1="165" y1="88" x2="290" y2="105" stroke="#e21b1b" stroke-width="2" />
-  <line x1="165" y1="89" x2="290" y2="115" stroke="#ff8a00" stroke-width="2" />
-  <line x1="165" y1="90" x2="290" y2="125" stroke="#e8c800" stroke-width="2" />
-  <line x1="165" y1="91" x2="290" y2="135" stroke="#2faa2f" stroke-width="2" />
-  <line x1="165" y1="92" x2="290" y2="145" stroke="#1b6be2" stroke-width="2" />
-  <line x1="165" y1="93" x2="290" y2="155" stroke="#7a1be2" stroke-width="2" />
-  <text x="262" y="94" font-size="10" fill="#444">red</text>
-  <text x="245" y="154" font-size="10" fill="#444">violet</text>
-</svg>`,
+      svg: `<svg viewBox="0 0 316 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="White light entering a prism and splitting into red, orange, yellow, green, blue, indigo and violet; red is bent least and violet most"><polygon points="148,28 86,148 210,148" fill="#dfe9f5" stroke="#7f9cc0" stroke-width="2"/><path d="M113.3 95.2L180.8 91.4L276 104.1" fill="none" stroke="#e21b1b" stroke-width="2"/><path d="M113.3 95.2L181.4 92.7L276 110.8" fill="none" stroke="#ff8a00" stroke-width="2"/><path d="M113.3 95.2L182 93.9L276 117.3" fill="none" stroke="#e8c800" stroke-width="2"/><path d="M113.3 95.2L182.6 94.9L276 123.8" fill="none" stroke="#2faa2f" stroke-width="2"/><path d="M113.3 95.2L183.1 95.9L276 130.4" fill="none" stroke="#1b6be2" stroke-width="2"/><path d="M113.3 95.2L183.5 96.8L276 137.1" fill="none" stroke="#4338ca" stroke-width="2"/><path d="M113.3 95.2L183.9 97.6L276 144.1" fill="none" stroke="#7a1be2" stroke-width="2"/><path d="M8 129.4L113.3 95.2" stroke="#444" stroke-width="3.5"/><polygon points="75.3,107.5 65.4,116 62.3,106.5" fill="#444"/><g font-size="11"><text x="8" y="99.4" fill="#444">white light</text><text x="148" y="138" text-anchor="middle" fill="#555">prism</text><text x="280" y="108.1" fill="#c81414">red</text><text x="280" y="148.1" fill="#6d17cc">violet</text></g></svg>`,
       caption:
         "A prism bends each colour by a different amount, fanning white light out into the visible spectrum.",
     },

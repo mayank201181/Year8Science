@@ -216,7 +216,7 @@ scene('energy', S => {
 
   /* ================= F. bonds: breaking takes energy in, making gives energy out ================= */
   const bnG = G(root);
-  const bnTitle = rich(bnG, 600, 168, [['the energy is in the '], ['bonds', C.energy, 700]], { size: 42, anchor: 'middle' });
+  const bnTitle = rich(bnG, 600, 168, [['it comes down to the '], ['bonds', C.energy, 700]], { size: 42, anchor: 'middle' });
   const bnEq = rxFormula(bnG, 440, 238, '2H2 + O2 → 2H2O', { size: 40 });
   const springG = G(bnG);
   const springs = [0, 1, 2, 3, 4, 5, 6, 7].map(() => E('path', { d: '', fill: 'none', stroke: '#D5E0E7', 'stroke-width': 4, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }, springG));

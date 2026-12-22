@@ -147,7 +147,7 @@ scene('heat', S => {
   E('path', { d: 'M-70,-30 L-20,0 L-70,30 Z M-16,-30 L34,0 L-16,30 Z', fill: '#FFFFFF' }, ffIcon);
   T(ffIcon, 74, 12, '×100', { size: 30, weight: 800, anchor: 'middle', fill: C.energy });
   const chWarm = htLabel(Lfg, 'hand warmer = iron rusting, FAST', { size: 30, color: C.heat, stroke: C.heat });
-  const chRust = htLabel(Lfg, 'iron + oxygen → iron oxide + heat', { size: 28 });
+  const chRust = htLabel(Lfg, 'iron + oxygen + water → rust (heat out)', { size: 28 });
 
   /* ---------- Kavya's cold pack ---------- */
   const armG = G(Lfg);
@@ -197,7 +197,7 @@ scene('heat', S => {
   E('circle', { r: 24, fill: 'none', stroke: '#E8424F', 'stroke-width': 7 }, wheel);
   E('path', { d: 'M-24,0 L24,0 M0,-24 L0,24', stroke: '#E8424F', 'stroke-width': 5 }, wheel);
   const valveChip = htLabel(valve, 'oxygen supply', { size: 26 }); tr(valveChip, 0, 46);
-  const shut = htLabel(Lfg, 'CLOSED', { size: 28, color: C.bad, stroke: C.bad });
+  const shut = htLabel(Lfg, 'LIMITED', { size: 28, color: C.bad, stroke: C.bad });
   const hChips = [['plenty of oxygen', C.good], ['complete combustion', C.good], ['incomplete combustion', '#FFB13B'], ['yellow flame', '#FFB13B'], ['less energy', '#FFB13B'], ['soot (carbon)', '#B9C6D2']].map(([s, c]) => htLabel(Lfg, s, { size: 30, color: c, stroke: c }));
   // the blue close-up
   const bChips = [['complete combustion', C.good], ['blue flame', '#5AB4FF'], ['most energy', C.energy]].map(([s, c]) => htLabel(Lfg, s, { size: 32, color: c, stroke: c }));

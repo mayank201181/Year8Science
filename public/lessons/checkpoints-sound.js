@@ -31,7 +31,7 @@
       title: 'Belle in a jar',
       words: [['Bell-jar experiment', 'pump the air out and the ringing gets quieter, though you still see the hammer'], ['Vacuum', 'a space with no particles: sound cannot travel through it'], ['Light needs no medium', 'that is why you can still see the bell'], ['Space is silent', 'astronauts talk by radio (radio waves cross a vacuum)']],
       qs: [
-        { q: 'Air is pumped out of the bell jar. What happens to the sound of the bell?', o: ['It gets louder', 'It gets quieter and quieter', 'It gets higher pitched', 'Nothing changes'], a: 1, e: 'With fewer particles there is nothing to pass the sound on.' },
+        { q: 'Air is pumped out of the bell jar. What happens to the sound of the bell?', o: ['It gets louder', 'It gets quieter and quieter', 'It gets higher pitched', 'Nothing changes'], a: 1, e: 'With fewer and fewer particles, less and less sound is passed on.' },
         { q: 'Why can you still SEE the bell in the vacuum?', o: ['Light needs no medium to travel', 'The glass makes light', 'Sound turns into light', 'The vacuum is luminous'], a: 0, e: 'Light can travel through a vacuum; sound cannot.' }
       ]
     },

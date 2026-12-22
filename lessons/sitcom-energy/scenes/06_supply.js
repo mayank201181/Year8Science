@@ -395,7 +395,7 @@ scene('supply', S => {
   const stClosed = enStamp(fileO, 'CASE CLOSED'); tr(stClosed, 10, 100, 0.66, -5);
   const board = G(sO.fg);
   enBoard(board, 620, 380, 'SAVING ENERGY');
-  const sv1 = T(board, 0, -40, '≠ stopping joules vanishing', { size: 34, weight: 600, anchor: 'middle', fill: SC_INK });
+  const sv1 = T(board, 0, -40, 'stopping joules vanishing', { size: 34, weight: 600, anchor: 'middle', fill: SC_INK });
   const svS = strike(board, -232, -52, 232, '#D32F2F');
   const sv2 = T(board, 0, 44, '= **wasting less**', { size: 52, weight: 700, anchor: 'middle', fill: SC_INK, boldFill: '#1E9E5A' });
   const sv3 = T(board, 0, 112, 'of what we pay for', { size: 30, weight: 600, anchor: 'middle', fill: '#5A5446' });
@@ -451,7 +451,7 @@ scene('supply', S => {
 
   /* ===== Q: Kavya at the door (mum, who) ===== */
   const sQ = shot();
-  const beep = supplyChip(sQ.hud, '*beep*  aircon **OFF**', { size: 30, stroke: '#7FD3FF', boldFill: '#7FD3FF' });
+  const beep = supplyChip(sQ.hud, 'Beep!  Aircon **OFF**', { size: 30, stroke: '#7FD3FF', boldFill: '#7FD3FF' });
   const mumB = enBubble(sQ.hud, 'Who are you talking to?', { size: 32, tail: 'left' });
 
   /* ---------- the cast ---------- */

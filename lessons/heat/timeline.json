@@ -442,7 +442,7 @@
      "id": "cats",
      "start": 422.751,
      "end": 427.572,
-     "cap": "To remember them: **Cats Can't Radiate**. Conduction, convection, radiation."
+     "cap": "To remember them: **Cool Cats Radiate**. Conduction, convection, radiation."
     }
    ]
   },
@@ -762,7 +762,7 @@
    "short": "Recap",
    "card": true,
    "start": 725.712,
-   "end": 782.628,
+   "end": 782.65,
    "lines": [
     {
      "id": "lock",
@@ -779,55 +779,55 @@
     {
      "id": "cats",
      "start": 737.835,
-     "end": 741.653,
-     "cap": "**Cats Can't Radiate**: conduction, convection and radiation."
+     "end": 741.675,
+     "cap": "**Cool Cats Radiate**: conduction, convection and radiation."
     },
     {
      "id": "lifts",
-     "start": 742.153,
-     "end": 746.804,
+     "start": 742.175,
+     "end": 746.826,
      "cap": "**Hot Air Lifts**: a heated fluid expands, becomes less dense, and rises."
     },
     {
      "id": "drinks",
-     "start": 747.304,
-     "end": 754.195,
+     "start": 747.326,
+     "end": 754.217,
      "cap": "**Dark Drinks, Shiny Reflects**: dark, matt surfaces absorb and emit best. Shiny surfaces reflect."
     },
     {
      "id": "traps",
-     "start": 754.695,
-     "end": 756.956,
+     "start": 754.717,
+     "end": 756.978,
      "cap": "Now, five exam traps to avoid."
     },
     {
      "id": "t1",
-     "start": 757.456,
-     "end": 762.021,
+     "start": 757.478,
+     "end": 762.043,
      "cap": "One: thermal energy flows from **hot to cold**. Never from cold to hot."
     },
     {
      "id": "t2",
-     "start": 762.521,
-     "end": 766.212,
+     "start": 762.543,
+     "end": 766.234,
      "cap": "Two: **convection** needs a fluid. It can't happen in solids."
     },
     {
      "id": "t3",
-     "start": 766.712,
-     "end": 770.787,
+     "start": 766.734,
+     "end": 770.809,
      "cap": "Three: **radiation** needs no particles, so it can cross a **vacuum**."
     },
     {
      "id": "t4",
-     "start": 771.287,
-     "end": 776.321,
+     "start": 771.309,
+     "end": 776.343,
      "cap": "Four: metals conduct well because of their **free electrons**, not because they're shiny."
     },
     {
      "id": "t5",
-     "start": 776.821,
-     "end": 781.728,
+     "start": 776.843,
+     "end": 781.75,
      "cap": "Five: when something expands, its **volume** goes up, but its **mass** stays the same."
     }
    ]
@@ -837,83 +837,83 @@
    "title": "Quick-fire quiz",
    "short": "Quiz",
    "card": true,
-   "start": 782.628,
-   "end": 856.248,
+   "start": 782.65,
+   "end": 856.27,
    "lines": [
     {
      "id": "intro",
-     "start": 784.428,
-     "end": 788.076,
+     "start": 784.45,
+     "end": 788.098,
      "cap": "Quick-fire quiz! Say each answer out loud before it appears."
     },
     {
      "id": "q1",
-     "start": 788.576,
-     "end": 791.669,
+     "start": 788.598,
+     "end": 791.691,
      "cap": "What is temperature measured in? And what is heat measured in?"
     },
     {
      "id": "a1",
-     "start": 796.169,
-     "end": 801.951,
+     "start": 796.191,
+     "end": 801.973,
      "cap": "Temperature is measured in **degrees Celsius**. Heat, or thermal energy, is measured in **joules**."
     },
     {
      "id": "q2",
-     "start": 802.451,
-     "end": 804.435,
+     "start": 802.473,
+     "end": 804.457,
      "cap": "Why are metals the best conductors?"
     },
     {
      "id": "a2",
-     "start": 808.935,
-     "end": 812.732,
+     "start": 808.957,
+     "end": 812.754,
      "cap": "They have **free electrons**, which carry energy quickly through the metal."
     },
     {
      "id": "q3",
-     "start": 813.232,
-     "end": 817.413,
+     "start": 813.254,
+     "end": 817.435,
      "cap": "A fire warms your face from across the room. How does the energy reach you?"
     },
     {
      "id": "a3",
-     "start": 821.913,
-     "end": 825.796,
+     "start": 821.935,
+     "end": 825.818,
      "cap": "By **radiation**: infrared waves, which need no particles."
     },
     {
      "id": "q4",
-     "start": 826.296,
-     "end": 829.304,
+     "start": 826.318,
+     "end": 829.326,
      "cap": "How does the vacuum in a vacuum flask keep a drink hot?"
     },
     {
      "id": "a4",
-     "start": 833.804,
-     "end": 837.601,
+     "start": 833.826,
+     "end": 837.623,
      "cap": "It has **no particles**, so there's no **conduction** and no **convection**."
     },
     {
      "id": "q5",
-     "start": 838.101,
-     "end": 839.851,
+     "start": 838.123,
+     "end": 839.873,
      "cap": "Why does sweating cool you down?"
     },
     {
      "id": "a5",
-     "start": 844.351,
-     "end": 849.108,
+     "start": 844.373,
+     "end": 849.13,
      "cap": "As sweat **evaporates**, the fastest particles escape, so your skin is left **cooler**."
     },
     {
      "id": "outro",
-     "start": 849.608,
-     "end": 855.048,
+     "start": 849.63,
+     "end": 855.07,
      "cap": "Brilliant work. Now try the Heat & Temperature quiz in your Science Lab, to lock it in."
     }
    ]
   }
  ],
- "total": 856.248
+ "total": 856.27
 }

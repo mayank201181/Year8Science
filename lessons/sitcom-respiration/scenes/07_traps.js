@@ -92,7 +92,7 @@ scene('traps', S => {
   const c3b = T(c3, CX, 335, 'ALL the time', { size: 54, weight: 800, anchor: 'middle', fill: C.energy });
   const c3d = G(c3); { const su = sun(c3d, 22); tr(su, 700, 432); c3d.sun = su; T(c3d, 742, 444, 'day', { size: 32, weight: 700 }); tr(tick(c3d, 13), 828, 432); }
   const c3n = G(c3); { E('path', { d: 'M18,-24 A28,28 0 1 0 18,24 A22,22 0 1 1 18,-24 Z', fill: '#E9F2F7', stroke: '#A4BCCB', 'stroke-width': 2, transform: 'translate(930 432)' }, c3n); T(c3n, 966, 444, 'night', { size: 32, weight: 700 }); tr(tick(c3n, 13), 1078, 432); }
-  const c3e = G(c3); { T(c3e, CX, 538, 'not just at night', { size: 32, weight: 600, anchor: 'middle', fill: '#FF9AA4' }); c3e.st = strike(c3e, CX - 135, 527, CX + 135, C.bad); }
+  const c3e = G(c3); { T(c3e, CX, 538, 'only at night', { size: 32, weight: 600, anchor: 'middle', fill: '#FF9AA4' }); c3e.st = strike(c3e, CX - 135, 527, CX + 135, C.bad); }
   // 4 Larry
   const s4 = { fx: G(fx) }, c4 = trapsCard(s4.fx, 4);
   const c4a = trapsFit(c4, CX, 268, 'Anaerobic in muscles makes', { size: 36, weight: 600, anchor: 'middle' }, 500);

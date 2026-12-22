@@ -678,7 +678,7 @@
    "short": "Mixing light",
    "card": true,
    "start": 653.003,
-   "end": 718.228,
+   "end": 718.313,
    "lines": [
     {
      "id": "primary",
@@ -725,25 +725,25 @@
     {
      "id": "screen",
      "start": 686.815,
-     "end": 694.495,
-     "cap": "That's how a phone or TV screen works. It has no yellow or white lights at all: just tiny **red, green and blue** dots."
+     "end": 694.58,
+     "cap": "That's how a phone or TV screen works. Most have no yellow or white dots at all: just tiny **red, green and blue** ones."
     },
     {
      "id": "amounts",
-     "start": 694.995,
-     "end": 699.539,
+     "start": 695.08,
+     "end": 699.624,
      "cap": "By lighting them in different amounts, it makes every colour you see, even white."
     },
     {
      "id": "cones",
-     "start": 700.039,
-     "end": 708.807,
+     "start": 700.124,
+     "end": 708.892,
      "cap": "It works because your eye senses colour with just three kinds of cells, called **cones**: red, green and blue. Your brain mixes their signals."
     },
     {
      "id": "paint",
-     "start": 709.307,
-     "end": 717.328,
+     "start": 709.392,
+     "end": 717.413,
      "cap": "Mixing **paints** is the opposite. Each pigment **absorbs**, or subtracts, light, so mixing paints makes darker, muddier colours."
     }
    ]
@@ -753,67 +753,67 @@
    "title": "Trapped light: total internal reflection",
    "short": "Internal reflection",
    "card": true,
-   "start": 718.228,
-   "end": 805.367,
+   "start": 718.313,
+   "end": 805.452,
    "lines": [
     {
      "id": "out",
-     "start": 720.028,
-     "end": 728.54,
+     "start": 720.113,
+     "end": 728.625,
      "cap": "Back to glass. Light going from glass **out** into air mostly refracts out, bending away from the normal, but a little reflects back inside."
     },
     {
      "id": "bigger",
-     "start": 729.04,
-     "end": 735.461,
+     "start": 729.125,
+     "end": 735.546,
      "cap": "Make the angle of incidence inside the glass bigger, and the escaping ray bends further and further from the normal."
     },
     {
      "id": "critical",
-     "start": 735.961,
-     "end": 744.281,
+     "start": 736.046,
+     "end": 744.366,
      "cap": "At one special angle, the refracted ray runs right **along the surface**. That's the **critical angle**: about **42°** for glass."
     },
     {
      "id": "total",
-     "start": 745.581,
-     "end": 755.032,
+     "start": 745.666,
+     "end": 755.117,
      "cap": "Go beyond it, and no light escapes at all. **All** of it reflects back inside, obeying the law of reflection. This is **total internal reflection**."
     },
     {
      "id": "one",
-     "start": 756.332,
-     "end": 764.289,
+     "start": 756.417,
+     "end": 764.374,
      "cap": "It needs **two conditions**. One: the light must be inside the **denser** material, heading for a less dense one, like glass to air."
     },
     {
      "id": "two",
-     "start": 764.789,
-     "end": 768.629,
+     "start": 764.874,
+     "end": 768.714,
      "cap": "Two: the angle of incidence must be **bigger than the critical angle**."
     },
     {
      "id": "fibre",
-     "start": 769.129,
-     "end": 774.74,
+     "start": 769.214,
+     "end": 774.825,
      "cap": "This is the secret of **optical fibres**: thin, flexible threads of very pure glass."
     },
     {
      "id": "zigzag",
-     "start": 775.24,
-     "end": 784.093,
+     "start": 775.325,
+     "end": 784.178,
      "cap": "Light inside keeps hitting the walls at more than the critical angle, so it reflects again and again, **zig-zagging** along until it reaches the far end."
     },
     {
      "id": "internet",
-     "start": 785.193,
-     "end": 795.519,
+     "start": 785.278,
+     "end": 795.604,
      "cap": "Fibres carry phone calls, TV and internet data as flashes of light, even under the oceans. And doctors use them in **endoscopes**, to see inside the body."
     },
     {
      "id": "diamond",
-     "start": 796.019,
-     "end": 804.467,
+     "start": 796.104,
+     "end": 804.552,
      "cap": "Diamonds sparkle for the same reason. Their critical angle is very small, so light bounces around inside before flashing back out."
     }
    ]
@@ -823,73 +823,73 @@
    "title": "Recap: memory hooks and exam traps",
    "short": "Recap",
    "card": true,
-   "start": 805.367,
-   "end": 861.472,
+   "start": 805.452,
+   "end": 861.557,
    "lines": [
     {
      "id": "lock",
-     "start": 807.167,
-     "end": 808.511,
+     "start": 807.252,
+     "end": 808.596,
      "cap": "Let's lock it all in."
     },
     {
      "id": "richard",
-     "start": 809.011,
-     "end": 815.069,
+     "start": 809.096,
+     "end": 815.154,
      "cap": "**Richard Of York Gave Battle In Vain**: red, orange, yellow, green, blue, indigo, violet."
     },
     {
      "id": "sloto",
-     "start": 815.569,
-     "end": 820.732,
+     "start": 815.654,
+     "end": 820.817,
      "cap": "**SloTo, FastAway**: slow down, bend towards the normal; speed up, bend away."
     },
     {
      "id": "vusl",
-     "start": 821.232,
-     "end": 827.696,
+     "start": 821.317,
+     "end": 827.781,
      "cap": "**VUSL**: a plane-mirror image is virtual, upright, the same size, and laterally inverted."
     },
     {
      "id": "selfish",
-     "start": 828.196,
-     "end": 831.695,
+     "start": 828.281,
+     "end": 831.78,
      "cap": "**A filter is selfish**: it lets through only its own colour."
     },
     {
      "id": "traps",
-     "start": 832.195,
-     "end": 834.456,
+     "start": 832.28,
+     "end": 834.541,
      "cap": "Now, five exam traps to avoid."
     },
     {
      "id": "t1",
-     "start": 834.956,
-     "end": 838.412,
+     "start": 835.041,
+     "end": 838.497,
      "cap": "One: measure angles from the **normal**, never from the surface."
     },
     {
      "id": "t2",
-     "start": 838.912,
-     "end": 842.176,
+     "start": 838.997,
+     "end": 842.261,
      "cap": "Two: a plane-mirror image is **virtual**, not real."
     },
     {
      "id": "t3",
-     "start": 842.676,
-     "end": 850.441,
+     "start": 842.761,
+     "end": 850.526,
      "cap": "Three: light bends **towards** the normal only when it slows down, entering a denser medium. Leaving one, it bends away."
     },
     {
      "id": "t4",
-     "start": 850.941,
-     "end": 856.189,
+     "start": 851.026,
+     "end": 856.274,
      "cap": "Four: in a prism, **violet** bends the most and **red** the least, not the other way round."
     },
     {
      "id": "t5",
-     "start": 856.689,
-     "end": 860.572,
+     "start": 856.774,
+     "end": 860.657,
      "cap": "Five: the Moon is **non-luminous**. It only reflects sunlight."
     }
    ]
@@ -899,83 +899,83 @@
    "title": "Quick-fire quiz",
    "short": "Quiz",
    "card": true,
-   "start": 861.472,
-   "end": 935.391,
+   "start": 861.557,
+   "end": 935.476,
    "lines": [
     {
      "id": "intro",
-     "start": 863.272,
-     "end": 866.92,
+     "start": 863.357,
+     "end": 867.005,
      "cap": "Quick-fire quiz! Say each answer out loud before it appears."
     },
     {
      "id": "q1",
-     "start": 867.42,
-     "end": 873.564,
+     "start": 867.505,
+     "end": 873.649,
      "cap": "A light ray hits a mirror with an angle of incidence of 40°. What is the angle of reflection?"
     },
     {
      "id": "a1",
-     "start": 878.064,
-     "end": 882.779,
+     "start": 878.149,
+     "end": 882.864,
      "cap": "**40°**, because the angle of incidence equals the angle of reflection."
     },
     {
      "id": "q2",
-     "start": 883.279,
-     "end": 887.481,
+     "start": 883.364,
+     "end": 887.566,
      "cap": "Light passes from air into glass at an angle. Which way does it bend?"
     },
     {
      "id": "a2",
-     "start": 891.981,
-     "end": 894.435,
+     "start": 892.066,
+     "end": 894.52,
      "cap": "**Towards the normal**, because it slows down."
     },
     {
      "id": "q3",
-     "start": 894.935,
-     "end": 897.559,
+     "start": 895.02,
+     "end": 897.644,
      "cap": "What colour does a blue book look in pure red light?"
     },
     {
      "id": "a3",
-     "start": 902.059,
-     "end": 906.005,
+     "start": 902.144,
+     "end": 906.09,
      "cap": "**Black.** There's no blue light for it to reflect, and it absorbs the red."
     },
     {
      "id": "q4",
-     "start": 906.505,
-     "end": 909.385,
+     "start": 906.59,
+     "end": 909.47,
      "cap": "Which two colours of light add together to make yellow?"
     },
     {
      "id": "a4",
-     "start": 913.885,
-     "end": 914.995,
+     "start": 913.97,
+     "end": 915.08,
      "cap": "**Red and green.**"
     },
     {
      "id": "q5",
-     "start": 915.495,
-     "end": 919.399,
+     "start": 915.58,
+     "end": 919.484,
      "cap": "True or false: the image on your retina is the right way up."
     },
     {
      "id": "a5",
-     "start": 923.899,
-     "end": 928.464,
+     "start": 923.984,
+     "end": 928.549,
      "cap": "**False.** It's real and inverted, and your brain interprets it the right way up."
     },
     {
      "id": "outro",
-     "start": 928.964,
-     "end": 934.191,
+     "start": 929.049,
+     "end": 934.276,
      "cap": "Brilliant work. Now try the Light & Optics quiz in your Science Lab, to lock it in."
     }
    ]
   }
  ],
- "total": 935.391
+ "total": 935.476
 }

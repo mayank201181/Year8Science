@@ -81,9 +81,9 @@ scene('recap', S => {
   const th1 = thermometer(r1b, 56, C.bad); tr(th1, 124, 214, 0.62);
   rich(r1b, 170, 214, ['temperature = ', ['how hot', C.water, 800]], { size: 27 });
 
-  // 2. Cats Can't Radiate: three mini panels fly in under the C, C and R
+  // 2. Cool Cats Radiate: three mini panels fly in under the C, C and R
   const h2 = hookCard(630, 115);
-  const WORDX = [95, 260, 425], WORDS = ['Cats', 'Can’t', 'Radiate'];
+  const WORDX = [95, 260, 425], WORDS = ['Cool', 'Cats', 'Radiate'];
   const words = WORDS.map((w, i) => { const g = G(h2); tr(g, WORDX[i], 56); rich(g, 0, 0, initials(w, C.ink), { size: 36, weight: 700, anchor: 'middle' }); return g; });
   /* the radiation chapter's three mini panels (heated bar, convection loop, Sun waves), drawn in that
      chapter's coordinates and shrunk into these smaller cards; anim(t, t0) with t0 when the panel lands */

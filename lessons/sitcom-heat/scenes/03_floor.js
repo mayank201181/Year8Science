@@ -318,7 +318,7 @@ scene('floor', S => {
   });
   E('circle', { cx: 314, cy: 240, r: 10, fill: '#E0B080', stroke: SC_INK, 'stroke-width': 3 }, doorL);
   E('circle', { cx: 30, cy: 240, r: 10, fill: '#E0B080', stroke: SC_INK, 'stroke-width': 3 }, doorR);
-  const creak = T(gCup, 960, 706, '*creeeak*', { size: 34, weight: 700, anchor: 'middle', fill: '#5A3A1E' });
+  const creak = T(gCup, 960, 706, 'creeeak!', { size: 34, weight: 700, anchor: 'middle', fill: '#5A3A1E' });
   creak.setAttribute('font-style', 'italic');
   const ltWoolly = scLowerThird(Lhud, 'WOOLLY', 'Wool jumper. Insulator. Unwanted.');
 
