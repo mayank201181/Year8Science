@@ -32,11 +32,12 @@ You also get the question. Use it only to find the right place on the page and t
 - Leave out printed text, the question itself if the student copied it out, question numbers, names, dates and page headings.
 - Never describe people or anything else in the photo.
 
-Reply in exactly this form, with nothing before or after it:
+Reply in exactly this form, with no comments before or after it:
 <status>ok</status>
 <text>
 the copied answer
 </text>
+<answer>the final answer on its own, only when you are asked for one</answer>
 
 Use <status>unreadable</status> with an empty <text> if the writing is too blurred, dark, small or cut off to read. Use <status>no_answer</status> with an empty <text> if the photos show no handwritten answer to this question.`;
 
@@ -102,8 +103,8 @@ export async function POST(req: Request) {
                 `Question:\n${question}`,
                 "Copy out the student's answer to this question.",
                 mode === "final"
-                  ? `The answer box takes one line. After </text>, add <answer>...</answer> with only the student's final answer, typed as ${format}. Take it from the paper even if it is wrong. If there are several, use the one the student underlined, boxed or wrote last.`
-                  : "",
+                  ? `Give the final answer on its own too, for a one-line box. Type it as ${format}. Take it from the paper even if it is wrong. If there are several, use the one the student underlined, boxed or wrote last.`
+                  : "Don't give a final answer on its own.",
               ]
                 .filter(Boolean)
                 .join("\n\n"),

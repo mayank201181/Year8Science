@@ -44,17 +44,20 @@ function tag(raw: string, name: string): string | null {
 }
 
 /** Read the model's reply. Null means it can't be used (for example, it was cut short). */
-export function parsePhotoReply(raw: string, mode: PhotoMode): PhotoReadResult | null {
+export function parsePhotoReply(reply: string, mode: PhotoMode): PhotoReadResult | null {
+  // The model sometimes thinks aloud first, so only its last complete reply counts.
+  const raw = reply.slice(Math.max(0, reply.lastIndexOf("<status>")));
   const status = tag(raw, "status")?.toLowerCase();
   if (status === "unreadable" || status === "no_answer") return { ok: false, code: status };
   if (status !== "ok") return null;
   const text = tag(raw, "text");
-  if (text === null) return null;
+  if (text === null || /<\/?(status|text|answer)>/i.test(text)) return null;
   if (mode === "full") {
     if (!text) return { ok: false, code: "no_answer" };
     return onlyGaps(text) ? { ok: false, code: "unreadable" } : { ok: true, text, answer: "" };
   }
   const answer = (tag(raw, "answer") ?? "").replace(/\s+/g, " ").trim();
+  if (/<\/?(status|text|answer)>/i.test(answer)) return null;
   if (!answer) return { ok: false, code: "no_answer" };
   return onlyGaps(answer) ? { ok: false, code: "unreadable" } : { ok: true, text, answer };
 }

@@ -29,6 +29,12 @@ test("photos that can't be read say so", () => {
   assert.deepEqual(parsePhotoReply("<status>ok</status><text>x = [?]</text><answer>[?]</answer>", "final"), { ok: false, code: "unreadable" });
 });
 
+test("only the last complete reply counts when the model thinks aloud first", () => {
+  const raw = "They want an <answer> tag after </text>. The fifth character is 平, so I copied it. <status>ok</status> <text> 我喜欢吃平果 </text> <answer>我喜欢吃平果</answer>";
+  assert.deepEqual(parsePhotoReply(raw, "final"), { ok: true, text: "我喜欢吃平果", answer: "我喜欢吃平果" });
+  assert.equal(parsePhotoReply("<status>ok</status><text>a <answer> b</text><answer>5</answer>", "final"), null);
+});
+
 test("a reply that was cut short or came in another form is not used", () => {
   assert.equal(parsePhotoReply("<status>ok</status><text>The light ray", "full"), null);
   assert.equal(parsePhotoReply("Sorry, I can't help with that.", "full"), null);
