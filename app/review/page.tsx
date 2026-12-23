@@ -9,6 +9,7 @@ import { optionOrder } from "@/lib/optionOrder";
 import { shouldHideVoiceAnswer } from "@/lib/useSpeechToText";
 import { InlineMd, MarkdownLite } from "@/components/MarkdownLite";
 import { VoiceAnswerButton } from "@/components/VoiceAnswerButton";
+import { PhotoAnswerButton } from "@/components/PhotoAnswerButton";
 
 export default function ReviewPage() {
   const { srs, recordResult, award } = useStore();
@@ -109,12 +110,19 @@ export default function ReviewPage() {
               placeholder="Write (or say out loud) your answer first, then check it…"
               className="w-full rounded-xl border border-slate-300 bg-slate-50 p-3 text-slate-800 outline-none focus:border-indigo-400 focus:ring-2 focus:ring-indigo-100"
             />
-            <VoiceAnswerButton
+            <PhotoAnswerButton
               value={draft}
               onText={setDraft}
-              hidden={shouldHideVoiceAnswer(q)}
+              question={q.question}
               resetKey={q.id}
-            />
+            >
+              <VoiceAnswerButton
+                value={draft}
+                onText={setDraft}
+                hidden={shouldHideVoiceAnswer(q)}
+                resetKey={q.id}
+              />
+            </PhotoAnswerButton>
             <button onClick={() => setRevealed(true)} className="w-full rounded-xl bg-indigo-600 px-5 py-2.5 font-semibold text-white hover:bg-indigo-700">
               Check against the model answer
             </button>

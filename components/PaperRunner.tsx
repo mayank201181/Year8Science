@@ -11,6 +11,7 @@ import { shouldHideVoiceAnswer } from "@/lib/useSpeechToText";
 import { InlineMd, MarkdownLite } from "./MarkdownLite";
 import { AskAI } from "./AskAI";
 import { VoiceAnswerButton } from "./VoiceAnswerButton";
+import { PhotoAnswerButton } from "./PhotoAnswerButton";
 
 type Props = {
   storageKey: string;
@@ -624,13 +625,21 @@ function QaBody({
           className="w-full rounded-xl border border-slate-300 bg-slate-50 p-3 text-slate-800 outline-none focus:border-indigo-400 focus:ring-2 focus:ring-indigo-100 disabled:opacity-75"
         />
         {!checked && (
-          <VoiceAnswerButton
+          <PhotoAnswerButton
             value={draft}
             onText={onChange}
+            question={qa.question}
             disabled={marking}
-            hidden={shouldHideVoiceAnswer(qa)}
             resetKey={qa.id}
-          />
+          >
+            <VoiceAnswerButton
+              value={draft}
+              onText={onChange}
+              disabled={marking}
+              hidden={shouldHideVoiceAnswer(qa)}
+              resetKey={qa.id}
+            />
+          </PhotoAnswerButton>
         )}
         {!checked && draft.length > 0 && (
           <p
